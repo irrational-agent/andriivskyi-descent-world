@@ -1,0 +1,29 @@
+{
+ "groups": [
+  {
+   "name": "Bld_Link_SidesFence",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_sides_fence.fbx",
+     "name": "link_sides_fence",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

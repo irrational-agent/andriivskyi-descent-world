@@ -1,0 +1,37 @@
+{
+ "materials": [
+  {
+   "name": "M_Bld34_Mural_C",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/bld34_mural_c_albedo.png",
+   "normal": "bld34/bld34_mural_c_normal.png",
+   "ms": "bld34/bld34_mural_c_ms.png",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_Mural_B",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/bld34_mural_b_albedo.png",
+   "normal": "bld34/bld34_mural_b_normal.png",
+   "ms": "bld34/bld34_mural_b_ms.png",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_Mural_A",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/bld34_mural_a_albedo.png",
+   "normal": "bld34/bld34_mural_a_normal.png",
+   "ms": "bld34/bld34_mural_a_ms.png",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

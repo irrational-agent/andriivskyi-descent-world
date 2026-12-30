@@ -1,0 +1,8 @@
+{
+ "lights": [
+  {"name": "S3N30_CoffeeRoom", "type": "point", "pos": [-110.48, -22.85, 77.44], "color": "#FFDDB0", "intensity": 0.7, "range": 4.0, "shadow_radius": 0.05},
+  {"name": "S3N30_Gallery", "type": "point", "pos": [-120.62, -22.5, 79.64], "color": "#FFE8CC", "intensity": 0.3, "range": 4.5, "shadow_radius": 0.05},
+  {"name": "S3N30_Booth", "type": "point", "pos": [-107.63, -22.85, 78.13], "color": "#FFDDB0", "intensity": 0.4, "range": 2.5, "shadow_radius": 0.05},
+  {"name": "S3N30_Porch", "type": "point", "pos": [-105.17, -22.8, 76.71], "color": "#FFD9A8", "intensity": 0.5, "range": 3.8, "shadow_radius": 0.05}
+ ]
+}

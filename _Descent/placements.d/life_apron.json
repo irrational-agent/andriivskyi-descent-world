@@ -1,0 +1,68 @@
+{
+ "groups": [
+  {
+   "name": "Props_Apron_Covers",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_lid_rust.fbx",
+     "name": "Apron_Cover_A",
+     "pos": [
+      14.25,
+      -7.6785,
+      -54.65
+     ],
+     "rot": [
+      1.35,
+      20.0,
+      3.69
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_lid_rust.fbx",
+     "name": "Apron_Cover_B",
+     "pos": [
+      14.93,
+      -7.5999,
+      -55.5
+     ],
+     "rot": [
+      -1.52,
+      71.0,
+      4.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_Apron",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_decals_apron.fbx",
+     "name": "Decals_Apron",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+  "materials": [
+    {
+      "name": "M_Stylobate_IronLace",
+      "shader": "cutout",
+      "color": "#3C3D3E",
+      "albedo": "stylobate/iron_lace_albedo_a.png",
+      "normal": "stylobate/iron_lace_normal.png",
+      "smoothness": 0.3,
+      "metallic": 0,
+      "tile_m": 1.0
+    },
+    {
+      "name": "M_Stylobate_IronRail",
+      "shader": "cutout",
+      "color": "#3C3D3E",
+      "albedo": "stylobate/iron_rail_albedo_a.png",
+      "normal": "stylobate/iron_rail_normal.png",
+      "smoothness": 0.3,
+      "metallic": 0,
+      "tile_m": 0
+    },
+    {
+      "name": "M_Stylobate_ClinkerSoldier",
+      "shader": "standard",
+      "color": "#8F7052",
+      "albedo": "stylobate/clinker_soldier_albedo.png",
+      "normal": "stylobate/clinker_soldier_normal.png",
+      "smoothness": 0.2,
+      "metallic": 0,
+      "tile_m": 0.4
+    },
+    {
+      "name": "M_Stylobate_Bronze",
+      "shader": "standard",
+      "color": "#2A2D2F",
+      "smoothness": 0.35,
+      "metallic": 0.5
+    },
+    {
+      "name": "M_Stylobate_BronzeRelief",
+      "shader": "standard",
+      "color": "#FFFFFF",
+      "albedo": "stylobate/plaque_relief_albedo.png",
+      "normal": "stylobate/plaque_relief_normal.png",
+      "ms": "stylobate/plaque_relief_ms.png",
+      "smoothness": 1.0,
+      "metallic": 1.0,
+      "tile_m": 0
+    },
+    {
+      "name": "M_Stylobate_GlassCurtain",
+      "shader": "standard",
+      "color": "#FFFFFF",
+      "albedo": "stylobate/glass_curtain_albedo.png",
+      "normal": "Lib/glass_old/glass_old_normal.png",
+      "normal_scale": 0.35,
+      "smoothness": 0.93,
+      "metallic": 0,
+      "tile_m": 0
+    },
+    {
+      "name": "M_Stylobate_WindowFrame",
+      "shader": "standard",
+      "color": "#7E8A90",
+      "albedo": "Lib/paint_wood/paint_wood_albedo.png",
+      "normal": "Lib/paint_wood/paint_wood_normal.png",
+      "ms": "Lib/paint_wood/paint_wood_ms.png",
+      "smoothness": 0.36,
+      "metallic": 0
+    },
+    {
+      "name": "M_Stylobate_DoorTurquoise",
+      "shader": "standard",
+      "color": "#96D2CE",
+      "smoothness": 0.45,
+      "metallic": 0,
+      "normal": "Lib/sheet_plain/sheet_plain_normal.png",
+      "ms": "Lib/sheet_plain/sheet_plain_ms.png",
+      "tile_m": 1.0,
+      "macro_m": 2.0,
+      "macro_strength": 0.12
+    },
+    {
+      "name": "M_Stylobate_CastIron",
+      "shader": "standard",
+      "color": "#3C3D3E",
+      "albedo": "Lib/castiron_paint/castiron_paint_albedo.png",
+      "normal": "Lib/castiron_paint/castiron_paint_normal.png",
+      "ms": "Lib/castiron_paint/castiron_paint_ms.png",
+      "smoothness": 0.36,
+      "metallic": 0
+    },
+    {
+      "name": "M_Stylobate_UrnLid",
+      "shader": "standard",
+      "color": "#3C3D3E",
+      "albedo": "stylobate/urn_lid_albedo.png",
+      "normal": "stylobate/urn_lid_normal.png",
+      "ms": "stylobate/urn_lid_ms.png",
+      "height": "stylobate/urn_lid_height.png",
+      "parallax_m": 0.015,
+      "tile_m": 0.12,
+      "tiling": [
+        1,
+        1
+      ],
+      "macro_strength": 0.05,
+      "smoothness": 0.36,
+      "metallic": 0
+    },
+    {
+      "name": "M_Stylobate_CapPatina",
+      "shader": "standard",
+      "color": "#4A4E4F",
+      "albedo": "stylobate/cap_sheet_albedo.png",
+      "normal": "Lib/sheet_plain/sheet_plain_normal.png",
+      "ms": "stylobate/cap_sheet_ms.png",
+      "smoothness": 0.62,
+      "metallic": 0,
+      "tile_m": 1.0,
+      "macro_m": 2.0,
+      "macro_strength": 0.08
+    },
+    {
+      "name": "M_Stylobate_Decal",
+      "shader": "decal",
+      "color": "#FFFFFF",
+      "albedo": "stylobate/weather_decals_albedo.png",
+      "smoothness": 0.12,
+      "metallic": 0
+    },
+    {
+      "name": "M_Stylobate_GalleryWallA",
+      "shader": "standard",
+      "color": "#A2A6A7",
+      "albedo": "Lib/render_grey/render_grey_albedo.png",
+      "normal": "Lib/render_grey/render_grey_normal.png",
+      "ms": "Lib/render_grey/render_grey_ms.png",
+      "smoothness": 0.143,
+      "metallic": 0,
+      "tile_m": 2.0,
+      "macro_m": 13.0,
+      "macro_strength": 0.3
+    },
+    {
+      "name": "M_Stylobate_GalleryWallB",
+      "shader": "standard",
+      "color": "#868D93",
+      "albedo": "Lib/render_grey/render_grey_albedo.png",
+      "normal": "Lib/render_grey/render_grey_normal.png",
+      "ms": "Lib/render_grey/render_grey_ms.png",
+      "smoothness": 0.143,
+      "metallic": 0,
+      "tile_m": 2.0,
+      "macro_m": 13.0,
+      "macro_strength": 0.3
+    },
+    {
+      "name": "M_Stylobate_GalleryWallC",
+      "shader": "standard",
+      "color": "#959A9C",
+      "albedo": "Lib/render_grey/render_grey_albedo.png",
+      "normal": "Lib/render_grey/render_grey_normal.png",
+      "ms": "Lib/render_grey/render_grey_ms.png",
+      "smoothness": 0.143,
+      "metallic": 0,
+      "tile_m": 2.0,
+      "macro_m": 13.0,
+      "macro_strength": 0.3
+    },
+    {
+      "name": "M_Stylobate_CopingSheet",
+      "shader": "standard",
+      "color": "#66676A",
+      "albedo": "Lib/sheet_plain/sheet_plain_albedo.png",
+      "normal": "Lib/sheet_plain/sheet_plain_normal.png",
+      "ms": "Lib/sheet_plain/sheet_plain_m20_ms.png",
+      "smoothness": 0.34,
+      "metallic": 0.2,
+      "tile_m": 1.0
+    },
+    {
+      "name": "M_Stylobate_PlasterWhite",
+      "shader": "standard",
+      "color": "#E4E3DF",
+      "albedo": "Lib/plaster_paint/plaster_paint_albedo.png",
+      "normal": "Lib/plaster_paint/plaster_paint_normal.png",
+      "ms": "Lib/plaster_paint/plaster_paint_ms.png",
+      "smoothness": 0.15,
+      "metallic": 0,
+      "tile_m": 2.0,
+      "streaks": 0.5
+    },
+    {
+      "name": "M_Stylobate_PlasterTurquoise",
+      "shader": "standard",
+      "color": "#86CCCA",
+      "albedo": "Lib/plaster_paint/plaster_paint_albedo.png",
+      "normal": "Lib/plaster_paint/plaster_paint_normal.png",
+      "ms": "Lib/plaster_paint/plaster_paint_ms.png",
+      "smoothness": 0.125,
+      "metallic": 0,
+      "tile_m": 2.0,
+      "streaks": 0.3
+    },
+    {
+      "name": "M_Stylobate_AnnexRoof",
+      "shader": "standard",
+      "color": "#74A88F",
+      "albedo": "stylobate/annex_roof_albedo.png",
+      "normal": "Lib/sheet_seam/sheet_seam_normal.png",
+      "ms": "Lib/sheet_seam/sheet_seam_ms.png",
+      "smoothness": 0.42,
+      "metallic": 0,
+      "tile_m": 2.0,
+      "macro_m": 7.0,
+      "macro_strength": 0.3
+    },
+    {
+      "name": "M_Stylobate_BrickYellow",
+      "shader": "standard",
+      "color": "#CDA468",
+      "albedo": "bld34/bld34_brick_albedo.png",
+      "normal": "bld34/bld34_brick_normal.png",
+      "ms": "bld34/bld34_brick_ms.png",
+      "ao": "bld34/bld34_brick_ao.png",
+      "ao_strength": 0.8,
+      "normal_scale": 1.0,
+      "smoothness": 0.18,
+      "metallic": 0,
+      "tile_m": 1.08
+    }
+  ]
+}

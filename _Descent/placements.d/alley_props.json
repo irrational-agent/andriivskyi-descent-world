@@ -1,0 +1,647 @@
+{
+ "groups": [
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "lightmapped": false,
+   "lightmap_scale": 0.3,
+   "cast_shadows": true,
+   "collider": "keep",
+   "name": "Props_Alley17_Lamps",
+   "items": [
+    {
+     "asset": "Models/Alley/alley_props_lamp.fbx",
+     "name": "AlleyProps17_Lamp_Alley_1",
+     "pos": [
+      -11.1,
+      -17.7191,
+      51.0
+     ],
+     "rot": [
+      0.0,
+      180.4,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp.fbx",
+     "name": "AlleyProps17_Lamp_Alley_2",
+     "pos": [
+      10.4,
+      -19.2494,
+      53.48
+     ],
+     "rot": [
+      0.0,
+      171.7,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp.fbx",
+     "name": "AlleyProps17_Lamp_Alley_3",
+     "pos": [
+      27.24,
+      -19.1775,
+      50.75
+     ],
+     "rot": [
+      0.0,
+      219.4,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp.fbx",
+     "name": "AlleyProps17_Lamp_Alley_4",
+     "pos": [
+      37.08,
+      -18.5603,
+      29.3
+     ],
+     "rot": [
+      0.0,
+      254.1,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp.fbx",
+     "name": "AlleyProps17_Lamp_Alley_5",
+     "pos": [
+      45.78,
+      -17.3971,
+      8.32
+     ],
+     "rot": [
+      0.0,
+      239.2,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp.fbx",
+     "name": "AlleyProps17_Lamp_Alley_6",
+     "pos": [
+      58.86,
+      -15.8431,
+      -7.56
+     ],
+     "rot": [
+      0.0,
+      208.4,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp.fbx",
+     "name": "AlleyProps17_Lamp_Alley_7",
+     "pos": [
+      84.62,
+      -14.0828,
+      -9.43
+     ],
+     "rot": [
+      0.0,
+      177.4,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp.fbx",
+     "name": "AlleyProps17_Lamp_Alley_8",
+     "pos": [
+      93.42,
+      -13.9137,
+      -9.56
+     ],
+     "rot": [
+      0.0,
+      184.8,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp_plaza.fbx",
+     "name": "AlleyProps17_Lamp_Plaza_1",
+     "pos": [
+      -38.4,
+      -16.0693,
+      49.4
+     ],
+     "rot": [
+      0.0,
+      140.6,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp_plaza_signs.fbx",
+     "name": "AlleyProps17_Lamp_Plaza_2",
+     "pos": [
+      -46.427,
+      -16.6734,
+      51.825
+     ],
+     "rot": [
+      0.0,
+      226.7,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_lamp.fbx",
+     "name": "AlleyProps17_Lamp_Alley_9",
+     "pos": [
+      109.3973,
+      -13.6306,
+      -12.7945
+     ],
+     "rot": [
+      0.0,
+      194.7,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "lightmapped": false,
+   "lightmap_scale": 0.3,
+   "cast_shadows": true,
+   "collider": "keep",
+   "name": "Props_Alley17_Furniture",
+   "items": [
+    {
+     "asset": "Models/Alley/alley_props_mast_plinth.fbx",
+     "name": "AlleyProps17_MastPlinth",
+     "pos": [
+      -35.6,
+      -15.9114,
+      49.3
+     ],
+     "rot": [
+      2.76,
+      3.0,
+      3.57
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_bench.fbx",
+     "name": "AlleyProps17_Bench_1",
+     "pos": [
+      40.72,
+      -17.9412,
+      17.4
+     ],
+     "rot": [
+      0.0,
+      244.1,
+      -2.92
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_bench.fbx",
+     "name": "AlleyProps17_Bench_2",
+     "pos": [
+      28.46,
+      -19.2103,
+      62.12
+     ],
+     "rot": [
+      0.0,
+      12.0,
+      0.28
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_bench.fbx",
+     "name": "AlleyProps17_Bench_3",
+     "pos": [
+      31.97,
+      -19.188,
+      59.92
+     ],
+     "rot": [
+      0.0,
+      52.0,
+      0.34
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_bench.fbx",
+     "name": "AlleyProps17_Bench_4",
+     "pos": [
+      87.2,
+      -14.0429,
+      -9.44
+     ],
+     "rot": [
+      0.0,
+      179.2,
+      -0.93
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_bin.fbx",
+     "name": "AlleyProps17_Bin_1",
+     "pos": [
+      41.55,
+      -17.8534,
+      15.89
+     ],
+     "rot": [
+      0.0,
+      242.9,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_bin.fbx",
+     "name": "AlleyProps17_Bin_2",
+     "pos": [
+      31.39,
+      -19.1986,
+      62.9
+     ],
+     "rot": [
+      0.0,
+      212.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_bin.fbx",
+     "name": "AlleyProps17_Bin_3",
+     "pos": [
+      88.9,
+      -14.0139,
+      -9.33
+     ],
+     "rot": [
+      0.0,
+      180.7,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_bin.fbx",
+     "name": "AlleyProps17_Bin_4",
+     "pos": [
+      11.0,
+      -19.2538,
+      53.55
+     ],
+     "rot": [
+      0.0,
+      172.7,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_bin.fbx",
+     "name": "AlleyProps17_Bin_5",
+     "pos": [
+      -29.2,
+      -15.8715,
+      49.2
+     ],
+     "rot": [
+      0.0,
+      180.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_hoops.fbx",
+     "name": "AlleyProps17_Hoops",
+     "pos": [
+      -40.35,
+      -16.1554,
+      48.95
+     ],
+     "rot": [
+      -4.36,
+      160.0,
+      -1.91
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_scooter.fbx",
+     "name": "AlleyProps17_Scooter_Bend_1",
+     "pos": [
+      -39.6,
+      -16.1742,
+      50.15
+     ],
+     "rot": [
+      1.59,
+      16.0,
+      4.38
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_scooter.fbx",
+     "name": "AlleyProps17_Scooter_Bend_2",
+     "pos": [
+      -41.0,
+      -16.2361,
+      49.75
+     ],
+     "rot": [
+      3.62,
+      349.0,
+      2.45
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_gritbox.fbx",
+     "name": "AlleyProps17_GritBox",
+     "pos": [
+      -36.95,
+      -15.9874,
+      49.35
+     ],
+     "rot": [
+      -2.69,
+      183.0,
+      -3.08
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_post.fbx",
+     "name": "AlleyProps17_CornerPost",
+     "pos": [
+      -29.0033,
+      -15.8775,
+      48.6342
+     ],
+     "rot": [
+      0.0,
+      30.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_signal.fbx",
+     "name": "AlleyProps17_Signal",
+     "pos": [
+      -43.0,
+      -16.2607,
+      48.0
+     ],
+     "rot": [
+      0.0,
+      12.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_cafefence.fbx",
+     "name": "AlleyProps17_CafeFence",
+     "pos": [
+      -42.6,
+      -16.6355,
+      56.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_stop.fbx",
+     "name": "AlleyProps17_Stop",
+     "pos": [
+      93.3301,
+      -14.0406,
+      -10.9666
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_beyond.fbx",
+     "name": "AlleyProps17_Beyond",
+     "pos": [
+      103.0792,
+      -13.7837,
+      -14.7419
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_feeder.fbx",
+     "name": "AlleyProps17_Feeder",
+     "pos": [
+      47.2821,
+      -15.6204,
+      16.3032
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "lightmapped": true,
+   "lightmap_scale": 0.6,
+   "cast_shadows": true,
+   "collider": "keep",
+   "name": "Props_Alley17_Kiosk",
+   "items": [
+    {
+     "asset": "Models/Alley/alley_props_kiosk.fbx",
+     "name": "AlleyProps17_Kiosk",
+     "pos": [
+      -28.3,
+      -16.0274,
+      56.0
+     ],
+     "rot": [
+      0.0,
+      195.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "lightmapped": false,
+   "lightmap_scale": 0.3,
+   "cast_shadows": true,
+   "collider": "none",
+   "name": "Clutter_Small_Alley17",
+   "items": [
+    {
+     "asset": "Models/Alley/alley_props_squirrel.fbx",
+     "name": "AlleyProps17_Squirrel",
+     "pos": [
+      46.6414,
+      -16.5775,
+      14.4104
+     ],
+     "rot": [
+      -3.025520632343748,
+      159.98917055468038,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_small_mouth.fbx",
+     "name": "AlleyProps17_Small_mouth",
+     "pos": [
+      -20.1393,
+      -16.7983,
+      49.9013
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_small_north.fbx",
+     "name": "AlleyProps17_Small_north",
+     "pos": [
+      -6.2409,
+      -18.3327,
+      50.0524
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_small_bench.fbx",
+     "name": "AlleyProps17_Small_bench",
+     "pos": [
+      40.72,
+      -17.9411,
+      17.4
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_small_view.fbx",
+     "name": "AlleyProps17_Small_view",
+     "pos": [
+      32.7383,
+      -19.1846,
+      59.099
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_small_broom.fbx",
+     "name": "AlleyProps17_Small_broom",
+     "pos": [
+      37.2258,
+      -17.8668,
+      12.0965
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_small_hose.fbx",
+     "name": "AlleyProps17_Small_hose",
+     "pos": [
+      -38.4,
+      -16.2477,
+      52.9
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "lightmapped": false,
+   "lightmap_scale": 0.3,
+   "cast_shadows": false,
+   "collider": "none",
+   "name": "Props_Alley17_Contact",
+   "items": [
+    {
+     "asset": "Models/Alley/alley_props_contact_mouth.fbx",
+     "name": "AlleyProps17_Contact_mouth",
+     "pos": [
+      -37.3494,
+      -16.0725,
+      50.5689
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_contact_north.fbx",
+     "name": "AlleyProps17_Contact_north",
+     "pos": [
+      18.1404,
+      -19.249,
+      55.3203
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_props_contact_east.fbx",
+     "name": "AlleyProps17_Contact_east",
+     "pos": [
+      78.1887,
+      -16.9453,
+      -4.1069
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ]
+}

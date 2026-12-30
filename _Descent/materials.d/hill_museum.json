@@ -1,0 +1,8 @@
+{"materials": [
+ {"name": "M_HillMuseum_Wall", "shader": "standard", "color": "#D9DAD7", "albedo": "hill/museum_wall_albedo.png", "normal": "hill/museum_wall_normal.png", "ms": "Lib/bldsq_plaster/bldsq_plaster_ms.png", "smoothness": 0.12, "metallic": 0, "tile_m": 2.16, "macro_m": 21, "macro_strength": 0.12, "grime": 0.16, "grime_height_m": 1.0, "streaks": 0.10},
+ {"name": "M_HillMuseum_Trim", "shader": "standard", "color": "#ECEDE9", "albedo": "bldsq/plaster_light_albedo.png", "normal": "Lib/bldsq_plaster/bldsq_plaster_normal.png", "ms": "Lib/bldsq_plaster/bldsq_plaster_ms.png", "smoothness": 0.12, "metallic": 0, "tile_m": 2.0, "macro_m": 17, "macro_strength": 0.10, "streaks": 0.12},
+ {"name": "M_HillMuseum_Glass", "shader": "standard", "color": "#FFFFFF", "albedo": "hill/museum_glass_albedo.png", "smoothness": 0.84, "metallic": 0.85, "tile_m": 0},
+ {"name": "M_HillMuseum_Detail", "cloth": 1.0, "shader": "standard", "color": "#FFFFFF", "albedo": "hill/museum_detail_albedo.png", "normal": "hill/museum_detail_normal.png", "ms": "hill/museum_detail_ms.png", "smoothness": 1.0, "metallic": 0, "tile_m": 0},
+ {"name": "M_HillMuseum_Dirt", "shader": "decal", "color": "#FFFFFF", "albedo": "hill/museum_dirt_albedo_a.png", "smoothness": 0.05, "metallic": 0, "tile_m": 0},
+ {"name": "M_HillMuseum_Steps", "shader": "standard", "color": "#F0EEEA", "albedo": "hill/museum_steps_albedo.png", "normal": "hill/museum_steps_normal.png", "smoothness": 0.22, "metallic": 0, "tile_m": 2.4, "macro_m": 7, "macro_strength": 0.15}
+]}

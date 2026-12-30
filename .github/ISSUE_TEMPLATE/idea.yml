@@ -1,0 +1,10 @@
+name: Idea
+description: Something you would like to see in the world
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to add or change?
+      description: English and Ukrainian are both fine.
+    validations:
+      required: true

@@ -1,0 +1,331 @@
+{
+ "sources": [
+  {
+   "name": "Bed_City",
+   "clip": "Audio/bed_city.ogg",
+   "volume": 0.35,
+   "spatial": 0,
+   "start": 0
+  },
+  {
+   "name": "City_Podil",
+   "clip": "Audio/city_far.ogg",
+   "volume": 0.7,
+   "spatial": 1,
+   "pos": [
+    40.0,
+    -17.77,
+    28.0
+   ],
+   "above_ground": false,
+   "near": 30,
+   "far": 130,
+   "radius": 25,
+   "start": 0
+  },
+  {
+   "name": "City_Street",
+   "clip": "Audio/city_far_b.ogg",
+   "volume": 0.45,
+   "spatial": 1,
+   "pos": [
+    18.0,
+    -1.87,
+    -100.0
+   ],
+   "above_ground": false,
+   "near": 12,
+   "far": 80,
+   "radius": 12,
+   "start": 0
+  },
+  {
+   "name": "Slope_NE",
+   "clip": "Audio/slope.ogg",
+   "volume": 0.75,
+   "spatial": 1,
+   "pos": [
+    34.29,
+    -7.52,
+    16.56
+   ],
+   "above_ground": false,
+   "near": 8,
+   "far": 70,
+   "radius": 8,
+   "start": 0
+  },
+  {
+   "name": "Slope_N",
+   "clip": "Audio/slope_b.ogg",
+   "volume": 0.65,
+   "spatial": 1,
+   "pos": [
+    33.1,
+    -9.42,
+    36.7
+   ],
+   "above_ground": false,
+   "near": 8,
+   "far": 70,
+   "radius": 8,
+   "start": 0
+  },
+  {
+   "name": "Slope_NW",
+   "clip": "Audio/slope_c.ogg",
+   "volume": 0.65,
+   "spatial": 1,
+   "pos": [
+    -37.95,
+    -7.67,
+    41.34
+   ],
+   "above_ground": false,
+   "near": 6,
+   "far": 55,
+   "radius": 7,
+   "start": 0
+  },
+  {
+   "name": "Leaves_Square",
+   "clip": "Audio/leaves_crown.ogg",
+   "volume": 0.85,
+   "spatial": 1,
+   "pos": [
+    29.4,
+    3.43,
+    -60.3
+   ],
+   "above_ground": false,
+   "near": 6,
+   "far": 35,
+   "radius": 6,
+   "start": 0
+  },
+  {
+   "name": "Blackbird_Gate",
+   "clip": "Audio/blackbird.ogg",
+   "volume": 0.6,
+   "spatial": 1,
+   "pos": [
+    44.51,
+    8.98,
+    -25.97
+   ],
+   "above_ground": false,
+   "near": 10,
+   "far": 90,
+   "radius": 2,
+   "start": 0
+  },
+  {
+   "name": "Swifts_Church",
+   "clip": "Audio/swifts.ogg",
+   "volume": 0.3,
+   "spatial": 1,
+   "pos": [
+    -14.0,
+    32.0,
+    10.0
+   ],
+   "above_ground": false,
+   "near": 30,
+   "far": 170,
+   "radius": 15,
+   "start": 0
+  },
+  {
+   "name": "Swifts_Square",
+   "clip": "Audio/swifts_b.ogg",
+   "volume": 0.3,
+   "spatial": 1,
+   "pos": [
+    24.0,
+    28.0,
+    -50.0
+   ],
+   "above_ground": false,
+   "near": 30,
+   "far": 170,
+   "radius": 15,
+   "start": 0
+  },
+  {
+   "name": "Sparrows_Annex",
+   "clip": "Audio/sparrows.ogg",
+   "volume": 0.55,
+   "spatial": 1,
+   "pos": [
+    -2.27,
+    -6.92,
+    -32.51
+   ],
+   "above_ground": false,
+   "near": 5,
+   "far": 40,
+   "radius": 3,
+   "start": 0
+  },
+  {
+   "name": "Sparrows_Square",
+   "clip": "Audio/sparrows_b.ogg",
+   "volume": 0.5,
+   "spatial": 1,
+   "pos": [
+    28.53,
+    -6.13,
+    -56.32
+   ],
+   "above_ground": false,
+   "near": 5,
+   "far": 40,
+   "radius": 3,
+   "start": 0
+  },
+  {
+   "name": "Bandura_Yard",
+   "clip": "Audio/bandura_far.ogg",
+   "volume": 0.3,
+   "spatial": 1,
+   "pos": [
+    -60.5,
+    -17.18,
+    93.0
+   ],
+   "above_ground": false,
+   "near": 28,
+   "far": 75,
+   "radius": 3,
+   "start": 0
+  },
+  {
+   "name": "City_Hill",
+   "clip": "Audio/city_far.ogg",
+   "volume": 0.45,
+   "spatial": 1,
+   "pos": [
+    -168.0,
+    -24.76,
+    162.0
+   ],
+   "above_ground": false,
+   "near": 30,
+   "far": 90,
+   "radius": 25,
+   "start": 0
+  },
+  {
+   "name": "Slope_Hill",
+   "clip": "Audio/slope.ogg",
+   "volume": 0.65,
+   "spatial": 1,
+   "pos": [
+    -182.0,
+    -18.59,
+    112.0
+   ],
+   "above_ground": false,
+   "near": 8,
+   "far": 60,
+   "radius": 8,
+   "start": 0
+  },
+  {
+   "name": "Leaves_Hill",
+   "clip": "Audio/leaves_crown.ogg",
+   "volume": 0.6,
+   "spatial": 1,
+   "pos": [
+    -171.0,
+    -11.72,
+    131.6
+   ],
+   "above_ground": false,
+   "near": 6,
+   "far": 35,
+   "radius": 5,
+   "start": 0
+  },
+  {
+   "name": "Blackbird_Hill",
+   "clip": "Audio/blackbird.ogg",
+   "volume": 0.45,
+   "spatial": 1,
+   "pos": [
+    -150.0,
+    -3.75,
+    132.0
+   ],
+   "above_ground": false,
+   "near": 10,
+   "far": 60,
+   "radius": 2,
+   "start": 0
+  },
+  {
+   "name": "Swifts_Hill",
+   "clip": "Audio/swifts_b.ogg",
+   "volume": 0.3,
+   "spatial": 1,
+   "pos": [
+    -164.0,
+    12.0,
+    108.0
+   ],
+   "above_ground": false,
+   "near": 30,
+   "far": 75,
+   "radius": 15,
+   "start": 0
+  },
+  {
+   "name": "Sparrows_Yard19",
+   "clip": "Audio/sparrows.ogg",
+   "volume": 0.45,
+   "spatial": 1,
+   "pos": [
+    -94.8,
+    -22.4,
+    96.0
+   ],
+   "above_ground": false,
+   "near": 5,
+   "far": 40,
+   "radius": 3,
+   "start": 0
+  },
+  {
+   "name": "Sparrows_No28",
+   "clip": "Audio/sparrows_b.ogg",
+   "volume": 0.45,
+   "spatial": 1,
+   "pos": [
+    -127.5,
+    -22.34,
+    80.0
+   ],
+   "above_ground": false,
+   "near": 5,
+   "far": 40,
+   "radius": 3,
+   "start": 0
+  },
+  {
+   "name": "Sparrows_Corner",
+   "clip": "Audio/sparrows.ogg",
+   "volume": 0.45,
+   "spatial": 1,
+   "pos": [
+    -183.5,
+    -28.67,
+    84.0
+   ],
+   "above_ground": false,
+   "near": 5,
+   "far": 40,
+   "radius": 3,
+   "start": 0
+  }
+ ]
+}

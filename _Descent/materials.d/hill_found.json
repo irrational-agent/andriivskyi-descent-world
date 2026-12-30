@@ -1,0 +1,15 @@
+{
+ "materials": [
+  {
+   "name": "M_HillFound_Stone",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "hill/found_stone_albedo.png",
+   "normal": "hill/found_stone_normal.png",
+   "ms": "hill/found_stone_ms.png",
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

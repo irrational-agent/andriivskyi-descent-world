@@ -1,0 +1,13 @@
+{
+  "swifts": [
+    {"name": "church_a", "mid": [0, 24, 2], "size": [33, 30], "rise": 6, "speed": 14.5, "birds": 9},
+    {"name": "church_b", "mid": [-6, 34, 6], "size": [46, 40], "rise": 7, "speed": 13, "birds": 6},
+    {"name": "church_low", "mid": [2, 11, 2], "size": [39, 36], "rise": 4.5, "speed": 15, "birds": 7},
+    {"name": "square", "mid": [22, 20.5, -62], "size": [38, 34], "rise": 5, "speed": 14, "birds": 8},
+    {"name": "bend", "mid": [-52, 11.5, 62], "size": [34, 42], "rise": 5, "speed": 14, "birds": 7},
+    {"name": "castle", "mid": [-120, 2, 96], "size": [44, 30], "rise": 6, "speed": 13.5, "birds": 7}
+  ],
+  "fluff": 220,
+  "midges": 320,
+  "motes_strength": 0.24
+}

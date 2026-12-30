@@ -1,0 +1,6 @@
+{
+ "groups": [
+  {"name": "Bld_34_CafePlants", "static": false, "collider": "none", "lightmapped": false, "cast_shadows": true, "snap_to_ground": false,
+   "items": [{"asset": "Models/Buildings/bld34_cafe_plants.fbx", "name": "bld34_cafe_plants", "pos": [0, 0, 0], "rot": [0, 0, 0]}]}
+ ]
+}

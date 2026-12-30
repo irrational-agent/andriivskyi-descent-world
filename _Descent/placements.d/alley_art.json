@@ -1,0 +1,211 @@
+{
+ "groups": [
+  {
+   "name": "Alley_Art",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmapped": false,
+   "lightmap_scale": 0.3,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_art_g1.fbx",
+     "name": "AlleyArt_G1",
+     "pos": [
+      -20.549,
+      -16.764,
+      50.225
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_g2.fbx",
+     "name": "AlleyArt_G2",
+     "pos": [
+      0.099,
+      -18.636,
+      52.257
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_g3.fbx",
+     "name": "AlleyArt_G3",
+     "pos": [
+      18.898,
+      -19.231,
+      53.303
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_g4.fbx",
+     "name": "AlleyArt_G4",
+     "pos": [
+      32.797,
+      -18.912,
+      40.306
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_g5.fbx",
+     "name": "AlleyArt_G5",
+     "pos": [
+      38.812,
+      -18.254,
+      23.154
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_g6.fbx",
+     "name": "AlleyArt_G6",
+     "pos": [
+      43.38,
+      -17.651,
+      12.473
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_g7.fbx",
+     "name": "AlleyArt_G7",
+     "pos": [
+      51.891,
+      -16.675,
+      -0.057
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_g8.fbx",
+     "name": "AlleyArt_G8",
+     "pos": [
+      71.003,
+      -14.886,
+      -9.654
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_g9.fbx",
+     "name": "AlleyArt_G9",
+     "pos": [
+      101.621,
+      -13.735,
+      -10.993
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_wall1.fbx",
+     "name": "AlleyArt_WALL1",
+     "pos": [
+      -30.035,
+      -15.981,
+      42.619
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_wall2.fbx",
+     "name": "AlleyArt_WALL2",
+     "pos": [
+      -13.431,
+      -17.483,
+      43.558
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_wall3.fbx",
+     "name": "AlleyArt_WALL3",
+     "pos": [
+      68.731,
+      -14.952,
+      -16.511
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_wall4.fbx",
+     "name": "AlleyArt_WALL4",
+     "pos": [
+      95.696,
+      -13.878,
+      -16.722
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_art_wall5.fbx",
+     "name": "AlleyArt_WALL5",
+     "pos": [
+      38.92,
+      -17.434,
+      8.49
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

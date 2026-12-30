@@ -1,0 +1,56 @@
+{
+ "materials": [
+  {
+   "name": "M_HillWest_Leaves",
+   "shader": "tree",
+   "color": "#FFFFFF",
+   "color_gain": [
+    0.913,
+    0.893,
+    1.062
+   ],
+   "albedo": "hill/west_leaf_albedo_a.png",
+   "normal": "hill/west_leaf_normal.png",
+   "cutoff": 0.45,
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0,
+   "instancing": true,
+   "hue_variation": 0.0,
+   "cluster_variation": 0.05,
+   "saturation": 1.2,
+   "wind": 0.3,
+   "far_open": 0.1,
+   "far_sun": 1.0,
+   "scatter": 0.8,
+   "wrap": 0.15,
+   "open_floor": 0.05
+  },
+  {
+   "name": "M_HillWest_Trees",
+   "shader": "tree",
+   "color": "#FFFFFF",
+   "color_gain": [
+    1.411,
+    1.303,
+    1.627
+   ],
+   "albedo": "hill/west_tree_albedo_a.png",
+   "normal": "hill/west_tree_normal.png",
+   "cutoff": 0.5,
+   "smoothness": 0.1,
+   "metallic": 0,
+   "tile_m": 0,
+   "instancing": true,
+   "hue_variation": 0.0,
+   "cluster_variation": 0.05,
+   "saturation": 1.2,
+   "wind": 0.1,
+   "far_open": 0.1,
+   "far_sun": 1.0,
+   "scatter": 0.8,
+   "wrap": 0.15,
+   "open_floor": 0.05
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "groups": [
+  {
+   "name": "Bld_SqD14",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldsq_d14.fbx",
+     "name": "bldsq_d14",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_SqD12",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldsq_d12.fbx",
+     "name": "bldsq_d12",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_South_Museum",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/south_museum.fbx",
+     "name": "south_museum",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_SqD10",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.4,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldsq_d10.fbx",
+     "name": "bldsq_d10",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_SqVol3",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldsq_vol3.fbx",
+     "name": "bldsq_vol3",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_SqD8",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.2,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldsq_d8.fbx",
+     "name": "bldsq_d8",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_SqD13",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.2,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldsq_d13.fbx",
+     "name": "bldsq_d13",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_SqD6",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.2,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldsq_d6.fbx",
+     "name": "bldsq_d6",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_SqYard63112487",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.2,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldsq_b63112487.fbx",
+     "name": "bldsq_b63112487",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

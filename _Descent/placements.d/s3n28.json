@@ -1,0 +1,8 @@
+{
+ "groups": [
+  {"name": "Bld_S3_No28A", "static": true, "collider": "keep", "lightmap_scale": 1.0, "lightmapped": true, "cast_shadows": true,
+   "snap_to_ground": false, "items": [{"asset": "Models/Buildings/s3n28.fbx", "name": "s3n28", "pos": [0, 0, 0], "rot": [0, 0, 0]}]},
+  {"name": "Bld_S3_Kiosk28A", "static": true, "collider": "keep", "lightmap_scale": 1.0, "lightmapped": true, "cast_shadows": true,
+   "snap_to_ground": false, "items": [{"asset": "Models/Buildings/s3kiosk.fbx", "name": "s3kiosk", "pos": [0, 0, 0], "rot": [0, 0, 0]}]}
+ ]
+}

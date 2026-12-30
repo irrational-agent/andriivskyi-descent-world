@@ -1,0 +1,29 @@
+{
+ "groups": [
+  {
+   "name": "Bld_South_School",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/south_school.fbx",
+     "name": "south_school",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

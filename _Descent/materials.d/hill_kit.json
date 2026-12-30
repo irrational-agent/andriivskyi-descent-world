@@ -1,0 +1,67 @@
+{
+ "materials": [
+  {
+   "name": "M_HillKit_Stone",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "hill/hill_kit_stone_albedo.png",
+   "normal": "hill/hill_kit_stone_normal.png",
+   "ms": "hill/hill_kit_stone_ms.png",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_HillKit_Carved",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "hill/hill_kit_carved_albedo.png",
+   "normal": "hill/hill_kit_carved_normal.png",
+   "ms": "hill/hill_kit_carved_ms.png",
+   "smoothness": 0.4,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_HillKit_LanternGlass",
+   "shader": "transparent",
+   "color": "#5E8496A8",
+   "smoothness": 0.9,
+   "metallic": 0.05
+  },
+  {
+   "name": "M_HillKit_SlatWarm",
+   "shader": "standard",
+   "color": "#8E5F47",
+   "albedo": "Lib/wood_varnish/wood_varnish_albedo.png",
+   "normal": "Lib/wood_varnish/wood_varnish_normal.png",
+   "normal_scale": 0.6,
+   "smoothness": 0.36,
+   "metallic": 0,
+   "tile_m": 0.4
+  },
+  {
+   "name": "M_HillKit_SlatGreen",
+   "shader": "standard",
+   "color": "#2F6B46",
+   "albedo": "Lib/paint_wood/paint_wood_albedo.png",
+   "normal": "Lib/paint_wood/paint_wood_normal.png",
+   "ms": "Lib/paint_wood/paint_wood_ms.png",
+   "normal_scale": 0.7,
+   "smoothness": 0.4,
+   "metallic": 0,
+   "tile_m": 1.0,
+   "grain": "u"
+  },
+  {
+   "name": "M_HillKit_ChainFar",
+   "shader": "cutout",
+   "cutoff": 0.35,
+   "color": "#FFFFFF",
+   "albedo": "hill/hill_kit_chain_albedo_a.png",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "groups": [
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "name": "Alley_Canopies",
+   "items": [
+    {
+     "asset": "Models/Alley/alley_canopy_g1.fbx",
+     "name": "AlleyCanopy17_G1",
+     "pos": [
+      -20.551,
+      -16.767,
+      50.261
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g2.fbx",
+     "name": "AlleyCanopy17_G2",
+     "pos": [
+      0.097,
+      -18.586,
+      52.271
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g3.fbx",
+     "name": "AlleyCanopy17_G3",
+     "pos": [
+      18.807,
+      -19.227,
+      52.981
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g4.fbx",
+     "name": "AlleyCanopy17_G4",
+     "pos": [
+      32.553,
+      -18.895,
+      40.187
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g5.fbx",
+     "name": "AlleyCanopy17_G5",
+     "pos": [
+      38.88,
+      -18.25,
+      23.175
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g6.fbx",
+     "name": "AlleyCanopy17_G6",
+     "pos": [
+      43.397,
+      -17.65,
+      12.483
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g7.fbx",
+     "name": "AlleyCanopy17_G7",
+     "pos": [
+      52.034,
+      -16.646,
+      0.079
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g8.fbx",
+     "name": "AlleyCanopy17_G8",
+     "pos": [
+      71.044,
+      -14.921,
+      -9.408
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g9.fbx",
+     "name": "AlleyCanopy17_G9",
+     "pos": [
+      101.607,
+      -13.749,
+      -11.067
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "collider": "keep",
+   "lightmapped": false,
+   "lightmap_scale": 0.3,
+   "cast_shadows": true
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "name": "Alley_CanopyRoofs",
+   "items": [
+    {
+     "asset": "Models/Alley/alley_canopy_g1_roof.fbx",
+     "name": "AlleyCanopy17_G1_roof",
+     "pos": [
+      -20.551,
+      -16.767,
+      50.261
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g2_roof.fbx",
+     "name": "AlleyCanopy17_G2_roof",
+     "pos": [
+      0.097,
+      -18.586,
+      52.271
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g3_roof.fbx",
+     "name": "AlleyCanopy17_G3_roof",
+     "pos": [
+      18.807,
+      -19.227,
+      52.981
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g4_roof.fbx",
+     "name": "AlleyCanopy17_G4_roof",
+     "pos": [
+      32.553,
+      -18.895,
+      40.187
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g5_roof.fbx",
+     "name": "AlleyCanopy17_G5_roof",
+     "pos": [
+      38.88,
+      -18.25,
+      23.175
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g6_roof.fbx",
+     "name": "AlleyCanopy17_G6_roof",
+     "pos": [
+      43.397,
+      -17.65,
+      12.483
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g7_roof.fbx",
+     "name": "AlleyCanopy17_G7_roof",
+     "pos": [
+      52.034,
+      -16.646,
+      0.079
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g8_roof.fbx",
+     "name": "AlleyCanopy17_G8_roof",
+     "pos": [
+      71.044,
+      -14.921,
+      -9.408
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g9_roof.fbx",
+     "name": "AlleyCanopy17_G9_roof",
+     "pos": [
+      101.607,
+      -13.749,
+      -11.067
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "collider": "none",
+   "lightmapped": true,
+   "lightmap_scale": 0.4,
+   "cast_shadows": true
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "name": "Alley_CanopyMesh",
+   "items": [
+    {
+     "asset": "Models/Alley/alley_canopy_g1_mesh.fbx",
+     "name": "AlleyCanopy17_G1_mesh",
+     "pos": [
+      -20.551,
+      -16.767,
+      50.261
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g2_mesh.fbx",
+     "name": "AlleyCanopy17_G2_mesh",
+     "pos": [
+      0.097,
+      -18.586,
+      52.271
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g3_mesh.fbx",
+     "name": "AlleyCanopy17_G3_mesh",
+     "pos": [
+      18.807,
+      -19.227,
+      52.981
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g4_mesh.fbx",
+     "name": "AlleyCanopy17_G4_mesh",
+     "pos": [
+      32.553,
+      -18.895,
+      40.187
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g5_mesh.fbx",
+     "name": "AlleyCanopy17_G5_mesh",
+     "pos": [
+      38.88,
+      -18.25,
+      23.175
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g6_mesh.fbx",
+     "name": "AlleyCanopy17_G6_mesh",
+     "pos": [
+      43.397,
+      -17.65,
+      12.483
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g7_mesh.fbx",
+     "name": "AlleyCanopy17_G7_mesh",
+     "pos": [
+      52.034,
+      -16.646,
+      0.079
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g8_mesh.fbx",
+     "name": "AlleyCanopy17_G8_mesh",
+     "pos": [
+      71.044,
+      -14.921,
+      -9.408
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_canopy_g9_mesh.fbx",
+     "name": "AlleyCanopy17_G9_mesh",
+     "pos": [
+      101.607,
+      -13.749,
+      -11.067
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "collider": "none",
+   "lightmapped": false,
+   "lightmap_scale": 0.3,
+   "cast_shadows": false
+  }
+ ]
+}

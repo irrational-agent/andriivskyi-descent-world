@@ -1,0 +1,30 @@
+{
+ "lights": [
+  {
+   "name": "AlleyKiosk_0",
+   "type": "point",
+   "pos": [
+    -27.26,
+    -13.927,
+    55.825
+   ],
+   "color": "#FFDDB0",
+   "intensity": 1.2,
+   "range": 4.0,
+   "shadow_radius": 0.05
+  },
+  {
+   "name": "AlleyKiosk_1",
+   "type": "point",
+   "pos": [
+    -29.288,
+    -13.927,
+    56.368
+   ],
+   "color": "#FFDDB0",
+   "intensity": 1.2,
+   "range": 4.0,
+   "shadow_radius": 0.05
+  }
+ ]
+}

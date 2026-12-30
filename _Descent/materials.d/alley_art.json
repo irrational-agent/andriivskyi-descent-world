@@ -1,0 +1,28 @@
+{
+ "materials": [
+  {
+   "name": "M_AlleyArt_A",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "alley/art_a_albedo.png",
+   "normal": "alley/art_a_normal.png",
+   "ms": "alley/art_a_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "normal_scale": 1.0,
+   "tile_m": 1.0
+  },
+  {
+   "name": "M_AlleyArt_B",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "alley/art_b_albedo.png",
+   "normal": "alley/art_b_normal.png",
+   "ms": "alley/art_b_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "normal_scale": 1.0,
+   "tile_m": 1.0
+  }
+ ]
+}

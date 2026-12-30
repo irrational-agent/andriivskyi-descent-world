@@ -1,0 +1,83 @@
+{
+ "materials": [
+  {
+   "name": "M_SouthSchool_Wall",
+   "shader": "standard",
+   "color": "#B4C0CE",
+   "albedo": "bldsq/plaster_light_albedo.png",
+   "normal": "Lib/bldsq_plaster/bldsq_plaster_normal.png",
+   "ms": "Lib/bldsq_plaster/bldsq_plaster_ms.png",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 2.0,
+   "macro_m": 23,
+   "macro_strength": 0.1,
+   "grime": 0.18,
+   "grime_height_m": 1.1,
+   "streaks": 0.08
+  },
+  {
+   "name": "M_SouthSchool_Wing",
+   "shader": "standard",
+   "color": "#A9B6C5",
+   "albedo": "bldsq/plaster_light_albedo.png",
+   "normal": "Lib/bldsq_plaster/bldsq_plaster_normal.png",
+   "ms": "Lib/bldsq_plaster/bldsq_plaster_ms.png",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 2.0,
+   "macro_m": 29,
+   "macro_strength": 0.12,
+   "grime": 0.2,
+   "grime_height_m": 1.2,
+   "streaks": 0.1
+  },
+  {
+   "name": "M_SouthSchool_Trim",
+   "shader": "standard",
+   "color": "#E0DFDB",
+   "albedo": "bldsq/plaster_light_albedo.png",
+   "normal": "Lib/bldsq_plaster/bldsq_plaster_normal.png",
+   "ms": "Lib/bldsq_plaster/bldsq_plaster_ms.png",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 2.0,
+   "macro_m": 17,
+   "macro_strength": 0.1,
+   "streaks": 0.12
+  },
+  {
+   "name": "M_SouthSchool_Slab",
+   "shader": "standard",
+   "color": "#8D9297",
+   "albedo": "southschool/southschool_slab_albedo.png",
+   "normal": "bldsq/granite_slab_normal.png",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 4.4,
+   "macro_m": 19,
+   "macro_strength": 0.25,
+   "grime": 0.3,
+   "grime_height_m": 1.0,
+   "streaks": 0.35
+  },
+  {
+   "name": "M_SouthSchool_Glass",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "southschool/southschool_glass_albedo.png",
+   "smoothness": 0.93,
+   "metallic": 0.35,
+   "tile_m": 0
+  },
+  {
+   "name": "M_SouthSchool_Dirt",
+   "shader": "decal",
+   "color": "#FFFFFF",
+   "albedo": "southschool/southschool_dirt_albedo_a.png",
+   "smoothness": 0.05,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

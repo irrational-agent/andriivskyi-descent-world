@@ -1,0 +1,27 @@
+{
+ "groups": [
+  {"name": "Life_Traces_Cafe", "static": true, "collider": "none", "lightmapped": false, "cast_shadows": true, "snap_to_ground": true, "items": [
+   {"asset": "Models/Props/life_trace_table_a.fbx", "name": "Trace_CafeSet_No38_1", "pos": [-4.913, 0.0, -65.665], "rot": [0, 316.6, 0]},
+   {"asset": "Models/Props/life_trace_table_b.fbx", "name": "Trace_CafeSet_Cafe36_2", "pos": [-46.947, 0.0, -0.246], "rot": [0, 58.7, 0]}
+  ]},
+  {"name": "Life_Traces_Bend", "static": true, "collider": "none", "lightmapped": false, "cast_shadows": true, "snap_to_ground": false, "items": [
+   {"asset": "Models/Props/life_trace_bend.fbx", "name": "Trace_Bend", "pos": [-40.5, -16.9, 61.5], "rot": [0, 0, 0]}
+  ]},
+  {"name": "Life_Traces_Seats", "static": true, "collider": "none", "lightmapped": false, "cast_shadows": true, "snap_to_ground": true, "items": [
+   {"asset": "Models/Props/life_trace_cup_park.fbx", "name": "Trace_Bench_Square_1", "pos": [28.2, 0.0, -62.1], "rot": [0, 225.0, 0]},
+   {"asset": "Models/Props/life_trace_flowers.fbx", "name": "Trace_Bench_Box_3", "pos": [-8.131, 0.0, -58.047], "rot": [0, 226.3, 0]},
+   {"asset": "Models/Props/life_trace_book.fbx", "name": "Trace_Hill_F069_bench_plank", "pos": [-85.75, -0.01, -58.0], "rot": [0, 112.4, 0]},
+   {"asset": "Models/Props/life_trace_thermos_a.fbx", "name": "Trace_Chair4_S3g", "pos": [-119.0, 0.02, 84.47], "rot": [1.85, 8.24, 7.26]},
+   {"asset": "Models/Props/life_trace_knit_a.fbx", "name": "Trace_Chair_Gallery_1", "pos": [-18.196, -0.04, -20.573], "rot": [0, 235.5, 0]},
+   {"asset": "Models/Props/life_trace_knit_b.fbx", "name": "Trace_FleaChair_10", "pos": [-66.467, -0.001, 58.389], "rot": [-2.64, 217.7, -6.48]}
+  ]},
+  {"name": "Life_Traces_Fixed", "static": true, "collider": "none", "lightmapped": false, "cast_shadows": true, "snap_to_ground": false, "items": [
+   {"asset": "Models/Props/life_trace_table_c.fbx", "name": "Trace_CafeSet_No34Deck_1", "pos": [-54.05, -15.497, 35.85], "rot": [0, 4.0, 0]},
+   {"asset": "Models/Props/life_trace_painter.fbx", "name": "Trace_Easel_Walkway", "pos": [-8.532, -7.7, -28.389], "rot": [0, 215.5, 0]},
+   {"asset": "Models/Props/life_trace_tote.fbx", "name": "Trace_Bench_Terrace_N1", "pos": [-8.732, 0.0, 7.783], "rot": [0, 319.5, 0]},
+   {"asset": "Models/Props/life_trace_sketch.fbx", "name": "Trace_HillBench_S1", "pos": [-165.821, -16.22, 128.403], "rot": [0, 348.78, 0]},
+   {"asset": "Models/Props/life_trace_cup_alley.fbx", "name": "Trace_AlleyProps17_Bench_3", "pos": [31.97, -19.188, 59.92], "rot": [0.0, 52.0, 0.34]},
+   {"asset": "Models/Props/life_trace_thermos_b.fbx", "name": "Trace_Chair_Vendor_2", "pos": [7.21, -4.533, -99.89], "rot": [0.9, 88.27, 5.63]}
+  ]}
+ ]
+}

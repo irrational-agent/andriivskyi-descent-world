@@ -1,0 +1,378 @@
+{
+ "groups": [
+  {
+   "name": "Bld_34_No34",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_no34.fbx",
+     "name": "bld34_no34",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_No34South",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_no34s.fbx",
+     "name": "bld34_no34s",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_Cafe",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_cafe.fbx",
+     "name": "bld34_cafe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_Yard",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_yard.fbx",
+     "name": "bld34_yard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_34B",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_34b.fbx",
+     "name": "bld34_34b",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_34A",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_34a.fbx",
+     "name": "bld34_34a",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_No32",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_no32.fbx",
+     "name": "bld34_no32",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_W448",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_w448.fbx",
+     "name": "bld34_w448",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_No21",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_no21.fbx",
+     "name": "bld34_no21",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_No19",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_no19.fbx",
+     "name": "bld34_no19",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_Creeper19",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_creeper19.fbx",
+     "name": "bld34_creeper19",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_30A",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.12,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_30a.fbx",
+     "name": "bld34_30a",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_W155",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.12,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_w155.fbx",
+     "name": "bld34_w155",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_W366",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.1,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_w366.fbx",
+     "name": "bld34_w366",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_W1291",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.1,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_w1291.fbx",
+     "name": "bld34_w1291",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

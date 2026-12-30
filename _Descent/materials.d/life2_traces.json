@@ -1,0 +1,5 @@
+{
+ "materials": [
+  {"name": "M_LifeTraces", "shader": "standard", "color": "#FFFFFF", "albedo": "props/life_traces_albedo.png", "normal": "props/life_traces_normal.png", "normal_scale": 1.0, "ms": "props/life_traces_ms.png", "smoothness": 0.5, "metallic": 0, "tile_m": 0}
+ ]
+}

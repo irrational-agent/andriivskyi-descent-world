@@ -1,0 +1,159 @@
+{
+ "materials": [
+  {
+   "name": "M_Bld34_PassageWallA",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/passage_wall_a_albedo.png",
+   "normal": "bld34/passage_brick_normal.png",
+   "ao": "bld34/passage_brick_ao.png",
+   "ao_strength": 0.6,
+   "normal_scale": 0.8,
+   "smoothness": 0.22,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_PassageWallB",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/passage_wall_b_albedo.png",
+   "normal": "bld34/passage_brick_normal.png",
+   "ao": "bld34/passage_brick_ao.png",
+   "ao_strength": 0.6,
+   "normal_scale": 0.8,
+   "smoothness": 0.22,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_PassageWallC",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/passage_wall_c_albedo.png",
+   "normal": "bld34/passage_brick_normal.png",
+   "ao": "bld34/passage_brick_ao.png",
+   "ao_strength": 0.6,
+   "normal_scale": 0.8,
+   "smoothness": 0.22,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_PassageVault",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/passage_vault_albedo.png",
+   "normal": "bld34/passage_vault_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_PassageRender",
+   "shader": "standard",
+   "color": "#C9C8C4",
+   "albedo": "bld34/bld34_plaster_albedo.png",
+   "normal": "bld34/bld34_plaster_normal.png",
+   "ms": "bld34/bld34_plaster_ms.png",
+   "ao": "bld34/bld34_plaster_ao.png",
+   "ao_strength": 0.9,
+   "normal_scale": 2.2,
+   "smoothness": 0.1,
+   "metallic": 0,
+   "tile_m": 1.1,
+   "macro_m": 0.8,
+   "macro_strength": 0.4
+  },
+  {
+   "name": "M_Bld34_PassagePaver",
+   "shader": "standard",
+   "color": "#8E908F",
+   "albedo": "Lib/paver_sand/paver_sand_albedo.png",
+   "normal": "Lib/paver_sand/paver_sand_normal.png",
+   "ms": "Lib/paver_sand/paver_sand_ms.png",
+   "ao": "Lib/paver_sand/paver_sand_ao.png",
+   "ao_strength": 0.8,
+   "smoothness": 0.42,
+   "metallic": 0,
+   "tile_m": 1.2,
+   "macro_m": 2.6,
+   "macro_strength": 0.4
+  },
+  {
+   "name": "M_Bld34_PassageDirt",
+   "shader": "decal",
+   "color": "#FFFFFF",
+   "albedo": "alley/ground_decal_albedo.png",
+   "smoothness": 0.1,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_PassageIron",
+   "shader": "standard",
+   "color": "#2E2D2C",
+   "albedo": "Lib/castiron_paint/castiron_paint_albedo.png",
+   "normal": "Lib/castiron_paint/castiron_paint_normal.png",
+   "ms": "Lib/castiron_paint/castiron_paint_ms.png",
+   "smoothness": 0.5,
+   "metallic": 0,
+   "tile_m": 0.5
+  },
+  {
+   "name": "M_Bld34_PassageOpal",
+   "shader": "standard",
+   "color": "#CFC8B4",
+   "smoothness": 0.7,
+   "metallic": 0,
+   "emission": "#3A3022",
+   "emission_intensity": 0
+  },
+  {
+   "name": "M_Bld34_PassagePier",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/passage_pier_albedo.png",
+   "normal": "bld34/passage_pier_normal.png",
+   "smoothness": 0.24,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_PassageSigns",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/passage_signs_albedo.png",
+   "smoothness": 0.45,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_PassageDuct",
+   "shader": "standard",
+   "color": "#DEDCD5",
+   "smoothness": 0.45,
+   "metallic": 0
+  },
+  {
+   "name": "M_Bld34_GrilleCard",
+   "shader": "decal",
+   "render_queue": 2990,
+   "grazing_alpha": 1.0,
+   "color": "#FFFFFF",
+   "albedo": "bld34/passage_grillecard_albedo.png",
+   "smoothness": 0.0,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Bld34_PassagePlate",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "bld34/passage_plate_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

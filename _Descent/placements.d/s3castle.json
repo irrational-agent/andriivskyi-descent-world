@@ -1,0 +1,54 @@
+{
+ "groups": [
+  {
+   "name": "Bld_S3_Castle",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/s3castle.fbx",
+     "name": "s3castle",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_S3_CastleWall",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/s3castle_wall.fbx",
+     "name": "s3castle_wall",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

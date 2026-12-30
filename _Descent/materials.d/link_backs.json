@@ -1,0 +1,93 @@
+{
+ "materials": [
+  {
+   "name": "M_Link_BacksBrick",
+   "shader": "standard",
+   "color": "#DCDCDC",
+   "albedo": "link/backs_brick_albedo.png",
+   "normal": "link/backs_brick_normal.png",
+   "ms": "link/backs_brick_ms.png",
+   "smoothness": 0.22,
+   "metallic": 0,
+   "tile_m": 4.0,
+   "grime": 0.2,
+   "streaks": 0.3,
+   "color_gain": [
+    0.95,
+    1.04,
+    1.22
+   ]
+  },
+  {
+   "name": "M_Link_BacksAtlas",
+   "shader": "cutout",
+   "color": "#FFFFFF",
+   "albedo": "link/backs_atlas_albedo_a.png",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 0,
+   "cutoff": 0.5
+  },
+  {
+   "name": "M_Link_BackOchre",
+   "shader": "standard",
+   "color": "#C9B088",
+   "albedo": "bld34/bld34_brickp_albedo.png",
+   "normal": "bld34/bld34_brickp_normal.png",
+   "ms": "bld34/bld34_brickp_ms.png",
+   "ao": "bld34/bld34_brickp_ao.png",
+   "ao_strength": 0.4,
+   "normal_scale": 1.0,
+   "smoothness": 0.28,
+   "metallic": 0,
+   "tile_m": 1.08,
+   "height": "bld34/bld34_brickp_height.png",
+   "parallax_m": 0.0025,
+   "grime": 0.2,
+   "grime_height_m": 1.0,
+   "streaks": 0.3,
+   "macro_m": 4.0,
+   "macro_strength": 0.15
+  },
+  {
+   "name": "M_Link_BackSmooth",
+   "shader": "standard",
+   "color": "#CBB28C",
+   "albedo": "bld34/bld34_plasterw_albedo.png",
+   "normal": "bld34/bld34_plaster_normal.png",
+   "ms": "bld34/bld34_plaster_ms.png",
+   "ao": "bld34/bld34_plaster_ao.png",
+   "ao_strength": 0.4,
+   "normal_scale": 1.0,
+   "smoothness": 0.22,
+   "metallic": 0,
+   "tile_m": 2.0,
+   "grime": 0.2,
+   "grime_height_m": 1.0,
+   "streaks": 0.25,
+   "macro_m": 4.0,
+   "macro_strength": 0.15
+  },
+  {
+   "name": "M_Link_BackPlaster",
+   "shader": "standard",
+   "color": "#D6C8A8",
+   "albedo": "bld34/bld34_plaster_albedo.png",
+   "normal": "bld34/bld34_plaster_normal.png",
+   "ms": "bld34/bld34_plaster_ms.png",
+   "ao": "bld34/bld34_plaster_ao.png",
+   "ao_strength": 0.4,
+   "normal_scale": 1.0,
+   "smoothness": 0.13,
+   "metallic": 0,
+   "tile_m": 2.0
+  },
+  {
+   "name": "M_Link_BackBlue",
+   "shader": "standard",
+   "color": "#1F5FAF",
+   "smoothness": 0.35,
+   "metallic": 0
+  }
+ ]
+}

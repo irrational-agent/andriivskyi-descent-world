@@ -1,0 +1,44 @@
+{
+ "materials": [
+  {
+   "name": "M_AlleyProps_A",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "alley/props_a_albedo.png",
+   "normal": "alley/props_a_normal.png",
+   "ms": "alley/props_a_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_AlleyProps_B",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "alley/props_b_albedo.png",
+   "normal": "alley/props_b_normal.png",
+   "ms": "alley/props_b_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_AlleyProps_Flora",
+   "shader": "foliage",
+   "color": "#FFFFFF",
+   "albedo": "alley/props_flora_leaf_albedo_a.png",
+   "cutoff": 0.42,
+   "wind": 0.12,
+   "translucency": 0.3,
+   "smoothness": 0.18,
+   "metallic": 0,
+   "tile_m": 0,
+   "crown_radius": 1.0,
+   "inner_occlusion": 0.0,
+   "hue_variation": 0,
+   "cluster_variation": 0,
+   "saturation": 1.0,
+   "shade_through": 0.15
+  }
+ ]
+}

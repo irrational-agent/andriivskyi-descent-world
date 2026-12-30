@@ -1,0 +1,8 @@
+{"groups": [{"name": "Props_Hill_Stones_Found", "static": true, "collider": "keep", "lightmap_scale": 1, "lightmapped": false, "cast_shadows": true, "snap_to_ground": false,
+  "items": [
+   {"asset": "Models/Hill/hill_found_n.fbx", "name": "Found_N", "pos": [0, 0, 0], "rot": [0, 0, 0]},
+   {"asset": "Models/Hill/hill_found_e.fbx", "name": "Found_E", "pos": [0, 0, 0], "rot": [0, 0, 0]},
+   {"asset": "Models/Hill/hill_found_s.fbx", "name": "Found_S", "pos": [0, 0, 0], "rot": [0, 0, 0]},
+   {"asset": "Models/Hill/hill_found_w.fbx", "name": "Found_W", "pos": [0, 0, 0], "rot": [0, 0, 0]},
+   {"asset": "Models/Hill/hill_found_cafesteps.fbx", "name": "Found_CafeSteps", "pos": [0, 0, 0], "rot": [0, 0, 0]}
+  ]}]}

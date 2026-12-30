@@ -1,0 +1,79 @@
+{
+ "groups": [
+  {
+   "name": "Bld_S3_No22",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/s3n22.fbx",
+     "name": "s3n22",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_S3_Beyond",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/s3beyond.fbx",
+     "name": "s3beyond",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_S3_Voz",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.25,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/s3n22_voz.fbx",
+     "name": "s3n22_voz",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

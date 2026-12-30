@@ -1,0 +1,5315 @@
+{
+ "groups": [
+  {
+   "name": "Vista_TerrainNear",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Ground/vista_terrain_near.fbx",
+     "name": "vista_terrainnear",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.03
+  },
+  {
+   "name": "Vista_TerrainMid",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Ground/vista_terrain_mid.fbx",
+     "name": "vista_terrainmid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.005
+  },
+  {
+   "name": "Vista_TerrainFar",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Ground/vista_terrain_far.fbx",
+     "name": "vista_terrainfar",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.0015
+  },
+  {
+   "name": "Vista_Water",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Ground/vista_water.fbx",
+     "name": "vista_water",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.002
+  },
+  {
+   "name": "Vista_Skirt",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Ground/vista_skirt.fbx",
+     "name": "vista_skirt",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": false
+  },
+  {
+   "name": "Vista_Canopy",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Ground/vista_canopy.fbx",
+     "name": "vista_canopy",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.1
+  },
+  {
+   "name": "Vista_CanopyMid",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Ground/vista_canopy_mid.fbx",
+     "name": "vista_canopymid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": false
+  },
+  {
+   "name": "Vista_City",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Buildings/vista_city.fbx",
+     "name": "vista_city",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.06
+  },
+  {
+   "name": "Vista_CityFront",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Buildings/vista_city_front.fbx",
+     "name": "vista_cityfront",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.1
+  },
+  {
+   "name": "Vista_Voz",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Buildings/vista_voz.fbx",
+     "name": "vista_voz",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.15
+  },
+  {
+   "name": "Vista_CityCoreEdge",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Buildings/vista_city_coreedge.fbx",
+     "name": "vista_citycoreedge",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.1
+  },
+  {
+   "name": "Vista_CityRing",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Buildings/vista_city_ring.fbx",
+     "name": "vista_cityring",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.02
+  },
+  {
+   "name": "Vista_Towers",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Buildings/vista_towers.fbx",
+     "name": "vista_towers",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.02
+  },
+  {
+   "name": "Vista_Landmarks",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Monuments/vista_landmarks.fbx",
+     "name": "vista_landmarks",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": true,
+   "lightmap_scale": 0.4
+  },
+  {
+   "name": "Vista_Lattice",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Monuments/vista_lattice.fbx",
+     "name": "vista_lattice",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": false
+  },
+  {
+   "name": "Vista_Bridges",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Monuments/vista_bridges.fbx",
+     "name": "vista_bridges",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": false
+  },
+  {
+   "name": "Vista_BridgeCables",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/vista_bridge_cables.fbx",
+     "name": "vista_bridgecables",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": false
+  },
+  {
+   "name": "vista_steel",
+   "static": true,
+   "collider": "none",
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Monuments/vista_steel.fbx",
+     "name": "vista_steel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "lightmapped": false
+  },
+  {
+   "name": "VegVista_EdgeTree",
+   "static": false,
+   "collider": "keep",
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": []
+  },
+  {
+   "name": "VegVista_Trees",
+   "static": false,
+   "collider": "keep",
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_a_ol.fbx",
+     "name": "vista_far_tilia_a_ol_019",
+     "pos": [
+      183.36,
+      -16.7,
+      -48.38
+     ],
+     "rot": [
+      0,
+      346.6,
+      0
+     ],
+     "scale": [
+      1.148
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_far_tilia_b_ol_020",
+     "pos": [
+      125.14,
+      4.46,
+      -172.74
+     ],
+     "rot": [
+      0,
+      163.3,
+      0
+     ],
+     "scale": [
+      0.941
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_far_acer_a_021",
+     "pos": [
+      172.32,
+      -56.04,
+      86.48
+     ],
+     "rot": [
+      0,
+      41.5,
+      0
+     ],
+     "scale": [
+      0.872
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_far_tilia_b_022",
+     "pos": [
+      181.38,
+      -54.69,
+      81.32
+     ],
+     "rot": [
+      0,
+      186.5,
+      0
+     ],
+     "scale": [
+      0.893
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_b_ol.fbx",
+     "name": "vista_far_acer_b_ol_023",
+     "pos": [
+      191.98,
+      -52.61,
+      74.74
+     ],
+     "rot": [
+      0,
+      25.1,
+      0
+     ],
+     "scale": [
+      0.936
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_aesculus_c.fbx",
+     "name": "vista_far_aesculus_c_026",
+     "pos": [
+      19.36,
+      -66.06,
+      191.83
+     ],
+     "rot": [
+      0,
+      240.0,
+      0
+     ],
+     "scale": [
+      1.133
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_far_acer_a_dk_027",
+     "pos": [
+      29.22,
+      -65.66,
+      186.88
+     ],
+     "rot": [
+      0,
+      207.9,
+      0
+     ],
+     "scale": [
+      1.07
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_c_dk.fbx",
+     "name": "vista_far_tilia_c_dk_055",
+     "pos": [
+      165.0,
+      -11.4,
+      -64.0
+     ],
+     "rot": [
+      0,
+      93.4,
+      0
+     ],
+     "scale": [
+      0.9
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_b_dk.fbx",
+     "name": "vista_far_robinia_b_dk_060",
+     "pos": [
+      168.62,
+      -12.37,
+      -56.34
+     ],
+     "rot": [
+      0,
+      104.0,
+      0
+     ],
+     "scale": [
+      1.137
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_c_ol.fbx",
+     "name": "vista_far_tilia_c_ol_064",
+     "pos": [
+      166.57,
+      -13.46,
+      -48.26
+     ],
+     "rot": [
+      0,
+      174.7,
+      0
+     ],
+     "scale": [
+      0.962
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_far_acer_a_dk_065",
+     "pos": [
+      174.11,
+      -14.57,
+      -48.37
+     ],
+     "rot": [
+      0,
+      255.1,
+      0
+     ],
+     "scale": [
+      1.152
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_far_robinia_a_070",
+     "pos": [
+      166.72,
+      -15.47,
+      -42.05
+     ],
+     "rot": [
+      0,
+      255.3,
+      0
+     ],
+     "scale": [
+      1.008
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_far_acer_a_071",
+     "pos": [
+      177.05,
+      -17.18,
+      -39.94
+     ],
+     "rot": [
+      0,
+      64.7,
+      0
+     ],
+     "scale": [
+      0.959
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_far_fraxinus_d_ol_075",
+     "pos": [
+      166.03,
+      -16.07,
+      -31.05
+     ],
+     "rot": [
+      0,
+      52.0,
+      0
+     ],
+     "scale": [
+      0.9
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_far_fraxinus_d_dk_076",
+     "pos": [
+      174.48,
+      -17.15,
+      -33.25
+     ],
+     "rot": [
+      0,
+      131.6,
+      0
+     ],
+     "scale": [
+      1.07
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_c_dk.fbx",
+     "name": "vista_far_tilia_c_dk_081",
+     "pos": [
+      169.08,
+      -16.69,
+      -25.26
+     ],
+     "rot": [
+      0,
+      129.1,
+      0
+     ],
+     "scale": [
+      1.06
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_aesculus_b.fbx",
+     "name": "vista_far_aesculus_b_082",
+     "pos": [
+      175.03,
+      -17.8,
+      -25.25
+     ],
+     "rot": [
+      0,
+      247.3,
+      0
+     ],
+     "scale": [
+      1.18
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_c_ol.fbx",
+     "name": "vista_far_tilia_c_ol_083",
+     "pos": [
+      181.13,
+      -19.17,
+      -23.69
+     ],
+     "rot": [
+      0,
+      54.3,
+      0
+     ],
+     "scale": [
+      0.931
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_b_dk.fbx",
+     "name": "vista_far_acer_b_dk_087",
+     "pos": [
+      169.04,
+      -17.45,
+      -15.97
+     ],
+     "rot": [
+      0,
+      25.6,
+      0
+     ],
+     "scale": [
+      1.177
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_far_acer_c_dk_088",
+     "pos": [
+      172.84,
+      -18.21,
+      -16.12
+     ],
+     "rot": [
+      0,
+      128.7,
+      0
+     ],
+     "scale": [
+      1.19
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_far_fraxinus_d_089",
+     "pos": [
+      181.74,
+      -20.22,
+      -16.65
+     ],
+     "rot": [
+      0,
+      2.8,
+      0
+     ],
+     "scale": [
+      1.131
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_c.fbx",
+     "name": "vista_far_tilia_c_093",
+     "pos": [
+      168.9,
+      -18.25,
+      -10.15
+     ],
+     "rot": [
+      0,
+      287.2,
+      0
+     ],
+     "scale": [
+      0.982
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_far_robinia_a_dk_094",
+     "pos": [
+      177.16,
+      -20.48,
+      -7.72
+     ],
+     "rot": [
+      0,
+      63.8,
+      0
+     ],
+     "scale": [
+      1.182
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_far_fraxinus_d_dk_095",
+     "pos": [
+      183.52,
+      -22.11,
+      -8.52
+     ],
+     "rot": [
+      0,
+      204.8,
+      0
+     ],
+     "scale": [
+      1.098
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_b_dk.fbx",
+     "name": "vista_far_acer_b_dk_098",
+     "pos": [
+      166.16,
+      -20.08,
+      -0.09
+     ],
+     "rot": [
+      0,
+      215.2,
+      0
+     ],
+     "scale": [
+      1.005
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_b_ol.fbx",
+     "name": "vista_far_fraxinus_b_ol_099",
+     "pos": [
+      173.34,
+      -20.87,
+      -2.14
+     ],
+     "rot": [
+      0,
+      55.5,
+      0
+     ],
+     "scale": [
+      1.004
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_far_acer_c_ol_100",
+     "pos": [
+      181.09,
+      -22.97,
+      -0.9
+     ],
+     "rot": [
+      0,
+      234.0,
+      0
+     ],
+     "scale": [
+      1.048
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_aesculus_b.fbx",
+     "name": "vista_far_aesculus_b_101",
+     "pos": [
+      165.62,
+      -22.26,
+      7.8
+     ],
+     "rot": [
+      0,
+      119.1,
+      0
+     ],
+     "scale": [
+      1.024
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_far_acer_c_102",
+     "pos": [
+      174.23,
+      -23.27,
+      5.99
+     ],
+     "rot": [
+      0,
+      52.2,
+      0
+     ],
+     "scale": [
+      0.998
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_far_robinia_a_103",
+     "pos": [
+      184.1,
+      -25.82,
+      5.81
+     ],
+     "rot": [
+      0,
+      295.5,
+      0
+     ],
+     "scale": [
+      1.054
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_far_robinia_a_104",
+     "pos": [
+      166.52,
+      -24.63,
+      15.24
+     ],
+     "rot": [
+      0,
+      196.8,
+      0
+     ],
+     "scale": [
+      0.942
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_far_robinia_a_105",
+     "pos": [
+      174.89,
+      -25.68,
+      13.58
+     ],
+     "rot": [
+      0,
+      233.8,
+      0
+     ],
+     "scale": [
+      0.997
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_a.fbx",
+     "name": "vista_far_tilia_a_106",
+     "pos": [
+      181.37,
+      -27.53,
+      15.28
+     ],
+     "rot": [
+      0,
+      20.3,
+      0
+     ],
+     "scale": [
+      1.146
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_far_robinia_a_ol_107",
+     "pos": [
+      166.25,
+      -27.78,
+      24.89
+     ],
+     "rot": [
+      0,
+      193.3,
+      0
+     ],
+     "scale": [
+      0.99
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_far_fraxinus_d_ol_108",
+     "pos": [
+      175.9,
+      -28.16,
+      21.55
+     ],
+     "rot": [
+      0,
+      113.3,
+      0
+     ],
+     "scale": [
+      0.967
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_far_acer_a_dk_109",
+     "pos": [
+      185.11,
+      -30.93,
+      24.16
+     ],
+     "rot": [
+      0,
+      42.2,
+      0
+     ],
+     "scale": [
+      0.996
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_aesculus_b_ol.fbx",
+     "name": "vista_far_aesculus_b_ol_110",
+     "pos": [
+      165.27,
+      -30.01,
+      31.07
+     ],
+     "rot": [
+      0,
+      227.5,
+      0
+     ],
+     "scale": [
+      1.148
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_aesculus_b_ol.fbx",
+     "name": "vista_far_aesculus_b_ol_111",
+     "pos": [
+      175.74,
+      -30.57,
+      28.91
+     ],
+     "rot": [
+      0,
+      334.3,
+      0
+     ],
+     "scale": [
+      1.039
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_far_robinia_a_112",
+     "pos": [
+      184.19,
+      -32.24,
+      28.91
+     ],
+     "rot": [
+      0,
+      186.5,
+      0
+     ],
+     "scale": [
+      1.007
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_far_acer_a_dk_113",
+     "pos": [
+      164.98,
+      -33.35,
+      38.69
+     ],
+     "rot": [
+      0,
+      232.8,
+      0
+     ],
+     "scale": [
+      1.098
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_far_robinia_a_114",
+     "pos": [
+      175.16,
+      -33.8,
+      37.69
+     ],
+     "rot": [
+      0,
+      316.0,
+      0
+     ],
+     "scale": [
+      1.058
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_a.fbx",
+     "name": "vista_far_tilia_a_115",
+     "pos": [
+      184.14,
+      -35.53,
+      39.53
+     ],
+     "rot": [
+      0,
+      333.5,
+      0
+     ],
+     "scale": [
+      1.015
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_aesculus_b_ol.fbx",
+     "name": "vista_far_aesculus_b_ol_116",
+     "pos": [
+      165.11,
+      -38.21,
+      48.64
+     ],
+     "rot": [
+      0,
+      91.0,
+      0
+     ],
+     "scale": [
+      1.195
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_b_ol.fbx",
+     "name": "vista_far_fraxinus_b_ol_117",
+     "pos": [
+      174.29,
+      -38.53,
+      48.56
+     ],
+     "rot": [
+      0,
+      301.7,
+      0
+     ],
+     "scale": [
+      1.085
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_far_fraxinus_d_118",
+     "pos": [
+      165.28,
+      -40.71,
+      55.84
+     ],
+     "rot": [
+      0,
+      109.3,
+      0
+     ],
+     "scale": [
+      0.97
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_001",
+     "pos": [
+      -212.54,
+      -25.17,
+      -18.21
+     ],
+     "rot": [
+      0,
+      198.4,
+      0
+     ],
+     "scale": [
+      0.7
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_002",
+     "pos": [
+      -205.11,
+      -24.83,
+      -15.89
+     ],
+     "rot": [
+      0,
+      114.7,
+      0
+     ],
+     "scale": [
+      0.749
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_008",
+     "pos": [
+      -230.13,
+      -27.03,
+      -10.71
+     ],
+     "rot": [
+      0,
+      139.7,
+      0
+     ],
+     "scale": [
+      0.658
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_009",
+     "pos": [
+      -222.08,
+      -26.64,
+      -8.81
+     ],
+     "rot": [
+      0,
+      271.8,
+      0
+     ],
+     "scale": [
+      0.645
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_010",
+     "pos": [
+      -213.42,
+      -26.24,
+      -9.25
+     ],
+     "rot": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": [
+      0.772
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_011",
+     "pos": [
+      -203.84,
+      -25.88,
+      -10.53
+     ],
+     "rot": [
+      0,
+      12.3,
+      0
+     ],
+     "scale": [
+      0.888
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_017",
+     "pos": [
+      -209.61,
+      -27.15,
+      -1.02
+     ],
+     "rot": [
+      0,
+      169.9,
+      0
+     ],
+     "scale": [
+      0.913
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_018",
+     "pos": [
+      -203.01,
+      -27.26,
+      -1.64
+     ],
+     "rot": [
+      0,
+      170.7,
+      0
+     ],
+     "scale": [
+      0.924
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_019",
+     "pos": [
+      -195.37,
+      -27.13,
+      -2.22
+     ],
+     "rot": [
+      0,
+      93.0,
+      0
+     ],
+     "scale": [
+      0.667
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_024",
+     "pos": [
+      -196.07,
+      -28.74,
+      4.83
+     ],
+     "rot": [
+      0,
+      281.7,
+      0
+     ],
+     "scale": [
+      0.846
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_025",
+     "pos": [
+      -189.55,
+      -28.5,
+      5.39
+     ],
+     "rot": [
+      0,
+      109.8,
+      0
+     ],
+     "scale": [
+      0.936
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_026",
+     "pos": [
+      -179.92,
+      -26.43,
+      4.35
+     ],
+     "rot": [
+      0,
+      300.7,
+      0
+     ],
+     "scale": [
+      0.63
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_027",
+     "pos": [
+      -170.95,
+      -24.87,
+      6.23
+     ],
+     "rot": [
+      0,
+      114.0,
+      0
+     ],
+     "scale": [
+      0.911
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_028",
+     "pos": [
+      -188.5,
+      -30.52,
+      14.09
+     ],
+     "rot": [
+      0,
+      243.9,
+      0
+     ],
+     "scale": [
+      0.787
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_029",
+     "pos": [
+      -180.07,
+      -29.65,
+      16.07
+     ],
+     "rot": [
+      0,
+      162.4,
+      0
+     ],
+     "scale": [
+      0.798
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_030",
+     "pos": [
+      -297.86,
+      -39.68,
+      63.6
+     ],
+     "rot": [
+      0,
+      303.1,
+      0
+     ],
+     "scale": [
+      0.93
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_031",
+     "pos": [
+      -291.01,
+      -38.94,
+      63.48
+     ],
+     "rot": [
+      0,
+      18.0,
+      0
+     ],
+     "scale": [
+      0.713
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_032",
+     "pos": [
+      -301.51,
+      -39.18,
+      68.48
+     ],
+     "rot": [
+      0,
+      43.6,
+      0
+     ],
+     "scale": [
+      0.939
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_033",
+     "pos": [
+      -293.6,
+      -37.8,
+      72.17
+     ],
+     "rot": [
+      0,
+      155.8,
+      0
+     ],
+     "scale": [
+      0.646
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_034",
+     "pos": [
+      -284.03,
+      -37.77,
+      67.79
+     ],
+     "rot": [
+      0,
+      73.5,
+      0
+     ],
+     "scale": [
+      0.746
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_035",
+     "pos": [
+      -277.29,
+      -36.78,
+      71.08
+     ],
+     "rot": [
+      0,
+      357.5,
+      0
+     ],
+     "scale": [
+      0.764
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_036",
+     "pos": [
+      -299.26,
+      -37.63,
+      75.93
+     ],
+     "rot": [
+      0,
+      130.4,
+      0
+     ],
+     "scale": [
+      0.775
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_037",
+     "pos": [
+      -292.9,
+      -35.67,
+      80.16
+     ],
+     "rot": [
+      0,
+      34.9,
+      0
+     ],
+     "scale": [
+      0.946
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_038",
+     "pos": [
+      -282.33,
+      -34.59,
+      79.86
+     ],
+     "rot": [
+      0,
+      263.0,
+      0
+     ],
+     "scale": [
+      0.8
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_039",
+     "pos": [
+      -278.29,
+      -35.08,
+      77.29
+     ],
+     "rot": [
+      0,
+      244.4,
+      0
+     ],
+     "scale": [
+      0.641
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_040",
+     "pos": [
+      -269.77,
+      -35.04,
+      76.54
+     ],
+     "rot": [
+      0,
+      31.2,
+      0
+     ],
+     "scale": [
+      0.843
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_041",
+     "pos": [
+      -261.53,
+      -34.8,
+      77.79
+     ],
+     "rot": [
+      0,
+      57.1,
+      0
+     ],
+     "scale": [
+      0.744
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_042",
+     "pos": [
+      -251.12,
+      -35.6,
+      78.86
+     ],
+     "rot": [
+      0,
+      346.3,
+      0
+     ],
+     "scale": [
+      0.853
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_dk.fbx",
+     "name": "vista_st3_fraxinus_a_dk_043",
+     "pos": [
+      -246.38,
+      -36.23,
+      79.9
+     ],
+     "rot": [
+      0,
+      284.1,
+      0
+     ],
+     "scale": [
+      0.95
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_044",
+     "pos": [
+      -300.49,
+      -34.54,
+      86.08
+     ],
+     "rot": [
+      0,
+      287.6,
+      0
+     ],
+     "scale": [
+      0.897
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_045",
+     "pos": [
+      -293.6,
+      -33.77,
+      86.5
+     ],
+     "rot": [
+      0,
+      99.5,
+      0
+     ],
+     "scale": [
+      0.88
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_046",
+     "pos": [
+      -285.04,
+      -33.28,
+      84.91
+     ],
+     "rot": [
+      0,
+      355.1,
+      0
+     ],
+     "scale": [
+      0.704
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_047",
+     "pos": [
+      -274.78,
+      -32.19,
+      86.5
+     ],
+     "rot": [
+      0,
+      240.3,
+      0
+     ],
+     "scale": [
+      0.826
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_048",
+     "pos": [
+      -266.4,
+      -32.05,
+      87.3
+     ],
+     "rot": [
+      0,
+      16.2,
+      0
+     ],
+     "scale": [
+      0.646
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_049",
+     "pos": [
+      -262.19,
+      -32.19,
+      87.79
+     ],
+     "rot": [
+      0,
+      217.2,
+      0
+     ],
+     "scale": [
+      0.691
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_050",
+     "pos": [
+      -252.91,
+      -33.82,
+      86.83
+     ],
+     "rot": [
+      0,
+      308.9,
+      0
+     ],
+     "scale": [
+      0.881
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_051",
+     "pos": [
+      -244.2,
+      -36.24,
+      83.89
+     ],
+     "rot": [
+      0,
+      309.8,
+      0
+     ],
+     "scale": [
+      0.748
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_052",
+     "pos": [
+      -237.9,
+      -37.15,
+      87.83
+     ],
+     "rot": [
+      0,
+      271.7,
+      0
+     ],
+     "scale": [
+      0.826
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_053",
+     "pos": [
+      -301.14,
+      -31.55,
+      93.87
+     ],
+     "rot": [
+      0,
+      185.0,
+      0
+     ],
+     "scale": [
+      0.793
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_054",
+     "pos": [
+      -292.97,
+      -30.66,
+      94.64
+     ],
+     "rot": [
+      0,
+      353.6,
+      0
+     ],
+     "scale": [
+      0.631
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_055",
+     "pos": [
+      -282.58,
+      -29.46,
+      95.91
+     ],
+     "rot": [
+      0,
+      332.2,
+      0
+     ],
+     "scale": [
+      0.862
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_056",
+     "pos": [
+      -275.15,
+      -30.45,
+      92.42
+     ],
+     "rot": [
+      0,
+      158.0,
+      0
+     ],
+     "scale": [
+      0.851
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_057",
+     "pos": [
+      -267.09,
+      -30.47,
+      93.94
+     ],
+     "rot": [
+      0,
+      120.4,
+      0
+     ],
+     "scale": [
+      0.695
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_058",
+     "pos": [
+      -258.59,
+      -31.89,
+      91.77
+     ],
+     "rot": [
+      0,
+      48.6,
+      0
+     ],
+     "scale": [
+      0.901
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_059",
+     "pos": [
+      -250.22,
+      -33.88,
+      93.29
+     ],
+     "rot": [
+      0,
+      172.5,
+      0
+     ],
+     "scale": [
+      0.698
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_060",
+     "pos": [
+      -245.45,
+      -35.43,
+      96.17
+     ],
+     "rot": [
+      0,
+      218.8,
+      0
+     ],
+     "scale": [
+      0.756
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_061",
+     "pos": [
+      -300.63,
+      -27.35,
+      103.92
+     ],
+     "rot": [
+      0,
+      300.1,
+      0
+     ],
+     "scale": [
+      0.867
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_062",
+     "pos": [
+      -293.43,
+      -28.56,
+      100.05
+     ],
+     "rot": [
+      0,
+      330.6,
+      0
+     ],
+     "scale": [
+      0.72
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_063",
+     "pos": [
+      -285.34,
+      -28.18,
+      100.0
+     ],
+     "rot": [
+      0,
+      114.2,
+      0
+     ],
+     "scale": [
+      0.849
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_064",
+     "pos": [
+      -277.16,
+      -27.8,
+      102.17
+     ],
+     "rot": [
+      0,
+      227.3,
+      0
+     ],
+     "scale": [
+      0.87
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_st3_fraxinus_d_ol_065",
+     "pos": [
+      -269.11,
+      -28.53,
+      103.57
+     ],
+     "rot": [
+      0,
+      217.9,
+      0
+     ],
+     "scale": [
+      0.814
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_066",
+     "pos": [
+      -259.02,
+      -30.83,
+      100.73
+     ],
+     "rot": [
+      0,
+      239.3,
+      0
+     ],
+     "scale": [
+      0.888
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_067",
+     "pos": [
+      -253.43,
+      -32.57,
+      101.56
+     ],
+     "rot": [
+      0,
+      96.2,
+      0
+     ],
+     "scale": [
+      0.68
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_068",
+     "pos": [
+      -246.05,
+      -35.39,
+      100.55
+     ],
+     "rot": [
+      0,
+      108.3,
+      0
+     ],
+     "scale": [
+      0.753
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_069",
+     "pos": [
+      -300.68,
+      -25.24,
+      109.71
+     ],
+     "rot": [
+      0,
+      332.6,
+      0
+     ],
+     "scale": [
+      0.713
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_070",
+     "pos": [
+      -290.6,
+      -25.42,
+      108.98
+     ],
+     "rot": [
+      0,
+      142.5,
+      0
+     ],
+     "scale": [
+      0.691
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_071",
+     "pos": [
+      -284.41,
+      -25.37,
+      110.8
+     ],
+     "rot": [
+      0,
+      285.8,
+      0
+     ],
+     "scale": [
+      0.672
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_072",
+     "pos": [
+      -277.1,
+      -26.35,
+      110.67
+     ],
+     "rot": [
+      0,
+      12.1,
+      0
+     ],
+     "scale": [
+      0.861
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_073",
+     "pos": [
+      -269.0,
+      -28.05,
+      109.01
+     ],
+     "rot": [
+      0,
+      335.8,
+      0
+     ],
+     "scale": [
+      0.825
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_074",
+     "pos": [
+      -257.65,
+      -31.27,
+      109.17
+     ],
+     "rot": [
+      0,
+      90.0,
+      0
+     ],
+     "scale": [
+      0.912
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_075",
+     "pos": [
+      -253.73,
+      -33.02,
+      110.03
+     ],
+     "rot": [
+      0,
+      42.3,
+      0
+     ],
+     "scale": [
+      0.806
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_076",
+     "pos": [
+      -299.85,
+      -23.35,
+      117.42
+     ],
+     "rot": [
+      0,
+      317.4,
+      0
+     ],
+     "scale": [
+      0.685
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_077",
+     "pos": [
+      -293.94,
+      -23.51,
+      117.84
+     ],
+     "rot": [
+      0,
+      310.4,
+      0
+     ],
+     "scale": [
+      0.939
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a.fbx",
+     "name": "vista_st3_fraxinus_a_078",
+     "pos": [
+      -283.34,
+      -24.9,
+      115.99
+     ],
+     "rot": [
+      0,
+      295.3,
+      0
+     ],
+     "scale": [
+      0.651
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_079",
+     "pos": [
+      -276.57,
+      -26.24,
+      117.45
+     ],
+     "rot": [
+      0,
+      297.3,
+      0
+     ],
+     "scale": [
+      0.827
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_080",
+     "pos": [
+      -266.14,
+      -28.95,
+      115.92
+     ],
+     "rot": [
+      0,
+      188.4,
+      0
+     ],
+     "scale": [
+      0.729
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a.fbx",
+     "name": "vista_st3_fraxinus_a_081",
+     "pos": [
+      -261.95,
+      -30.45,
+      116.66
+     ],
+     "rot": [
+      0,
+      94.2,
+      0
+     ],
+     "scale": [
+      0.785
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_082",
+     "pos": [
+      -305.91,
+      -23.46,
+      127.08
+     ],
+     "rot": [
+      0,
+      118.0,
+      0
+     ],
+     "scale": [
+      0.623
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_083",
+     "pos": [
+      -302.28,
+      -23.03,
+      125.07
+     ],
+     "rot": [
+      0,
+      293.6,
+      0
+     ],
+     "scale": [
+      0.889
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a.fbx",
+     "name": "vista_st3_fraxinus_a_084",
+     "pos": [
+      -292.05,
+      -23.76,
+      125.46
+     ],
+     "rot": [
+      0,
+      88.9,
+      0
+     ],
+     "scale": [
+      0.766
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_085",
+     "pos": [
+      -283.29,
+      -25.92,
+      127.3
+     ],
+     "rot": [
+      0,
+      151.8,
+      0
+     ],
+     "scale": [
+      0.743
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_086",
+     "pos": [
+      -276.7,
+      -27.96,
+      128.07
+     ],
+     "rot": [
+      0,
+      271.9,
+      0
+     ],
+     "scale": [
+      0.837
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_087",
+     "pos": [
+      -266.87,
+      -30.48,
+      125.41
+     ],
+     "rot": [
+      0,
+      265.2,
+      0
+     ],
+     "scale": [
+      0.797
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_088",
+     "pos": [
+      -299.56,
+      -24.61,
+      135.25
+     ],
+     "rot": [
+      0,
+      6.0,
+      0
+     ],
+     "scale": [
+      0.913
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_089",
+     "pos": [
+      -293.58,
+      -25.04,
+      133.7
+     ],
+     "rot": [
+      0,
+      22.9,
+      0
+     ],
+     "scale": [
+      0.785
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_090",
+     "pos": [
+      -285.88,
+      -27.36,
+      135.15
+     ],
+     "rot": [
+      0,
+      50.4,
+      0
+     ],
+     "scale": [
+      0.885
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_091",
+     "pos": [
+      -274.41,
+      -30.93,
+      134.99
+     ],
+     "rot": [
+      0,
+      28.6,
+      0
+     ],
+     "scale": [
+      0.748
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_092",
+     "pos": [
+      -270.03,
+      -32.88,
+      135.68
+     ],
+     "rot": [
+      0,
+      328.4,
+      0
+     ],
+     "scale": [
+      0.624
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_093",
+     "pos": [
+      -308.29,
+      -26.45,
+      140.45
+     ],
+     "rot": [
+      0,
+      111.1,
+      0
+     ],
+     "scale": [
+      0.707
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_094",
+     "pos": [
+      -299.39,
+      -26.97,
+      143.65
+     ],
+     "rot": [
+      0,
+      294.2,
+      0
+     ],
+     "scale": [
+      0.948
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_095",
+     "pos": [
+      -294.33,
+      -26.71,
+      140.15
+     ],
+     "rot": [
+      0,
+      93.4,
+      0
+     ],
+     "scale": [
+      0.891
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_096",
+     "pos": [
+      -286.02,
+      -29.57,
+      141.84
+     ],
+     "rot": [
+      0,
+      332.3,
+      0
+     ],
+     "scale": [
+      0.767
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_097",
+     "pos": [
+      -306.73,
+      -28.53,
+      148.18
+     ],
+     "rot": [
+      0,
+      148.4,
+      0
+     ],
+     "scale": [
+      0.625
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_098",
+     "pos": [
+      -301.04,
+      -28.85,
+      150.01
+     ],
+     "rot": [
+      0,
+      137.4,
+      0
+     ],
+     "scale": [
+      0.795
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_099",
+     "pos": [
+      -293.68,
+      -29.42,
+      148.27
+     ],
+     "rot": [
+      0,
+      22.5,
+      0
+     ],
+     "scale": [
+      0.919
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_100",
+     "pos": [
+      -284.28,
+      -32.96,
+      149.87
+     ],
+     "rot": [
+      0,
+      100.9,
+      0
+     ],
+     "scale": [
+      0.786
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_101",
+     "pos": [
+      -307.64,
+      -30.84,
+      156.78
+     ],
+     "rot": [
+      0,
+      297.9,
+      0
+     ],
+     "scale": [
+      0.77
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_102",
+     "pos": [
+      -299.79,
+      -30.59,
+      156.41
+     ],
+     "rot": [
+      0,
+      20.7,
+      0
+     ],
+     "scale": [
+      0.92
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_dk.fbx",
+     "name": "vista_st3_fraxinus_a_dk_103",
+     "pos": [
+      -292.19,
+      -32.87,
+      158.84
+     ],
+     "rot": [
+      0,
+      190.1,
+      0
+     ],
+     "scale": [
+      0.67
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_104",
+     "pos": [
+      -283.77,
+      -36.03,
+      159.06
+     ],
+     "rot": [
+      0,
+      298.3,
+      0
+     ],
+     "scale": [
+      0.876
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_105",
+     "pos": [
+      -98.73,
+      -42.35,
+      160.15
+     ],
+     "rot": [
+      0,
+      123.3,
+      0
+     ],
+     "scale": [
+      0.731
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_106",
+     "pos": [
+      -57.73,
+      -51.9,
+      160.18
+     ],
+     "rot": [
+      0,
+      82.6,
+      0
+     ],
+     "scale": [
+      0.718
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_107",
+     "pos": [
+      -299.06,
+      -33.21,
+      167.11
+     ],
+     "rot": [
+      0,
+      341.1,
+      0
+     ],
+     "scale": [
+      0.934
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_108",
+     "pos": [
+      -293.88,
+      -34.22,
+      166.39
+     ],
+     "rot": [
+      0,
+      279.0,
+      0
+     ],
+     "scale": [
+      0.691
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_109",
+     "pos": [
+      -282.8,
+      -38.39,
+      167.65
+     ],
+     "rot": [
+      0,
+      108.4,
+      0
+     ],
+     "scale": [
+      0.94
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_110",
+     "pos": [
+      -116.01,
+      -36.08,
+      163.76
+     ],
+     "rot": [
+      0,
+      43.5,
+      0
+     ],
+     "scale": [
+      0.745
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_111",
+     "pos": [
+      -105.75,
+      -42.22,
+      165.62
+     ],
+     "rot": [
+      0,
+      30.4,
+      0
+     ],
+     "scale": [
+      0.846
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_112",
+     "pos": [
+      -101.52,
+      -44.53,
+      166.91
+     ],
+     "rot": [
+      0,
+      7.1,
+      0
+     ],
+     "scale": [
+      0.732
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_dk.fbx",
+     "name": "vista_st3_fraxinus_a_dk_113",
+     "pos": [
+      -90.8,
+      -48.16,
+      166.43
+     ],
+     "rot": [
+      0,
+      35.8,
+      0
+     ],
+     "scale": [
+      0.709
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_114",
+     "pos": [
+      -82.0,
+      -50.21,
+      165.73
+     ],
+     "rot": [
+      0,
+      339.0,
+      0
+     ],
+     "scale": [
+      0.696
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_115",
+     "pos": [
+      -74.49,
+      -51.53,
+      165.23
+     ],
+     "rot": [
+      0,
+      168.6,
+      0
+     ],
+     "scale": [
+      0.638
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_116",
+     "pos": [
+      -70.34,
+      -51.66,
+      163.7
+     ],
+     "rot": [
+      0,
+      210.2,
+      0
+     ],
+     "scale": [
+      0.848
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_117",
+     "pos": [
+      -61.92,
+      -53.44,
+      165.97
+     ],
+     "rot": [
+      0,
+      251.0,
+      0
+     ],
+     "scale": [
+      0.882
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_118",
+     "pos": [
+      -52.39,
+      -53.49,
+      166.17
+     ],
+     "rot": [
+      0,
+      184.0,
+      0
+     ],
+     "scale": [
+      0.745
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_119",
+     "pos": [
+      -297.64,
+      -34.83,
+      173.23
+     ],
+     "rot": [
+      0,
+      261.0,
+      0
+     ],
+     "scale": [
+      0.652
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_120",
+     "pos": [
+      -291.94,
+      -36.9,
+      175.14
+     ],
+     "rot": [
+      0,
+      236.5,
+      0
+     ],
+     "scale": [
+      0.672
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_121",
+     "pos": [
+      -283.87,
+      -38.86,
+      171.83
+     ],
+     "rot": [
+      0,
+      124.5,
+      0
+     ],
+     "scale": [
+      0.751
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_122",
+     "pos": [
+      -124.88,
+      -37.15,
+      174.05
+     ],
+     "rot": [
+      0,
+      72.7,
+      0
+     ],
+     "scale": [
+      0.942
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_123",
+     "pos": [
+      -115.77,
+      -42.51,
+      176.31
+     ],
+     "rot": [
+      0,
+      311.3,
+      0
+     ],
+     "scale": [
+      0.701
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_124",
+     "pos": [
+      -106.87,
+      -44.79,
+      172.48
+     ],
+     "rot": [
+      0,
+      90.4,
+      0
+     ],
+     "scale": [
+      0.942
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_125",
+     "pos": [
+      -102.31,
+      -46.37,
+      171.74
+     ],
+     "rot": [
+      0,
+      288.4,
+      0
+     ],
+     "scale": [
+      0.682
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_126",
+     "pos": [
+      -94.35,
+      -50.33,
+      174.09
+     ],
+     "rot": [
+      0,
+      356.3,
+      0
+     ],
+     "scale": [
+      0.911
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_127",
+     "pos": [
+      -81.93,
+      -53.31,
+      173.04
+     ],
+     "rot": [
+      0,
+      122.2,
+      0
+     ],
+     "scale": [
+      0.919
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_128",
+     "pos": [
+      -77.89,
+      -53.72,
+      172.19
+     ],
+     "rot": [
+      0,
+      173.3,
+      0
+     ],
+     "scale": [
+      0.912
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_129",
+     "pos": [
+      -69.14,
+      -55.53,
+      174.39
+     ],
+     "rot": [
+      0,
+      85.6,
+      0
+     ],
+     "scale": [
+      0.874
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_130",
+     "pos": [
+      -60.47,
+      -55.44,
+      172.38
+     ],
+     "rot": [
+      0,
+      301.8,
+      0
+     ],
+     "scale": [
+      0.897
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_st3_fraxinus_d_ol_131",
+     "pos": [
+      -299.41,
+      -36.48,
+      181.75
+     ],
+     "rot": [
+      0,
+      145.7,
+      0
+     ],
+     "scale": [
+      0.912
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_132",
+     "pos": [
+      -291.16,
+      -39.09,
+      183.94
+     ],
+     "rot": [
+      0,
+      189.7,
+      0
+     ],
+     "scale": [
+      0.652
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_st3_fraxinus_d_ol_133",
+     "pos": [
+      -283.16,
+      -41.47,
+      184.13
+     ],
+     "rot": [
+      0,
+      220.8,
+      0
+     ],
+     "scale": [
+      0.724
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_134",
+     "pos": [
+      -277.54,
+      -42.42,
+      182.14
+     ],
+     "rot": [
+      0,
+      41.6,
+      0
+     ],
+     "scale": [
+      0.743
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_135",
+     "pos": [
+      -171.89,
+      -42.62,
+      184.21
+     ],
+     "rot": [
+      0,
+      307.7,
+      0
+     ],
+     "scale": [
+      0.654
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_136",
+     "pos": [
+      -156.7,
+      -42.24,
+      184.25
+     ],
+     "rot": [
+      0,
+      274.8,
+      0
+     ],
+     "scale": [
+      0.903
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_137",
+     "pos": [
+      -139.0,
+      -39.99,
+      180.75
+     ],
+     "rot": [
+      0,
+      213.5,
+      0
+     ],
+     "scale": [
+      0.771
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_138",
+     "pos": [
+      -132.95,
+      -41.89,
+      182.87
+     ],
+     "rot": [
+      0,
+      176.1,
+      0
+     ],
+     "scale": [
+      0.772
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_139",
+     "pos": [
+      -123.29,
+      -42.39,
+      180.89
+     ],
+     "rot": [
+      0,
+      42.1,
+      0
+     ],
+     "scale": [
+      0.801
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_140",
+     "pos": [
+      -116.86,
+      -45.64,
+      182.72
+     ],
+     "rot": [
+      0,
+      18.7,
+      0
+     ],
+     "scale": [
+      0.834
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_141",
+     "pos": [
+      -106.31,
+      -49.63,
+      183.36
+     ],
+     "rot": [
+      0,
+      116.2,
+      0
+     ],
+     "scale": [
+      0.864
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_dk.fbx",
+     "name": "vista_st3_fraxinus_a_dk_142",
+     "pos": [
+      -98.49,
+      -52.58,
+      184.19
+     ],
+     "rot": [
+      0,
+      152.8,
+      0
+     ],
+     "scale": [
+      0.694
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_143",
+     "pos": [
+      -89.84,
+      -54.06,
+      180.6
+     ],
+     "rot": [
+      0,
+      220.8,
+      0
+     ],
+     "scale": [
+      0.756
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_st3_fraxinus_d_ol_144",
+     "pos": [
+      -86.3,
+      -55.59,
+      183.0
+     ],
+     "rot": [
+      0,
+      158.3,
+      0
+     ],
+     "scale": [
+      0.91
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_st3_fraxinus_d_ol_145",
+     "pos": [
+      -75.96,
+      -57.45,
+      183.7
+     ],
+     "rot": [
+      0,
+      23.6,
+      0
+     ],
+     "scale": [
+      0.724
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_146",
+     "pos": [
+      -68.86,
+      -57.4,
+      180.82
+     ],
+     "rot": [
+      0,
+      72.2,
+      0
+     ],
+     "scale": [
+      0.728
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_147",
+     "pos": [
+      -61.03,
+      -58.61,
+      183.86
+     ],
+     "rot": [
+      0,
+      213.0,
+      0
+     ],
+     "scale": [
+      0.768
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_148",
+     "pos": [
+      -54.2,
+      -58.76,
+      183.29
+     ],
+     "rot": [
+      0,
+      108.8,
+      0
+     ],
+     "scale": [
+      0.728
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_149",
+     "pos": [
+      -293.09,
+      -39.54,
+      189.67
+     ],
+     "rot": [
+      0,
+      316.5,
+      0
+     ],
+     "scale": [
+      0.772
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_150",
+     "pos": [
+      -285.83,
+      -41.76,
+      190.03
+     ],
+     "rot": [
+      0,
+      167.9,
+      0
+     ],
+     "scale": [
+      0.932
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_151",
+     "pos": [
+      -278.38,
+      -43.28,
+      188.54
+     ],
+     "rot": [
+      0,
+      310.5,
+      0
+     ],
+     "scale": [
+      0.656
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_152",
+     "pos": [
+      -173.0,
+      -47.37,
+      192.33
+     ],
+     "rot": [
+      0,
+      305.2,
+      0
+     ],
+     "scale": [
+      0.713
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_153",
+     "pos": [
+      -164.33,
+      -45.07,
+      188.83
+     ],
+     "rot": [
+      0,
+      284.6,
+      0
+     ],
+     "scale": [
+      0.735
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_st3_fraxinus_d_ol_154",
+     "pos": [
+      -157.63,
+      -44.25,
+      187.7
+     ],
+     "rot": [
+      0,
+      255.6,
+      0
+     ],
+     "scale": [
+      0.658
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_st3_fraxinus_d_ol_155",
+     "pos": [
+      -147.85,
+      -46.76,
+      192.14
+     ],
+     "rot": [
+      0,
+      6.8,
+      0
+     ],
+     "scale": [
+      0.665
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_156",
+     "pos": [
+      -140.34,
+      -45.44,
+      189.32
+     ],
+     "rot": [
+      0,
+      293.1,
+      0
+     ],
+     "scale": [
+      0.79
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_157",
+     "pos": [
+      -131.67,
+      -46.98,
+      190.63
+     ],
+     "rot": [
+      0,
+      276.1,
+      0
+     ],
+     "scale": [
+      0.691
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_st3_tilia_b_158",
+     "pos": [
+      -125.6,
+      -48.76,
+      192.26
+     ],
+     "rot": [
+      0,
+      195.0,
+      0
+     ],
+     "scale": [
+      0.701
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_159",
+     "pos": [
+      -114.09,
+      -50.12,
+      190.15
+     ],
+     "rot": [
+      0,
+      216.5,
+      0
+     ],
+     "scale": [
+      0.66
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_160",
+     "pos": [
+      -109.5,
+      -51.76,
+      191.22
+     ],
+     "rot": [
+      0,
+      205.6,
+      0
+     ],
+     "scale": [
+      0.899
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_161",
+     "pos": [
+      -97.61,
+      -54.48,
+      189.71
+     ],
+     "rot": [
+      0,
+      188.6,
+      0
+     ],
+     "scale": [
+      0.83
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_162",
+     "pos": [
+      -94.35,
+      -55.29,
+      189.55
+     ],
+     "rot": [
+      0,
+      327.8,
+      0
+     ],
+     "scale": [
+      0.638
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_163",
+     "pos": [
+      -84.17,
+      -57.64,
+      190.5
+     ],
+     "rot": [
+      0,
+      297.5,
+      0
+     ],
+     "scale": [
+      0.637
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_164",
+     "pos": [
+      -76.47,
+      -59.03,
+      192.05
+     ],
+     "rot": [
+      0,
+      342.5,
+      0
+     ],
+     "scale": [
+      0.688
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_165",
+     "pos": [
+      -67.08,
+      -59.15,
+      187.74
+     ],
+     "rot": [
+      0,
+      237.1,
+      0
+     ],
+     "scale": [
+      0.803
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_166",
+     "pos": [
+      -60.22,
+      -60.27,
+      190.86
+     ],
+     "rot": [
+      0,
+      47.6,
+      0
+     ],
+     "scale": [
+      0.902
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_167",
+     "pos": [
+      -54.36,
+      -60.53,
+      190.55
+     ],
+     "rot": [
+      0,
+      272.0,
+      0
+     ],
+     "scale": [
+      0.685
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_168",
+     "pos": [
+      -293.02,
+      -40.49,
+      197.18
+     ],
+     "rot": [
+      0,
+      175.8,
+      0
+     ],
+     "scale": [
+      0.628
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_169",
+     "pos": [
+      -285.74,
+      -42.6,
+      198.05
+     ],
+     "rot": [
+      0,
+      355.1,
+      0
+     ],
+     "scale": [
+      0.71
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_170",
+     "pos": [
+      -172.04,
+      -49.31,
+      196.09
+     ],
+     "rot": [
+      0,
+      177.7,
+      0
+     ],
+     "scale": [
+      0.81
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a.fbx",
+     "name": "vista_st3_robinia_a_171",
+     "pos": [
+      -162.14,
+      -49.93,
+      197.83
+     ],
+     "rot": [
+      0,
+      175.2,
+      0
+     ],
+     "scale": [
+      0.694
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_172",
+     "pos": [
+      -156.59,
+      -49.9,
+      197.97
+     ],
+     "rot": [
+      0,
+      327.1,
+      0
+     ],
+     "scale": [
+      0.723
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_173",
+     "pos": [
+      -146.34,
+      -50.04,
+      198.08
+     ],
+     "rot": [
+      0,
+      302.0,
+      0
+     ],
+     "scale": [
+      0.937
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_174",
+     "pos": [
+      -139.77,
+      -50.2,
+      197.77
+     ],
+     "rot": [
+      0,
+      344.7,
+      0
+     ],
+     "scale": [
+      0.819
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_175",
+     "pos": [
+      -129.9,
+      -50.42,
+      196.47
+     ],
+     "rot": [
+      0,
+      239.3,
+      0
+     ],
+     "scale": [
+      0.773
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_176",
+     "pos": [
+      -126.17,
+      -51.09,
+      196.85
+     ],
+     "rot": [
+      0,
+      50.8,
+      0
+     ],
+     "scale": [
+      0.804
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a.fbx",
+     "name": "vista_st3_fraxinus_a_177",
+     "pos": [
+      -116.71,
+      -53.58,
+      199.14
+     ],
+     "rot": [
+      0,
+      38.7,
+      0
+     ],
+     "scale": [
+      0.771
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_178",
+     "pos": [
+      -109.91,
+      -54.19,
+      197.8
+     ],
+     "rot": [
+      0,
+      113.8,
+      0
+     ],
+     "scale": [
+      0.9
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_179",
+     "pos": [
+      -98.91,
+      -56.54,
+      199.04
+     ],
+     "rot": [
+      0,
+      117.0,
+      0
+     ],
+     "scale": [
+      0.701
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_180",
+     "pos": [
+      -91.72,
+      -57.35,
+      196.68
+     ],
+     "rot": [
+      0,
+      322.3,
+      0
+     ],
+     "scale": [
+      0.865
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_181",
+     "pos": [
+      -86.32,
+      -58.64,
+      199.04
+     ],
+     "rot": [
+      0,
+      24.2,
+      0
+     ],
+     "scale": [
+      0.663
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_182",
+     "pos": [
+      -74.11,
+      -60.36,
+      198.71
+     ],
+     "rot": [
+      0,
+      242.8,
+      0
+     ],
+     "scale": [
+      0.665
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_183",
+     "pos": [
+      -67.89,
+      -61.11,
+      198.8
+     ],
+     "rot": [
+      0,
+      48.2,
+      0
+     ],
+     "scale": [
+      0.721
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_184",
+     "pos": [
+      -61.72,
+      -61.59,
+      198.08
+     ],
+     "rot": [
+      0,
+      67.2,
+      0
+     ],
+     "scale": [
+      0.893
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_185",
+     "pos": [
+      -282.81,
+      -43.81,
+      204.63
+     ],
+     "rot": [
+      0,
+      139.0,
+      0
+     ],
+     "scale": [
+      0.92
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_dk.fbx",
+     "name": "vista_st3_fraxinus_a_dk_186",
+     "pos": [
+      -278.09,
+      -44.99,
+      205.23
+     ],
+     "rot": [
+      0,
+      104.5,
+      0
+     ],
+     "scale": [
+      0.87
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_187",
+     "pos": [
+      -141.45,
+      -53.43,
+      204.56
+     ],
+     "rot": [
+      0,
+      99.6,
+      0
+     ],
+     "scale": [
+      0.946
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_188",
+     "pos": [
+      -130.26,
+      -54.76,
+      205.53
+     ],
+     "rot": [
+      0,
+      129.5,
+      0
+     ],
+     "scale": [
+      0.712
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_189",
+     "pos": [
+      -122.86,
+      -56.47,
+      208.08
+     ],
+     "rot": [
+      0,
+      119.1,
+      0
+     ],
+     "scale": [
+      0.682
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_190",
+     "pos": [
+      -117.99,
+      -55.88,
+      205.24
+     ],
+     "rot": [
+      0,
+      87.9,
+      0
+     ],
+     "scale": [
+      0.876
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_191",
+     "pos": [
+      -107.07,
+      -56.63,
+      203.89
+     ],
+     "rot": [
+      0,
+      324.1,
+      0
+     ],
+     "scale": [
+      0.822
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_192",
+     "pos": [
+      -102.07,
+      -58.26,
+      208.12
+     ],
+     "rot": [
+      0,
+      198.1,
+      0
+     ],
+     "scale": [
+      0.669
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_193",
+     "pos": [
+      -91.12,
+      -58.64,
+      203.72
+     ],
+     "rot": [
+      0,
+      97.4,
+      0
+     ],
+     "scale": [
+      0.874
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_194",
+     "pos": [
+      -83.88,
+      -59.84,
+      204.9
+     ],
+     "rot": [
+      0,
+      175.4,
+      0
+     ],
+     "scale": [
+      0.758
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_dk.fbx",
+     "name": "vista_st3_fraxinus_a_dk_195",
+     "pos": [
+      -77.07,
+      -60.98,
+      206.04
+     ],
+     "rot": [
+      0,
+      248.4,
+      0
+     ],
+     "scale": [
+      0.75
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_196",
+     "pos": [
+      -66.29,
+      -62.78,
+      208.01
+     ],
+     "rot": [
+      0,
+      355.3,
+      0
+     ],
+     "scale": [
+      0.806
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_197",
+     "pos": [
+      -276.08,
+      -46.08,
+      211.7
+     ],
+     "rot": [
+      0,
+      149.0,
+      0
+     ],
+     "scale": [
+      0.804
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_ol.fbx",
+     "name": "vista_st3_robinia_a_ol_198",
+     "pos": [
+      -246.12,
+      -51.65,
+      215.06
+     ],
+     "rot": [
+      0,
+      292.3,
+      0
+     ],
+     "scale": [
+      0.625
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_ol.fbx",
+     "name": "vista_st3_fraxinus_d_ol_199",
+     "pos": [
+      -236.6,
+      -51.89,
+      216.26
+     ],
+     "rot": [
+      0,
+      64.5,
+      0
+     ],
+     "scale": [
+      0.733
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_200",
+     "pos": [
+      -227.79,
+      -51.21,
+      216.23
+     ],
+     "rot": [
+      0,
+      77.4,
+      0
+     ],
+     "scale": [
+      0.797
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_201",
+     "pos": [
+      -117.35,
+      -58.69,
+      213.84
+     ],
+     "rot": [
+      0,
+      331.9,
+      0
+     ],
+     "scale": [
+      0.745
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_ol.fbx",
+     "name": "vista_st3_acer_c_ol_202",
+     "pos": [
+      -106.99,
+      -59.75,
+      216.0
+     ],
+     "rot": [
+      0,
+      310.5,
+      0
+     ],
+     "scale": [
+      0.934
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_203",
+     "pos": [
+      -101.65,
+      -59.68,
+      214.36
+     ],
+     "rot": [
+      0,
+      315.1,
+      0
+     ],
+     "scale": [
+      0.667
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_204",
+     "pos": [
+      -83.09,
+      -61.55,
+      215.05
+     ],
+     "rot": [
+      0,
+      182.2,
+      0
+     ],
+     "scale": [
+      0.643
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_205",
+     "pos": [
+      -77.92,
+      -61.75,
+      211.96
+     ],
+     "rot": [
+      0,
+      138.1,
+      0
+     ],
+     "scale": [
+      0.691
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a.fbx",
+     "name": "vista_st3_fraxinus_a_206",
+     "pos": [
+      -267.05,
+      -49.69,
+      223.67
+     ],
+     "rot": [
+      0,
+      251.5,
+      0
+     ],
+     "scale": [
+      0.739
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_207",
+     "pos": [
+      -252.5,
+      -52.56,
+      222.14
+     ],
+     "rot": [
+      0,
+      135.5,
+      0
+     ],
+     "scale": [
+      0.834
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d_dk.fbx",
+     "name": "vista_st3_fraxinus_d_dk_208",
+     "pos": [
+      -243.82,
+      -53.48,
+      222.07
+     ],
+     "rot": [
+      0,
+      283.7,
+      0
+     ],
+     "scale": [
+      0.769
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_robinia_a_dk.fbx",
+     "name": "vista_st3_robinia_a_dk_209",
+     "pos": [
+      -234.89,
+      -53.37,
+      221.4
+     ],
+     "rot": [
+      0,
+      233.6,
+      0
+     ],
+     "scale": [
+      0.849
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_d.fbx",
+     "name": "vista_st3_fraxinus_d_210",
+     "pos": [
+      -227.53,
+      -52.56,
+      220.08
+     ],
+     "rot": [
+      0,
+      270.3,
+      0
+     ],
+     "scale": [
+      0.715
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_ol.fbx",
+     "name": "vista_st3_acer_a_ol_211",
+     "pos": [
+      -82.47,
+      -62.66,
+      220.82
+     ],
+     "rot": [
+      0,
+      212.3,
+      0
+     ],
+     "scale": [
+      0.881
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_212",
+     "pos": [
+      -76.21,
+      -63.39,
+      220.16
+     ],
+     "rot": [
+      0,
+      163.8,
+      0
+     ],
+     "scale": [
+      0.708
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_213",
+     "pos": [
+      -214.0,
+      -52.72,
+      222.0
+     ],
+     "rot": [
+      0,
+      199.0,
+      0
+     ],
+     "scale": [
+      0.626
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_st3_acer_a_214",
+     "pos": [
+      -213.0,
+      -52.05,
+      209.0
+     ],
+     "rot": [
+      0,
+      204.2,
+      0
+     ],
+     "scale": [
+      0.583
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_st3_tilia_b_ol_215",
+     "pos": [
+      -200.0,
+      -53.55,
+      212.0
+     ],
+     "rot": [
+      0,
+      37.7,
+      0
+     ],
+     "scale": [
+      0.557
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_216",
+     "pos": [
+      -169.0,
+      -56.75,
+      220.0
+     ],
+     "rot": [
+      0,
+      154.5,
+      0
+     ],
+     "scale": [
+      0.607
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_217",
+     "pos": [
+      -157.0,
+      -57.86,
+      221.0
+     ],
+     "rot": [
+      0,
+      347.8,
+      0
+     ],
+     "scale": [
+      0.506
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_fraxinus_a_ol.fbx",
+     "name": "vista_st3_fraxinus_a_ol_218",
+     "pos": [
+      -147.0,
+      -58.4,
+      224.0
+     ],
+     "rot": [
+      0,
+      144.5,
+      0
+     ],
+     "scale": [
+      0.632
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c_dk.fbx",
+     "name": "vista_st3_acer_c_dk_219",
+     "pos": [
+      -139.0,
+      -60.59,
+      243.0
+     ],
+     "rot": [
+      0,
+      325.8,
+      0
+     ],
+     "scale": [
+      0.506
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_c.fbx",
+     "name": "vista_st3_acer_c_220",
+     "pos": [
+      -131.0,
+      -60.76,
+      233.0
+     ],
+     "rot": [
+      0,
+      67.8,
+      0
+     ],
+     "scale": [
+      0.698
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a_dk.fbx",
+     "name": "vista_st3_acer_a_dk_221",
+     "pos": [
+      -131.0,
+      -62.34,
+      250.0
+     ],
+     "rot": [
+      0,
+      113.2,
+      0
+     ],
+     "scale": [
+      0.537
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_st3_tilia_b_dk_222",
+     "pos": [
+      -122.0,
+      -62.37,
+      240.0
+     ],
+     "rot": [
+      0,
+      196.9,
+      0
+     ],
+     "scale": [
+      0.571
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_s17_far_tilia_b_001",
+     "pos": [
+      -20.07,
+      4.42,
+      -219.5
+     ],
+     "rot": [
+      0,
+      249.9,
+      0
+     ],
+     "scale": [
+      0.91,
+      0.757,
+      0.91
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_a.fbx",
+     "name": "vista_s17_far_tilia_a_002",
+     "pos": [
+      -22.58,
+      5.01,
+      -229.62
+     ],
+     "rot": [
+      0,
+      153.5,
+      0
+     ],
+     "scale": [
+      0.724,
+      0.711,
+      0.724
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_s17_far_tilia_b_ol_003",
+     "pos": [
+      -25.59,
+      5.64,
+      -240.83
+     ],
+     "rot": [
+      0,
+      82.3,
+      0
+     ],
+     "scale": [
+      0.888,
+      0.791,
+      0.888
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_b.fbx",
+     "name": "vista_s17_far_acer_b_004",
+     "pos": [
+      -28.02,
+      6.04,
+      -250.76
+     ],
+     "rot": [
+      0,
+      214.6,
+      0
+     ],
+     "scale": [
+      0.954,
+      0.817,
+      0.954
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_s17_far_tilia_b_dk_005",
+     "pos": [
+      -30.89,
+      6.19,
+      -262.08
+     ],
+     "rot": [
+      0,
+      163.6,
+      0
+     ],
+     "scale": [
+      0.943,
+      0.773,
+      0.943
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_s17_far_tilia_b_006",
+     "pos": [
+      -33.49,
+      6.19,
+      -272.24
+     ],
+     "rot": [
+      0,
+      275.0,
+      0
+     ],
+     "scale": [
+      0.936,
+      0.759,
+      0.936
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_a_dk.fbx",
+     "name": "vista_s17_far_tilia_a_dk_007",
+     "pos": [
+      -35.96,
+      6.19,
+      -282.29
+     ],
+     "rot": [
+      0,
+      219.8,
+      0
+     ],
+     "scale": [
+      0.725,
+      0.66,
+      0.725
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_b_ol.fbx",
+     "name": "vista_s17_far_acer_b_ol_008",
+     "pos": [
+      -38.72,
+      6.19,
+      -293.02
+     ],
+     "rot": [
+      0,
+      2.0,
+      0
+     ],
+     "scale": [
+      0.897,
+      0.844,
+      0.897
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_s17_far_tilia_b_dk_009",
+     "pos": [
+      0.55,
+      4.52,
+      -221.5
+     ],
+     "rot": [
+      0,
+      181.9,
+      0
+     ],
+     "scale": [
+      0.688,
+      0.851,
+      0.688
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_s17_far_tilia_b_010",
+     "pos": [
+      -2.13,
+      5.18,
+      -232.47
+     ],
+     "rot": [
+      0,
+      110.8,
+      0
+     ],
+     "scale": [
+      0.761,
+      0.776,
+      0.761
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_s17_far_tilia_b_ol_011",
+     "pos": [
+      -5.11,
+      5.77,
+      -243.69
+     ],
+     "rot": [
+      0,
+      221.3,
+      0
+     ],
+     "scale": [
+      0.725,
+      0.756,
+      0.725
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_s17_far_tilia_b_012",
+     "pos": [
+      -7.63,
+      6.12,
+      -253.68
+     ],
+     "rot": [
+      0,
+      123.7,
+      0
+     ],
+     "scale": [
+      0.746,
+      0.832,
+      0.746
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_dk.fbx",
+     "name": "vista_s17_far_tilia_b_dk_013",
+     "pos": [
+      -10.02,
+      6.19,
+      -263.76
+     ],
+     "rot": [
+      0,
+      305.6,
+      0
+     ],
+     "scale": [
+      0.667,
+      0.756,
+      0.667
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_s17_far_tilia_b_014",
+     "pos": [
+      -12.89,
+      6.19,
+      -274.64
+     ],
+     "rot": [
+      0,
+      162.4,
+      0
+     ],
+     "scale": [
+      0.734,
+      0.876,
+      0.734
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_s17_far_tilia_b_ol_015",
+     "pos": [
+      -15.67,
+      6.19,
+      -285.32
+     ],
+     "rot": [
+      0,
+      324.3,
+      0
+     ],
+     "scale": [
+      0.721,
+      0.754,
+      0.721
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_s17_far_tilia_b_016",
+     "pos": [
+      -18.38,
+      6.19,
+      -296.62
+     ],
+     "rot": [
+      0,
+      314.2,
+      0
+     ],
+     "scale": [
+      0.735,
+      0.816,
+      0.735
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_a.fbx",
+     "name": "vista_s17_far_acer_a_017",
+     "pos": [
+      -52.73,
+      6.05,
+      -309.0
+     ],
+     "rot": [
+      0,
+      273.2,
+      0
+     ],
+     "scale": [
+      1.02,
+      1.02,
+      1.02
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b.fbx",
+     "name": "vista_s17_far_tilia_b_018",
+     "pos": [
+      -44.09,
+      6.05,
+      -306.5
+     ],
+     "rot": [
+      0,
+      131.9,
+      0
+     ],
+     "scale": [
+      0.94,
+      0.94,
+      0.94
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_acer_b_ol.fbx",
+     "name": "vista_s17_far_acer_b_ol_019",
+     "pos": [
+      -37.99,
+      6.05,
+      -312.0
+     ],
+     "rot": [
+      0,
+      350.4,
+      0
+     ],
+     "scale": [
+      1.08,
+      1.08,
+      1.08
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_far_tilia_b_ol.fbx",
+     "name": "vista_s17_far_tilia_b_ol_022",
+     "pos": [
+      -13.47,
+      6.05,
+      -308.0
+     ],
+     "rot": [
+      0,
+      332.0,
+      0
+     ],
+     "scale": [
+      1.12,
+      1.12,
+      1.12
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_acer_y.fbx",
+     "name": "vista_s17_acer_y_023",
+     "pos": [
+      -45.35,
+      5.75,
+      -303.6
+     ],
+     "rot": [
+      0,
+      212.4,
+      0
+     ],
+     "scale": [
+      1.0,
+      0.72,
+      1.0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_acer_y.fbx",
+     "name": "vista_s17_acer_y_024",
+     "pos": [
+      -38.7,
+      5.75,
+      -303.0
+     ],
+     "rot": [
+      0,
+      72.0,
+      0
+     ],
+     "scale": [
+      1.1,
+      0.66,
+      1.1
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_acer_y.fbx",
+     "name": "vista_s17_acer_y_025",
+     "pos": [
+      -32.51,
+      5.75,
+      -304.2
+     ],
+     "rot": [
+      0,
+      317.4,
+      0
+     ],
+     "scale": [
+      1.05,
+      0.74,
+      1.05
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_acer_y.fbx",
+     "name": "vista_s17_acer_y_026",
+     "pos": [
+      -25.75,
+      5.75,
+      -303.2
+     ],
+     "rot": [
+      0,
+      47.8,
+      0
+     ],
+     "scale": [
+      1.12,
+      0.68,
+      1.12
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_acer_y.fbx",
+     "name": "vista_s17_acer_y_027",
+     "pos": [
+      -19.96,
+      5.75,
+      -304.0
+     ],
+     "rot": [
+      0,
+      81.8,
+      0
+     ],
+     "scale": [
+      1.0,
+      0.72,
+      1.0
+     ]
+    }
+   ]
+  }
+ ]
+}

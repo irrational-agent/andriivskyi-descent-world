@@ -1,0 +1,4 @@
+{"materials": [
+ {"name": "M_AlleyWall_Stone", "shader": "standard", "color": "#FFFFFF", "albedo": "alley/wall_stone_albedo.png", "normal": "alley/wall_stone_normal.png", "ms": "alley/wall_stone_ms.png", "smoothness": 1.0, "metallic": 0, "tile_m": 7.2, "macro_m": 11.0, "macro_strength": 0.10},
+ {"name": "M_AlleyWall_Marks", "shader": "decal", "color": "#FFFFFF", "albedo": "alley/wall_marks_albedo.png", "smoothness": 0.12, "metallic": 0, "tile_m": 0}
+]}

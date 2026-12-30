@@ -1,0 +1,3 @@
+{"materials": [
+ {"name": "M_Life3_Greens", "shader": "foliage", "color": "#FFFFFF", "albedo": "props/life3_greens_albedo_a.png", "normal": "props/life3_greens_normal.png", "cutoff": 0.42, "wind": 0.12, "translucency": 0.35, "smoothness": 0.18, "metallic": 0, "tile_m": 0, "crown_radius": 1.0, "inner_occlusion": 0.0, "hue_variation": 0, "cluster_variation": 0, "saturation": 1.0, "shade_through": 0.2}
+]}

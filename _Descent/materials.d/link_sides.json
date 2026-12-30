@@ -1,0 +1,41 @@
+{
+ "materials": [
+  {
+   "name": "M_Link_SideTile",
+   "shader": "standard",
+   "color": "#8E9A62",
+   "albedo": "bld34/bld34_slatediamond_albedo.png",
+   "normal": "bld34/bld34_slatediamond_normal.png",
+   "ms": "bld34/bld34_slatediamond_ms.png",
+   "ao": "bld34/bld34_slatediamond_ao.png",
+   "ao_strength": 0.8,
+   "normal_scale": 1.0,
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 1.0
+  },
+  {
+   "name": "M_Link_SideCanopy",
+   "shader": "transparent",
+   "color": "#C6D2D870",
+   "smoothness": 0.95,
+   "metallic": 0
+  },
+  {
+   "name": "M_Link_LeanWhite",
+   "shader": "standard",
+   "color": "#D2CCBE",
+   "albedo": "Lib/plaster_paint/plaster_paint_albedo.png",
+   "normal": "Lib/plaster_paint/plaster_paint_normal.png",
+   "ms": "Lib/plaster_paint/plaster_paint_ms.png",
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 2.0,
+   "grime": 0.35,
+   "grime_height_m": 1.0,
+   "streaks": 0.35,
+   "macro_m": 4.0,
+   "macro_strength": 0.15
+  }
+ ]
+}

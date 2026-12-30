@@ -1,0 +1,15 @@
+{
+ "materials": [
+  {
+   "name": "M_Link_Kit",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "link/kit_albedo.png",
+   "normal": "link/kit_normal.png",
+   "ms": "link/kit_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

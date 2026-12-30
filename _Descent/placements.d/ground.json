@@ -1,0 +1,1917 @@
+{
+ "groups": [
+  {
+   "name": "Ground_Street",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_street.fbx",
+     "name": "Ground_Street",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Square",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_square.fbx",
+     "name": "Ground_Square",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Lawn",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.3,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_lawn.fbx",
+     "name": "Ground_Lawn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_StreetLow",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_streetlow.fbx",
+     "name": "Ground_StreetLow",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Far",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.08,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_far.fbx",
+     "name": "Ground_Far",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Street3",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_street3.fbx",
+     "name": "Ground_Street3",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Far3",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.1,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_far3.fbx",
+     "name": "Ground_Far3",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Outer3",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.04,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_outer3.fbx",
+     "name": "Ground_Outer3",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundFence_Mound",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.8,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_fence_mound.fbx",
+     "name": "Fence_Mound",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundFence_MoundGrille",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b00.fbx",
+     "name": "Fence_Mound_Grille_b00",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b01.fbx",
+     "name": "Fence_Mound_Grille_b01",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b02.fbx",
+     "name": "Fence_Mound_Grille_b02",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b03.fbx",
+     "name": "Fence_Mound_Grille_b03",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b04.fbx",
+     "name": "Fence_Mound_Grille_b04",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b05.fbx",
+     "name": "Fence_Mound_Grille_b05",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b06.fbx",
+     "name": "Fence_Mound_Grille_b06",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b07.fbx",
+     "name": "Fence_Mound_Grille_b07",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b08.fbx",
+     "name": "Fence_Mound_Grille_b08",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b09.fbx",
+     "name": "Fence_Mound_Grille_b09",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b10.fbx",
+     "name": "Fence_Mound_Grille_b10",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b11.fbx",
+     "name": "Fence_Mound_Grille_b11",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b12.fbx",
+     "name": "Fence_Mound_Grille_b12",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_mound_grille_b13.fbx",
+     "name": "Fence_Mound_Grille_b13",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundFence_Lawn",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.8,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_fence_lawn.fbx",
+     "name": "Fence_Lawn",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundFence_LawnGrille",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b00.fbx",
+     "name": "Fence_Lawn_Grille_b00",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b01.fbx",
+     "name": "Fence_Lawn_Grille_b01",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b02.fbx",
+     "name": "Fence_Lawn_Grille_b02",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b03.fbx",
+     "name": "Fence_Lawn_Grille_b03",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b04.fbx",
+     "name": "Fence_Lawn_Grille_b04",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b05.fbx",
+     "name": "Fence_Lawn_Grille_b05",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b06.fbx",
+     "name": "Fence_Lawn_Grille_b06",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b07.fbx",
+     "name": "Fence_Lawn_Grille_b07",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b08.fbx",
+     "name": "Fence_Lawn_Grille_b08",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b09.fbx",
+     "name": "Fence_Lawn_Grille_b09",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_b10.fbx",
+     "name": "Fence_Lawn_Grille_b10",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/ground_fence_lawn_grille_gate.fbx",
+     "name": "Fence_Lawn_Grille_Gate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundWalls_Retaining",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.4,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_walls.fbx",
+     "name": "Walls_Retaining",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundStairs_Wood",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": []
+  },
+  {
+   "name": "GroundStairs_WoodRail",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": []
+  },
+  {
+   "name": "GroundStairs_Boardwalk",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": []
+  },
+  {
+   "name": "GroundStairs_BoardwalkRail",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": []
+  },
+  {
+   "name": "GroundFence_BendRail",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_bendrail.fbx",
+     "name": "Bend_Garden_Rail",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundLimits_Walk",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_walklimit.fbx",
+     "name": "WalkLimit",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_Square",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_decals.fbx",
+     "name": "Decals_Square",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_WallFoot",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_wallfoot.fbx",
+     "name": "GroundWallFoot",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_Bend",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_decals_bend.fbx",
+     "name": "Decals_Bend",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundWeeds_Bend",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": true,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Bend_02",
+     "pos": [
+      -85.248,
+      0.0,
+      68.96
+     ],
+     "rot": [
+      0,
+      332.1,
+      0
+     ],
+     "scale": [
+      0.447
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Bend_03",
+     "pos": [
+      -70.802,
+      0.0,
+      57.211
+     ],
+     "rot": [
+      0,
+      206.5,
+      0
+     ],
+     "scale": [
+      0.463
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_Bend_04",
+     "pos": [
+      -44.608,
+      0.0,
+      69.338
+     ],
+     "rot": [
+      0,
+      57.2,
+      0
+     ],
+     "scale": [
+      0.407
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Bend_05",
+     "pos": [
+      -56.684,
+      0.0,
+      66.692
+     ],
+     "rot": [
+      0,
+      349.5,
+      0
+     ],
+     "scale": [
+      0.465
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_Bend_06",
+     "pos": [
+      -90.041,
+      0.0,
+      71.811
+     ],
+     "rot": [
+      0,
+      90.0,
+      0
+     ],
+     "scale": [
+      0.425
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Weed_Bend_07",
+     "pos": [
+      -72.233,
+      0.0,
+      78.114
+     ],
+     "rot": [
+      0,
+      215.8,
+      0
+     ],
+     "scale": [
+      0.356
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Bend_08",
+     "pos": [
+      -87.726,
+      0.0,
+      88.602
+     ],
+     "rot": [
+      0,
+      161.6,
+      0
+     ],
+     "scale": [
+      0.641
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_Bend_09",
+     "pos": [
+      -69.783,
+      0.0,
+      77.535
+     ],
+     "rot": [
+      0,
+      358.4,
+      0
+     ],
+     "scale": [
+      0.43
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Bend_10",
+     "pos": [
+      -65.518,
+      0.0,
+      51.572
+     ],
+     "rot": [
+      0,
+      65.7,
+      0
+     ],
+     "scale": [
+      0.538
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_Bend_11",
+     "pos": [
+      -76.617,
+      0.0,
+      83.241
+     ],
+     "rot": [
+      0,
+      263.2,
+      0
+     ],
+     "scale": [
+      0.39
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Bend_12",
+     "pos": [
+      -73.342,
+      0.0,
+      60.551
+     ],
+     "rot": [
+      0,
+      253.4,
+      0
+     ],
+     "scale": [
+      0.424
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Bend_14",
+     "pos": [
+      -64.151,
+      0.0,
+      72.962
+     ],
+     "rot": [
+      0,
+      298.1,
+      0
+     ],
+     "scale": [
+      0.397
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Bend_16",
+     "pos": [
+      -51.056,
+      0.0,
+      63.462
+     ],
+     "rot": [
+      0,
+      121.2,
+      0
+     ],
+     "scale": [
+      0.44
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Weed_Bend_17",
+     "pos": [
+      -69.715,
+      0.0,
+      56.049
+     ],
+     "rot": [
+      0,
+      178.3,
+      0
+     ],
+     "scale": [
+      0.366
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Bend_19",
+     "pos": [
+      -75.132,
+      0.0,
+      81.987
+     ],
+     "rot": [
+      0,
+      336.2,
+      0
+     ],
+     "scale": [
+      0.492
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Weed_Bend_20",
+     "pos": [
+      -67.673,
+      0.0,
+      53.856
+     ],
+     "rot": [
+      0,
+      344.1,
+      0
+     ],
+     "scale": [
+      0.544
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Bend_21",
+     "pos": [
+      -49.599,
+      0.0,
+      64.742
+     ],
+     "rot": [
+      0,
+      241.3,
+      0
+     ],
+     "scale": [
+      0.442
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_Bend_22",
+     "pos": [
+      -84.82,
+      0.0,
+      86.201
+     ],
+     "rot": [
+      0,
+      116.5,
+      0
+     ],
+     "scale": [
+      0.35
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_Bend_23",
+     "pos": [
+      -65.843,
+      0.0,
+      74.33
+     ],
+     "rot": [
+      0,
+      177.1,
+      0
+     ],
+     "scale": [
+      0.399
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Bend_24",
+     "pos": [
+      -46.281,
+      0.0,
+      67.815
+     ],
+     "rot": [
+      0,
+      285.7,
+      0
+     ],
+     "scale": [
+      0.383
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Bend_25",
+     "pos": [
+      -58.78,
+      0.0,
+      68.655
+     ],
+     "rot": [
+      0,
+      123.3,
+      0
+     ],
+     "scale": [
+      0.357
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Bend_26",
+     "pos": [
+      -48.421,
+      0.0,
+      65.847
+     ],
+     "rot": [
+      0,
+      29.5,
+      0
+     ],
+     "scale": [
+      0.437
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_Bend_27",
+     "pos": [
+      -72.114,
+      0.0,
+      59.495
+     ],
+     "rot": [
+      0,
+      25.7,
+      0
+     ],
+     "scale": [
+      0.508
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Bend_28",
+     "pos": [
+      -55.525,
+      0.0,
+      40.431
+     ],
+     "rot": [
+      0,
+      234.4,
+      0
+     ],
+     "scale": [
+      0.61
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Bend_29",
+     "pos": [
+      -79.943,
+      0.0,
+      84.288
+     ],
+     "rot": [
+      0,
+      93.8,
+      0
+     ],
+     "scale": [
+      0.577
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Bend_30",
+     "pos": [
+      -62.735,
+      0.0,
+      71.759
+     ],
+     "rot": [
+      0,
+      29.1,
+      0
+     ],
+     "scale": [
+      0.471
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundWeeds_St3",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": true,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_St3_01",
+     "pos": [
+      -88.706,
+      0.0,
+      83.488
+     ],
+     "rot": [
+      0,
+      68.2,
+      0
+     ],
+     "scale": [
+      0.234
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_St3_02",
+     "pos": [
+      -91.761,
+      0.0,
+      84.812
+     ],
+     "rot": [
+      0,
+      83.0,
+      0
+     ],
+     "scale": [
+      0.168
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_St3_03",
+     "pos": [
+      -100.251,
+      0.0,
+      88.935
+     ],
+     "rot": [
+      0,
+      322.7,
+      0
+     ],
+     "scale": [
+      0.143
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_St3_04",
+     "pos": [
+      -105.28,
+      0.0,
+      89.289
+     ],
+     "rot": [
+      0,
+      194.9,
+      0
+     ],
+     "scale": [
+      0.13
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_St3_05",
+     "pos": [
+      -107.893,
+      0.0,
+      91.646
+     ],
+     "rot": [
+      0,
+      150.1,
+      0
+     ],
+     "scale": [
+      0.158
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_St3_06",
+     "pos": [
+      -114.861,
+      0.0,
+      92.595
+     ],
+     "rot": [
+      0,
+      333.9,
+      0
+     ],
+     "scale": [
+      0.181
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_St3_07",
+     "pos": [
+      -104.036,
+      0.0,
+      81.219
+     ],
+     "rot": [
+      0,
+      241.4,
+      0
+     ],
+     "scale": [
+      0.151
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_St3_08",
+     "pos": [
+      -107.357,
+      0.0,
+      82.413
+     ],
+     "rot": [
+      0,
+      316.9,
+      0
+     ],
+     "scale": [
+      0.232
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_St3_09",
+     "pos": [
+      -114.011,
+      0.0,
+      83.704
+     ],
+     "rot": [
+      0,
+      233.7,
+      0
+     ],
+     "scale": [
+      0.233
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_St3_10",
+     "pos": [
+      -120.188,
+      0.0,
+      85.457
+     ],
+     "rot": [
+      0,
+      79.0,
+      0
+     ],
+     "scale": [
+      0.175
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_St3_11",
+     "pos": [
+      -138.321,
+      0.0,
+      87.5
+     ],
+     "rot": [
+      0,
+      280.4,
+      0
+     ],
+     "scale": [
+      0.203
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_St3_12",
+     "pos": [
+      -150.238,
+      0.0,
+      96.037
+     ],
+     "rot": [
+      0,
+      274.9,
+      0
+     ],
+     "scale": [
+      0.145
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_St3_13",
+     "pos": [
+      -114.95,
+      0.0,
+      93.25
+     ],
+     "rot": [
+      0,
+      340.4,
+      0
+     ],
+     "scale": [
+      0.122
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_St3_14",
+     "pos": [
+      -114.5,
+      0.0,
+      93.22
+     ],
+     "rot": [
+      0,
+      216.0,
+      0
+     ],
+     "scale": [
+      0.131
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_St3_15",
+     "pos": [
+      -104.2,
+      0.0,
+      89.68
+     ],
+     "rot": [
+      0,
+      116.6,
+      0
+     ],
+     "scale": [
+      0.154
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_St3_16",
+     "pos": [
+      -121.3,
+      0.0,
+      84.72
+     ],
+     "rot": [
+      0,
+      280.9,
+      0
+     ],
+     "scale": [
+      0.134
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_St3_17",
+     "pos": [
+      -199.931,
+      0.0,
+      71.997
+     ],
+     "rot": [
+      0,
+      328.9,
+      0
+     ],
+     "scale": [
+      0.71
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Weed_St3_18",
+     "pos": [
+      -199.875,
+      0.0,
+      72.354
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ],
+     "scale": [
+      0.58
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_St3_19",
+     "pos": [
+      -199.895,
+      0.0,
+      72.767
+     ],
+     "rot": [
+      0,
+      200.2,
+      0
+     ],
+     "scale": [
+      0.78
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Weed_St3_20",
+     "pos": [
+      -199.483,
+      0.0,
+      72.917
+     ],
+     "rot": [
+      0,
+      173.9,
+      0
+     ],
+     "scale": [
+      0.65
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_St3_21",
+     "pos": [
+      -199.005,
+      0.0,
+      72.873
+     ],
+     "rot": [
+      0,
+      345.2,
+      0
+     ],
+     "scale": [
+      0.68
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_St3_22",
+     "pos": [
+      -198.888,
+      0.0,
+      72.543
+     ],
+     "rot": [
+      0,
+      136.9,
+      0
+     ],
+     "scale": [
+      0.36
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Weed_St3_23",
+     "pos": [
+      -198.92,
+      0.0,
+      71.964
+     ],
+     "rot": [
+      0,
+      160.7,
+      0
+     ],
+     "scale": [
+      0.61
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Weed_St3_24",
+     "pos": [
+      -199.337,
+      0.0,
+      71.884
+     ],
+     "rot": [
+      0,
+      207.9,
+      0
+     ],
+     "scale": [
+      0.56
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_St3_25",
+     "pos": [
+      -199.735,
+      0.0,
+      71.923
+     ],
+     "rot": [
+      0,
+      137.6,
+      0
+     ],
+     "scale": [
+      0.34
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundLane_End",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.8,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_laneend.fbx",
+     "name": "Lane_End",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundLane_Rail",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_laneend_rail.fbx",
+     "name": "Lane_Rail",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundPath_Slope",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.8,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_slopepath.fbx",
+     "name": "Path_Slope",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundWalls_Rubble3",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_rubble3.fbx",
+     "name": "Walls_Rubble3",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_St3",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_decals_st3.fbx",
+     "name": "Decals_St3",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_South",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_south.fbx",
+     "name": "Ground_South",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_South_End",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_south_end.fbx",
+     "name": "Ground_South_End",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_South",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/ground_south_marks.fbx",
+     "name": "Decals_South",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

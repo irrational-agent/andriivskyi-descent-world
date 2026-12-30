@@ -1,0 +1,1486 @@
+{
+ "ground_loop": 51.2,
+ "flight": 12.8,
+ "columns": 1024,
+ "rows_per_bird": 7,
+ "groups": [
+  {
+   "name": "square",
+   "kind": "pigeon",
+   "scare": 2.9,
+   "calm": 7,
+   "away": [
+    40,
+    90
+   ],
+   "anchor": [
+    5.6,
+    -7.934,
+    -52.4
+   ],
+   "birds": [
+    {
+     "home": [
+      6.425,
+      -8.024,
+      -51.611
+     ],
+     "on_ground": true,
+     "row": 0,
+     "plumage": "bar",
+     "tint": 0.978,
+     "delay": 0.168,
+     "seed": 0.215,
+     "scale": 1.03,
+     "out": {
+      "length": 100.1,
+      "seconds": 11.15,
+      "top_speed": 10.4,
+      "lifted": 0.0,
+      "clearance": 0.83,
+      "top": 11.4,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 76.2,
+      "seconds": 10.85,
+      "top_speed": 7.8,
+      "lifted": 0.0,
+      "clearance": 0.1,
+      "top": 7.6,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      5.711,
+      -7.988,
+      -51.789
+     ],
+     "on_ground": true,
+     "row": 7,
+     "plumage": "check",
+     "tint": 1.016,
+     "delay": 0.358,
+     "seed": 0.6363,
+     "scale": 1.016,
+     "out": {
+      "length": 103.2,
+      "seconds": 11.18,
+      "top_speed": 10.7,
+      "lifted": 0.0,
+      "clearance": 0.94,
+      "top": 11.7,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 78.9,
+      "seconds": 11.33,
+      "top_speed": 7.7,
+      "lifted": 0.0,
+      "clearance": 0.05,
+      "top": 8.2,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      5.194,
+      -8.005,
+      -51.193
+     ],
+     "on_ground": true,
+     "row": 14,
+     "plumage": "bar",
+     "tint": 0.901,
+     "delay": 0.18,
+     "seed": 0.3998,
+     "scale": 1.027,
+     "out": {
+      "length": 105.2,
+      "seconds": 11.05,
+      "top_speed": 11.2,
+      "lifted": 0.0,
+      "clearance": 0.72,
+      "top": 10.7,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 75.1,
+      "seconds": 10.83,
+      "top_speed": 7.7,
+      "lifted": 0.0,
+      "clearance": 0.14,
+      "top": 7.4,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      5.506,
+      -7.86,
+      -53.711
+     ],
+     "on_ground": true,
+     "row": 21,
+     "plumage": "check",
+     "tint": 0.723,
+     "delay": 0.196,
+     "seed": 0.3521,
+     "scale": 1.037,
+     "out": {
+      "length": 103.3,
+      "seconds": 11.15,
+      "top_speed": 10.8,
+      "lifted": 0.0,
+      "clearance": 0.68,
+      "top": 10.9,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 78.8,
+      "seconds": 11.25,
+      "top_speed": 7.7,
+      "lifted": 0.0,
+      "clearance": 0.13,
+      "top": 7.1,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      4.586,
+      -7.892,
+      -52.955
+     ],
+     "on_ground": true,
+     "row": 28,
+     "plumage": "pied",
+     "tint": 0.838,
+     "delay": 0.148,
+     "seed": 0.6865,
+     "scale": 0.982,
+     "out": {
+      "length": 107.4,
+      "seconds": 11.35,
+      "top_speed": 11.0,
+      "lifted": 0.0,
+      "clearance": 0.77,
+      "top": 11.9,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 78.1,
+      "seconds": 10.93,
+      "top_speed": 8.0,
+      "lifted": 0.0,
+      "clearance": 0.05,
+      "top": 8.1,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      5.115,
+      -7.843,
+      -53.924
+     ],
+     "on_ground": true,
+     "row": 35,
+     "plumage": "bar",
+     "tint": 0.989,
+     "delay": 0.038,
+     "seed": 0.4751,
+     "scale": 1.035,
+     "out": {
+      "length": 109.4,
+      "seconds": 11.15,
+      "top_speed": 11.6,
+      "lifted": 0.0,
+      "clearance": 0.72,
+      "top": 11.5,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 77.1,
+      "seconds": 10.8,
+      "top_speed": 8.0,
+      "lifted": 0.0,
+      "clearance": 0.19,
+      "top": 7.7,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      6.59,
+      -7.918,
+      -53.151
+     ],
+     "on_ground": true,
+     "row": 42,
+     "plumage": "check",
+     "tint": 0.897,
+     "delay": 0.234,
+     "seed": 0.3215,
+     "scale": 1.029,
+     "out": {
+      "length": 108.5,
+      "seconds": 10.83,
+      "top_speed": 12.0,
+      "lifted": 1.0,
+      "clearance": 0.74,
+      "top": 11.3,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 80.3,
+      "seconds": 11.03,
+      "top_speed": 8.1,
+      "lifted": 0.0,
+      "clearance": 0.1,
+      "top": 6.8,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      4.176,
+      -7.942,
+      -51.916
+     ],
+     "on_ground": true,
+     "row": 49,
+     "plumage": "check",
+     "tint": 0.726,
+     "delay": 0.067,
+     "seed": 0.3099,
+     "scale": 1.037,
+     "out": {
+      "length": 110.6,
+      "seconds": 11.12,
+      "top_speed": 11.8,
+      "lifted": 1.0,
+      "clearance": 0.62,
+      "top": 11.6,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 79.0,
+      "seconds": 10.8,
+      "top_speed": 8.2,
+      "lifted": 0.0,
+      "clearance": 0.19,
+      "top": 7.7,
+      "max_bank": 51
+     }
+    }
+   ]
+  },
+  {
+   "name": "bend",
+   "kind": "pigeon",
+   "scare": 2.9,
+   "calm": 7,
+   "away": [
+    40,
+    90
+   ],
+   "anchor": [
+    -51.4,
+    -17.302,
+    57.2
+   ],
+   "birds": [
+    {
+     "home": [
+      -51.658,
+      -17.272,
+      56.219
+     ],
+     "on_ground": true,
+     "row": 56,
+     "plumage": "check",
+     "tint": 0.993,
+     "delay": 0.249,
+     "seed": 0.2922,
+     "scale": 1.008,
+     "out": {
+      "length": 112.8,
+      "seconds": 10.93,
+      "top_speed": 12.4,
+      "lifted": 0.0,
+      "clearance": 2.93,
+      "top": 5.5,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 89.9,
+      "seconds": 11.08,
+      "top_speed": 9.2,
+      "lifted": 0.0,
+      "clearance": 0.34,
+      "top": -2.5,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -52.231,
+      -17.422,
+      57.983
+     ],
+     "on_ground": true,
+     "row": 63,
+     "plumage": "bar",
+     "tint": 1.047,
+     "delay": 0.362,
+     "seed": 0.8314,
+     "scale": 0.985,
+     "out": {
+      "length": 116.1,
+      "seconds": 10.65,
+      "top_speed": 13.5,
+      "lifted": 0.0,
+      "clearance": 1.5,
+      "top": 5.9,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 88.8,
+      "seconds": 10.65,
+      "top_speed": 9.6,
+      "lifted": 0.0,
+      "clearance": 0.6,
+      "top": -2.5,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -52.041,
+      -17.364,
+      57.257
+     ],
+     "on_ground": true,
+     "row": 70,
+     "plumage": "bar",
+     "tint": 0.856,
+     "delay": 0.046,
+     "seed": 0.389,
+     "scale": 1.033,
+     "out": {
+      "length": 114.1,
+      "seconds": 10.83,
+      "top_speed": 12.8,
+      "lifted": 0.0,
+      "clearance": 1.5,
+      "top": 5.2,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 89.2,
+      "seconds": 10.78,
+      "top_speed": 9.5,
+      "lifted": 0.0,
+      "clearance": 0.27,
+      "top": -3.4,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -50.514,
+      -17.209,
+      56.642
+     ],
+     "on_ground": true,
+     "row": 77,
+     "plumage": "check",
+     "tint": 0.711,
+     "delay": 0.298,
+     "seed": 0.6456,
+     "scale": 0.985,
+     "out": {
+      "length": 115.2,
+      "seconds": 11.3,
+      "top_speed": 12.1,
+      "lifted": 0.0,
+      "clearance": 1.12,
+      "top": 4.8,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 90.7,
+      "seconds": 10.98,
+      "top_speed": 9.4,
+      "lifted": 0.0,
+      "clearance": 0.29,
+      "top": -3.4,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -51.017,
+      -17.228,
+      56.314
+     ],
+     "on_ground": true,
+     "row": 84,
+     "plumage": "bar",
+     "tint": 0.93,
+     "delay": 0.305,
+     "seed": 0.9815,
+     "scale": 0.975,
+     "out": {
+      "length": 115.0,
+      "seconds": 11.25,
+      "top_speed": 12.2,
+      "lifted": 0.0,
+      "clearance": 1.56,
+      "top": 6.4,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 92.1,
+      "seconds": 11.08,
+      "top_speed": 9.5,
+      "lifted": 0.0,
+      "clearance": 0.54,
+      "top": -2.2,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -51.554,
+      -17.315,
+      57.085
+     ],
+     "on_ground": true,
+     "row": 91,
+     "plumage": "pied",
+     "tint": 0.841,
+     "delay": 0.014,
+     "seed": 0.6173,
+     "scale": 1.017,
+     "out": {
+      "length": 113.6,
+      "seconds": 10.9,
+      "top_speed": 12.6,
+      "lifted": 0.0,
+      "clearance": 1.86,
+      "top": 5.6,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 91.7,
+      "seconds": 11.08,
+      "top_speed": 9.4,
+      "lifted": 0.0,
+      "clearance": 0.29,
+      "top": -2.1,
+      "max_bank": 51
+     }
+    }
+   ]
+  },
+  {
+   "name": "hill",
+   "kind": "pigeon",
+   "scare": 2.9,
+   "calm": 8,
+   "away": [
+    45,
+    90
+   ],
+   "anchor": [
+    -83.6,
+    3.058,
+    -107.0
+   ],
+   "birds": [
+    {
+     "home": [
+      -82.44,
+      3.059,
+      -106.638
+     ],
+     "on_ground": true,
+     "row": 98,
+     "plumage": "bar",
+     "tint": 0.872,
+     "delay": 0.178,
+     "seed": 0.844,
+     "scale": 1.04,
+     "out": {
+      "length": 98.6,
+      "seconds": 11.3,
+      "top_speed": 10.0,
+      "lifted": 3.0,
+      "clearance": 0.03,
+      "top": 24.3,
+      "max_bank": 48
+     },
+     "back": {
+      "length": 91.0,
+      "seconds": 11.2,
+      "top_speed": 9.2,
+      "lifted": 1.0,
+      "clearance": 0.12,
+      "top": 24.1,
+      "max_bank": 49
+     }
+    },
+    {
+     "home": [
+      -84.178,
+      3.057,
+      -106.69
+     ],
+     "on_ground": true,
+     "row": 105,
+     "plumage": "check",
+     "tint": 1.019,
+     "delay": 0.281,
+     "seed": 0.1908,
+     "scale": 1.017,
+     "out": {
+      "length": 102.8,
+      "seconds": 11.83,
+      "top_speed": 9.9,
+      "lifted": 4.999999999999998,
+      "clearance": 0.37,
+      "top": 24.7,
+      "max_bank": 47
+     },
+     "back": {
+      "length": 97.0,
+      "seconds": 11.73,
+      "top_speed": 9.3,
+      "lifted": 8.999999999999998,
+      "clearance": 0.1,
+      "top": 24.5,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -83.876,
+      3.057,
+      -106.227
+     ],
+     "on_ground": true,
+     "row": 112,
+     "plumage": "check",
+     "tint": 0.879,
+     "delay": 0.152,
+     "seed": 0.1332,
+     "scale": 0.978,
+     "out": {
+      "length": 97.3,
+      "seconds": 11.33,
+      "top_speed": 9.8,
+      "lifted": 4.0,
+      "clearance": 0.45,
+      "top": 24.1,
+      "max_bank": 48
+     },
+     "back": {
+      "length": 90.5,
+      "seconds": 11.48,
+      "top_speed": 8.9,
+      "lifted": 2.0,
+      "clearance": 0.08,
+      "top": 24.2,
+      "max_bank": 47
+     }
+    },
+    {
+     "home": [
+      -83.534,
+      3.06,
+      -108.655
+     ],
+     "on_ground": true,
+     "row": 119,
+     "plumage": "bar",
+     "tint": 1.0,
+     "delay": 0.337,
+     "seed": 0.7044,
+     "scale": 1.033,
+     "out": {
+      "length": 97.4,
+      "seconds": 11.88,
+      "top_speed": 9.2,
+      "lifted": 3.0,
+      "clearance": 0.54,
+      "top": 24.1,
+      "max_bank": 45
+     },
+     "back": {
+      "length": 94.1,
+      "seconds": 11.58,
+      "top_speed": 9.2,
+      "lifted": 1.0,
+      "clearance": 0.09,
+      "top": 24.4,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -83.595,
+      3.059,
+      -108.224
+     ],
+     "on_ground": true,
+     "row": 126,
+     "plumage": "bar",
+     "tint": 1.038,
+     "delay": 0.083,
+     "seed": 0.8429,
+     "scale": 0.995,
+     "out": {
+      "length": 101.6,
+      "seconds": 11.6,
+      "top_speed": 10.0,
+      "lifted": 4.999999999999998,
+      "clearance": 1.11,
+      "top": 25.1,
+      "max_bank": 47
+     },
+     "back": {
+      "length": 98.3,
+      "seconds": 11.43,
+      "top_speed": 9.8,
+      "lifted": 11.0,
+      "clearance": 0.11,
+      "top": 24.6,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -84.598,
+      3.056,
+      -107.235
+     ],
+     "on_ground": true,
+     "row": 133,
+     "plumage": "pied",
+     "tint": 0.972,
+     "delay": 0.373,
+     "seed": 0.699,
+     "scale": 0.969,
+     "out": {
+      "length": 95.6,
+      "seconds": 11.83,
+      "top_speed": 9.1,
+      "lifted": 3.0,
+      "clearance": 1.07,
+      "top": 24.4,
+      "max_bank": 48
+     },
+     "back": {
+      "length": 91.2,
+      "seconds": 11.28,
+      "top_speed": 9.2,
+      "lifted": 0.0,
+      "clearance": 0.18,
+      "top": 24.0,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -82.91,
+      3.061,
+      -107.895
+     ],
+     "on_ground": true,
+     "row": 140,
+     "plumage": "check",
+     "tint": 0.999,
+     "delay": 0.194,
+     "seed": 0.6867,
+     "scale": 1.025,
+     "out": {
+      "length": 101.1,
+      "seconds": 11.62,
+      "top_speed": 9.9,
+      "lifted": 6.999999999999998,
+      "clearance": 0.83,
+      "top": 23.8,
+      "max_bank": 48
+     },
+     "back": {
+      "length": 98.6,
+      "seconds": 11.08,
+      "top_speed": 10.3,
+      "lifted": 8.999999999999998,
+      "clearance": 0.06,
+      "top": 24.2,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -83.896,
+      3.056,
+      -105.246
+     ],
+     "on_ground": true,
+     "row": 147,
+     "plumage": "bar",
+     "tint": 1.0,
+     "delay": 0.371,
+     "seed": 0.4889,
+     "scale": 0.96,
+     "out": {
+      "length": 103.5,
+      "seconds": 11.88,
+      "top_speed": 9.9,
+      "lifted": 6.0,
+      "clearance": 0.01,
+      "top": 26.7,
+      "max_bank": 46
+     },
+     "back": {
+      "length": 90.9,
+      "seconds": 10.8,
+      "top_speed": 9.7,
+      "lifted": 4.0,
+      "clearance": 0.06,
+      "top": 24.0,
+      "max_bank": 45
+     }
+    },
+    {
+     "home": [
+      -82.577,
+      3.061,
+      -107.396
+     ],
+     "on_ground": true,
+     "row": 154,
+     "plumage": "check",
+     "tint": 0.885,
+     "delay": 0.063,
+     "seed": 0.109,
+     "scale": 1.025,
+     "out": {
+      "length": 95.3,
+      "seconds": 11.78,
+      "top_speed": 9.1,
+      "lifted": 1.0,
+      "clearance": 2.19,
+      "top": 24.8,
+      "max_bank": 43
+     },
+     "back": {
+      "length": 92.4,
+      "seconds": 10.62,
+      "top_speed": 10.1,
+      "lifted": 0.0,
+      "clearance": 0.13,
+      "top": 24.1,
+      "max_bank": 51
+     }
+    }
+   ]
+  },
+  {
+   "name": "annex_eave",
+   "kind": "pigeon",
+   "scare": 0,
+   "calm": 0,
+   "away": [
+    40,
+    90
+   ],
+   "anchor": [
+    -1.5,
+    -4.345,
+    -32.2
+   ],
+   "birds": [
+    {
+     "home": [
+      -2.62,
+      -4.345,
+      -30.98
+     ],
+     "on_ground": false,
+     "row": 161,
+     "plumage": "bar",
+     "tint": 0.971,
+     "delay": 0.07,
+     "seed": 0.627,
+     "scale": 0.97
+    },
+    {
+     "home": [
+      -2.02,
+      -4.345,
+      -31.68
+     ],
+     "on_ground": false,
+     "row": 168,
+     "plumage": "check",
+     "tint": 1.019,
+     "delay": 0.124,
+     "seed": 0.4914,
+     "scale": 0.961
+    },
+    {
+     "home": [
+      -0.34,
+      -4.345,
+      -33.62
+     ],
+     "on_ground": false,
+     "row": 175,
+     "plumage": "bar",
+     "tint": 1.046,
+     "delay": 0.213,
+     "seed": 0.0219,
+     "scale": 0.977
+    }
+   ]
+  },
+  {
+   "name": "no38_eave",
+   "kind": "pigeon",
+   "scare": 0,
+   "calm": 0,
+   "away": [
+    40,
+    90
+   ],
+   "anchor": [
+    -13.2,
+    0.751,
+    -53.3
+   ],
+   "birds": [
+    {
+     "home": [
+      -14.89,
+      0.783,
+      -52.16
+     ],
+     "on_ground": false,
+     "row": 182,
+     "plumage": "check",
+     "tint": 0.906,
+     "delay": 0.182,
+     "seed": 0.8063,
+     "scale": 1.035
+    },
+    {
+     "home": [
+      -14.34,
+      0.717,
+      -52.95
+     ],
+     "on_ground": false,
+     "row": 189,
+     "plumage": "bar",
+     "tint": 0.912,
+     "delay": 0.057,
+     "seed": 0.3342,
+     "scale": 0.956
+    },
+    {
+     "home": [
+      -12.69,
+      0.753,
+      -55.31
+     ],
+     "on_ground": false,
+     "row": 196,
+     "plumage": "pied",
+     "tint": 1.03,
+     "delay": 0.302,
+     "seed": 0.4079,
+     "scale": 1.022
+    }
+   ]
+  },
+  {
+   "name": "cafe",
+   "kind": "sparrow",
+   "scare": 2.4,
+   "calm": 4.5,
+   "away": [
+    30,
+    70
+   ],
+   "anchor": [
+    -44.6,
+    -16.701,
+    62.4
+   ],
+   "birds": [
+    {
+     "home": [
+      -45.96,
+      -16.02,
+      59.56
+     ],
+     "on_ground": false,
+     "row": 203,
+     "plumage": "sparrow_m",
+     "tint": 0.832,
+     "delay": 0.039,
+     "seed": 0.0904,
+     "scale": 1.004,
+     "out": {
+      "length": 8.7,
+      "seconds": 2.53,
+      "top_speed": 3.8,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -10.1,
+      "max_bank": 39
+     },
+     "back": {
+      "length": 9.9,
+      "seconds": 2.6,
+      "top_speed": 4.3,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -10.3,
+      "max_bank": 48
+     }
+    },
+    {
+     "home": [
+      -42.2,
+      -15.48,
+      55.64
+     ],
+     "on_ground": false,
+     "row": 210,
+     "plumage": "sparrow_f",
+     "tint": 0.985,
+     "delay": 0.062,
+     "seed": 0.468,
+     "scale": 0.965,
+     "out": {
+      "length": 13.2,
+      "seconds": 2.5,
+      "top_speed": 6.5,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -10.0,
+      "max_bank": 51
+     },
+     "back": {
+      "length": 14.7,
+      "seconds": 2.5,
+      "top_speed": 7.6,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -10.2,
+      "max_bank": 51
+     }
+    },
+    {
+     "home": [
+      -45.291,
+      -17.128,
+      62.231
+     ],
+     "on_ground": true,
+     "row": 217,
+     "plumage": "sparrow_f",
+     "tint": 0.962,
+     "delay": 0.376,
+     "seed": 0.0381,
+     "scale": 1.02,
+     "out": {
+      "length": 8.3,
+      "seconds": 2.65,
+      "top_speed": 3.4,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -10.0,
+      "max_bank": 18
+     },
+     "back": {
+      "length": 7.9,
+      "seconds": 2.48,
+      "top_speed": 3.5,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -10.2,
+      "max_bank": 20
+     }
+    },
+    {
+     "home": [
+      -44.225,
+      -17.055,
+      62.411
+     ],
+     "on_ground": true,
+     "row": 224,
+     "plumage": "sparrow_m",
+     "tint": 1.0,
+     "delay": 0.242,
+     "seed": 0.1523,
+     "scale": 1.031,
+     "out": {
+      "length": 9.4,
+      "seconds": 2.55,
+      "top_speed": 4.1,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -8.7,
+      "max_bank": 11
+     },
+     "back": {
+      "length": 9.3,
+      "seconds": 2.62,
+      "top_speed": 3.9,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -8.9,
+      "max_bank": 22
+     }
+    },
+    {
+     "home": [
+      -44.429,
+      -17.024,
+      61.499
+     ],
+     "on_ground": true,
+     "row": 231,
+     "plumage": "sparrow_f",
+     "tint": 1.046,
+     "delay": 0.332,
+     "seed": 0.5878,
+     "scale": 1.006,
+     "out": {
+      "length": 10.9,
+      "seconds": 2.5,
+      "top_speed": 5.1,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -10.1,
+      "max_bank": 38
+     },
+     "back": {
+      "length": 10.0,
+      "seconds": 2.55,
+      "top_speed": 4.4,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -10.2,
+      "max_bank": 31
+     }
+    },
+    {
+     "home": [
+      -43.773,
+      -17.051,
+      62.943
+     ],
+     "on_ground": true,
+     "row": 238,
+     "plumage": "sparrow_m",
+     "tint": 0.969,
+     "delay": 0.24,
+     "seed": 0.5416,
+     "scale": 0.974,
+     "out": {
+      "length": 10.3,
+      "seconds": 2.53,
+      "top_speed": 4.7,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -8.6,
+      "max_bank": 23
+     },
+     "back": {
+      "length": 10.4,
+      "seconds": 2.5,
+      "top_speed": 4.8,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -8.8,
+      "max_bank": 34
+     }
+    },
+    {
+     "home": [
+      -45.109,
+      -17.149,
+      62.823
+     ],
+     "on_ground": true,
+     "row": 245,
+     "plumage": "sparrow_f",
+     "tint": 0.978,
+     "delay": 0.201,
+     "seed": 0.2582,
+     "scale": 0.996,
+     "out": {
+      "length": 9.3,
+      "seconds": 2.6,
+      "top_speed": 3.9,
+      "lifted": 0.0,
+      "clearance": 99.0,
+      "top": -8.7,
+      "max_bank": 14
+     },
+     "back": {
+      "length": 9.1,
+      "seconds": 2.5,
+      "top_speed": 4.1,
+      "lifted": 0.0,
+      "clearance": 1.0,
+      "top": -8.9,
+      "max_bank": 18
+     }
+    }
+   ]
+  },
+  {
+   "name": "crow",
+   "kind": "crow",
+   "scare": 0,
+   "calm": 0,
+   "away": [
+    40,
+    90
+   ],
+   "anchor": [
+    -94.12,
+    7.075,
+    -101.24
+   ],
+   "birds": [
+    {
+     "home": [
+      -94.0,
+      7.075,
+      -101.24
+     ],
+     "on_ground": false,
+     "row": 252,
+     "plumage": "crow",
+     "tint": 0.975,
+     "delay": 0.243,
+     "seed": 0.9626,
+     "scale": 1.038
+    }
+   ]
+  }
+ ],
+ "cats": [
+  {
+   "name": "bend_wall",
+   "pos": [
+    -47.65,
+    -16.835,
+    67.0
+   ],
+   "yaw": 11,
+   "scale": 1.0,
+   "shade": [
+    0.235,
+    0.22
+   ]
+  }
+ ],
+ "kinds": [
+  {
+   "name": "pigeon",
+   "neck": [
+    0.135,
+    0.057,
+    0.22925,
+    0.08475
+   ],
+   "handle": [
+    0.02245,
+    0.02385,
+    0.03223,
+    0.00579
+   ],
+   "hip": [
+    0.08,
+    -0.003,
+    0.0075,
+    0.41888
+   ],
+   "shoulder": [
+    0.024,
+    0.146,
+    0.032,
+    0.125
+   ],
+   "wing": [
+    0.326,
+    7.0,
+    1.00328,
+    0.0
+   ],
+   "under": [
+    0.6,
+    0.62,
+    0.64,
+    0.65
+   ],
+   "smooth": 0.24,
+   "shade": [
+    0.075,
+    0.125
+   ],
+   "lod": [
+    9.0,
+    26.0,
+    95.0
+   ]
+  },
+  {
+   "name": "sparrow",
+   "neck": [
+    0.0645,
+    0.02275,
+    0.086,
+    0.03475
+   ],
+   "handle": [
+    0.00648,
+    0.00504,
+    0.00661,
+    0.00486
+   ],
+   "hip": [
+    0.036,
+    -0.001,
+    0.003,
+    0.47124
+   ],
+   "shoulder": [
+    0.01,
+    0.073,
+    0.012,
+    0.042
+   ],
+   "wing": [
+    0.105,
+    16.0,
+    0.37637,
+    0.0
+   ],
+   "under": [
+    0.55,
+    0.5,
+    0.44,
+    0.5
+   ],
+   "smooth": 0.16,
+   "shade": [
+    0.032,
+    0.055
+   ],
+   "lod": [
+    6.0,
+    45.0
+   ]
+  },
+  {
+   "name": "crow",
+   "neck": [
+    0.2145,
+    0.075,
+    0.318,
+    0.1315
+   ],
+   "handle": [
+    0.02766,
+    0.02792,
+    0.03234,
+    0.02234
+   ],
+   "hip": [
+    0.14,
+    -0.005,
+    0.011,
+    0.43633
+   ],
+   "shoulder": [
+    0.034,
+    0.223,
+    0.045,
+    0.18
+   ],
+   "wing": [
+    0.46,
+    4.0,
+    1.39168,
+    0.0
+   ],
+   "under": [
+    0.1,
+    0.1,
+    0.11,
+    0.3
+   ],
+   "smooth": 0.42,
+   "shade": [
+    0.1,
+    0.17
+   ],
+   "lod": [
+    12.0,
+    110.0
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "kind": "pigeon",
+   "level": 0,
+   "verts": 942,
+   "tris": 1320,
+   "stride": 15,
+   "start": 0
+  },
+  {
+   "kind": "pigeon",
+   "level": 1,
+   "verts": 318,
+   "tris": 372,
+   "stride": 15,
+   "start": 72360
+  },
+  {
+   "kind": "pigeon",
+   "level": 2,
+   "verts": 140,
+   "tris": 128,
+   "stride": 15,
+   "start": 95904
+  },
+  {
+   "kind": "sparrow",
+   "level": 0,
+   "verts": 438,
+   "tris": 526,
+   "stride": 15,
+   "start": 105840
+  },
+  {
+   "kind": "sparrow",
+   "level": 1,
+   "verts": 148,
+   "tris": 140,
+   "stride": 15,
+   "start": 138432
+  },
+  {
+   "kind": "crow",
+   "level": 0,
+   "verts": 984,
+   "tris": 1386,
+   "stride": 15,
+   "start": 148992
+  },
+  {
+   "kind": "crow",
+   "level": 1,
+   "verts": 288,
+   "tris": 324,
+   "stride": 15,
+   "start": 224664
+  },
+  {
+   "kind": "cat",
+   "level": 0,
+   "verts": 52869,
+   "tris": 29696,
+   "stride": 19,
+   "start": 245832
+  },
+  {
+   "kind": "cat",
+   "level": 1,
+   "verts": 12354,
+   "tris": 7355,
+   "stride": 19,
+   "start": 4620228
+  },
+  {
+   "kind": "cat",
+   "level": 2,
+   "verts": 1203,
+   "tris": 1100,
+   "stride": 19,
+   "start": 5647392
+  }
+ ],
+ "plumages": [
+  {
+   "name": "bar",
+   "rect": [
+    0.0,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "check",
+   "rect": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pied",
+   "rect": [
+    0.0,
+    0.0,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "sparrow_m",
+   "rect": [
+    0.5,
+    0.25,
+    0.25,
+    0.25
+   ]
+  },
+  {
+   "name": "sparrow_f",
+   "rect": [
+    0.75,
+    0.25,
+    0.25,
+    0.25
+   ]
+  },
+  {
+   "name": "crow",
+   "rect": [
+    0.5,
+    0.0,
+    0.5,
+    0.25
+   ]
+  }
+ ]
+}

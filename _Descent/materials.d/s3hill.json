@@ -1,0 +1,149 @@
+{
+ "materials": [
+  {
+   "name": "M_S3Hill_Brick",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "s3hill/s3hill_brick_albedo.png",
+   "normal": "s3hill/s3hill_brick_normal.png",
+   "metallic": 0,
+   "smoothness": 0.16,
+   "tile_m": 1.04,
+   "macro_m": 2.6,
+   "macro_strength": 0.08
+  },
+  {
+   "name": "M_S3Hill_Plate",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "s3hill/s3hill_plate_albedo.png",
+   "normal": "s3hill/s3hill_plate_normal.png",
+   "ms": "s3hill/s3hill_plate_ms.png",
+   "metallic": 0,
+   "smoothness": 1.0,
+   "tile_m": 0.96,
+   "macro_m": 3.0,
+   "macro_strength": 0.08
+  },
+  {
+   "name": "M_S3Hill_Deck",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "s3hill/s3hill_deck_albedo.png",
+   "normal": "s3hill/s3hill_deck_normal.png",
+   "ms": "s3hill/s3hill_deck_ms.png",
+   "metallic": 0,
+   "smoothness": 1.0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_S3Hill_BoxBrick",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "s3hill/s3hill_boxbrick_albedo.png",
+   "normal": "s3hill/s3hill_brick_normal.png",
+   "metallic": 0,
+   "smoothness": 0.12,
+   "tile_m": 1.04,
+   "macro_m": 2.6,
+   "macro_strength": 0.06
+  },
+  {
+   "name": "M_S3Hill_Rubble",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "ground/ground_rubblehill_albedo.png",
+   "normal": "ground/ground_rubblehill_normal.png",
+   "ms": "ground/ground_rubblehill_ms.png",
+   "metallic": 0,
+   "smoothness": 0.6,
+   "tile_m": 2.6,
+   "macro_m": 7.0,
+   "macro_strength": 0.08,
+   "ao": "ground/ground_rubblehill_ao.png",
+   "ao_strength": 0.5,
+   "height": "ground/ground_rubblehill_height.png",
+   "parallax_m": 0.012
+  },
+  {
+   "name": "M_S3Hill_Litter",
+   "shader": "decal",
+   "color": "#FFFFFF",
+   "albedo": "s3hill/s3hill_litter_albedo.png",
+   "smoothness": 0.05,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_S3Hill_Steel",
+   "shader": "standard",
+   "color": "#52483F",
+   "albedo": "Lib/castiron_paint/castiron_paint_albedo.png",
+   "normal": "Lib/castiron_paint/castiron_paint_normal.png",
+   "ms": "Lib/castiron_paint/castiron_paint_ms.png",
+   "metallic": 0,
+   "smoothness": 0.36
+  },
+  {
+   "name": "M_S3Hill_Rust",
+   "shader": "standard",
+   "color": "#6A4838",
+   "albedo": "Lib/castiron_paint/castiron_paint_albedo.png",
+   "normal": "Lib/castiron_paint/castiron_paint_normal.png",
+   "ms": "Lib/castiron_paint/castiron_paint_ms.png",
+   "metallic": 0,
+   "smoothness": 0.22
+  },
+  {
+   "name": "M_S3Hill_Tube",
+   "shader": "standard",
+   "color": "#7D6C5B",
+   "albedo": "Lib/castiron_paint/castiron_paint_albedo.png",
+   "normal": "Lib/castiron_paint/castiron_paint_normal.png",
+   "ms": "Lib/castiron_paint/castiron_paint_ms.png",
+   "metallic": 0,
+   "smoothness": 0.42
+  },
+  {
+   "name": "M_S3Hill_Slat",
+   "shader": "standard",
+   "color": "#F1E9DB",
+   "albedo": "s3hill/s3hill_slat_albedo.png",
+   "normal": "s3hill/s3hill_slat_normal.png",
+   "metallic": 0,
+   "smoothness": 0.28,
+   "tile_m": 0
+  },
+  {
+   "name": "M_S3Hill_RailCard",
+   "shader": "decal",
+   "render_queue": 2990,
+   "grazing_alpha": 1.0,
+   "color": "#FFFFFF",
+   "albedo": "s3hill/s3hill_railcard_albedo.png",
+   "smoothness": 0.0,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_S3Hill_BarCard",
+   "shader": "decal",
+   "render_queue": 2990,
+   "grazing_alpha": 1.0,
+   "color": "#FFFFFF",
+   "albedo": "s3hill/s3hill_barcard_albedo.png",
+   "smoothness": 0.0,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_S3Hill_Grate",
+   "shader": "cutout",
+   "color": "#FFFFFF",
+   "albedo": "s3hill/s3hill_grate_albedo_a.png",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 0.24
+  }
+ ]
+}

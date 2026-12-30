@@ -1,0 +1,734 @@
+{
+ "groups": [
+  {
+   "name": "Life_Litter_Street",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/life_litter_00.fbx",
+     "name": "life_litter_00",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_01.fbx",
+     "name": "life_litter_01",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_02.fbx",
+     "name": "life_litter_02",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_03.fbx",
+     "name": "life_litter_03",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_04.fbx",
+     "name": "life_litter_04",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_05.fbx",
+     "name": "life_litter_05",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_06.fbx",
+     "name": "life_litter_06",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_07.fbx",
+     "name": "life_litter_07",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_08.fbx",
+     "name": "life_litter_08",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_09.fbx",
+     "name": "life_litter_09",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_10.fbx",
+     "name": "life_litter_10",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_11.fbx",
+     "name": "life_litter_11",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_12.fbx",
+     "name": "life_litter_12",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_13.fbx",
+     "name": "life_litter_13",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_14.fbx",
+     "name": "life_litter_14",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_15.fbx",
+     "name": "life_litter_15",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_16.fbx",
+     "name": "life_litter_16",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Life_Litter_Terrace",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/life_litter_17.fbx",
+     "name": "life_litter_17",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_18.fbx",
+     "name": "life_litter_18",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_19.fbx",
+     "name": "life_litter_19",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_20.fbx",
+     "name": "life_litter_20",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Life_Litter_Alley",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/life_litter_21.fbx",
+     "name": "life_litter_21",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_22.fbx",
+     "name": "life_litter_22",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_23.fbx",
+     "name": "life_litter_23",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_24.fbx",
+     "name": "life_litter_24",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_25.fbx",
+     "name": "life_litter_25",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_26.fbx",
+     "name": "life_litter_26",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Life_Litter_Hill",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/life_litter_27.fbx",
+     "name": "life_litter_27",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_28.fbx",
+     "name": "life_litter_28",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_29.fbx",
+     "name": "life_litter_29",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_30.fbx",
+     "name": "life_litter_30",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_31.fbx",
+     "name": "life_litter_31",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_32.fbx",
+     "name": "life_litter_32",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_33.fbx",
+     "name": "life_litter_33",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_34.fbx",
+     "name": "life_litter_34",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_35.fbx",
+     "name": "life_litter_35",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_36.fbx",
+     "name": "life_litter_36",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_37.fbx",
+     "name": "life_litter_37",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_38.fbx",
+     "name": "life_litter_38",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_39.fbx",
+     "name": "life_litter_39",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_40.fbx",
+     "name": "life_litter_40",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_41.fbx",
+     "name": "life_litter_41",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_42.fbx",
+     "name": "life_litter_42",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_43.fbx",
+     "name": "life_litter_43",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_44.fbx",
+     "name": "life_litter_44",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_45.fbx",
+     "name": "life_litter_45",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_46.fbx",
+     "name": "life_litter_46",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_47.fbx",
+     "name": "life_litter_47",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/life_litter_48.fbx",
+     "name": "life_litter_48",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

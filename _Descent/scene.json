@@ -1,0 +1,51 @@
+{
+ "spawns": [
+  {
+   "pos": [
+    18.3,
+    -7.65,
+    -57.5
+   ],
+   "yaw": 337.5
+  },
+  {
+   "pos": [
+    16.9,
+    -7.65,
+    -58.1
+   ],
+   "yaw": 337.5
+  },
+  {
+   "pos": [
+    19.7,
+    -7.65,
+    -56.9
+   ],
+   "yaw": 337.5
+  },
+  {
+   "pos": [
+    18.9,
+    -7.65,
+    -59.0
+   ],
+   "yaw": 337.5
+  }
+ ],
+ "respawn_height": -60,
+ "occlusion": {
+  "smallest_occluder": 3,
+  "smallest_hole": 0.25,
+  "backface_threshold": 100
+ },
+ "player": {
+  "walk": 6.0,
+  "run": 10.0,
+  "strafe": 6.0,
+  "jump": 3.0,
+  "start_factor": 0.33,
+  "accel_time": 1.2,
+  "decel_time": 0.35
+ }
+}

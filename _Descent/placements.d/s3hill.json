@@ -1,0 +1,1048 @@
+{
+ "groups": [
+  {
+   "name": "GroundStairs_S3Hill",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.7,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/s3hill_stairs.fbx",
+     "name": "s3hill_stairs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_S3_HillRail",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/s3hill_rail_a.fbx",
+     "name": "s3hill_rail_a",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/s3hill_rail_b.fbx",
+     "name": "s3hill_rail_b",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/s3hill_rail_c.fbx",
+     "name": "s3hill_rail_c",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_S3_HillFence",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/s3hill_fence_a.fbx",
+     "name": "s3hill_fence_a",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/s3hill_fence_b.fbx",
+     "name": "s3hill_fence_b",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/s3hill_fence_c.fbx",
+     "name": "s3hill_fence_c",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/s3hill_fence_d.fbx",
+     "name": "s3hill_fence_d",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/s3hill_fence_e.fbx",
+     "name": "s3hill_fence_e",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/s3hill_fence_f.fbx",
+     "name": "s3hill_fence_f",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/s3hill_fence_g.fbx",
+     "name": "s3hill_fence_g",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Ground/s3hill_fence_h.fbx",
+     "name": "s3hill_fence_h",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_S3_HillTop",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/s3hill_top.fbx",
+     "name": "s3hill_top",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_S3_HillBenches",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Props/s3hill_bench.fbx",
+     "name": "HillBench_N1",
+     "pos": [
+      -182.326,
+      -16.22,
+      140.055
+     ],
+     "rot": [
+      0,
+      178.1,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/s3hill_bench.fbx",
+     "name": "HillBench_N2",
+     "pos": [
+      -179.726,
+      -16.22,
+      140.141
+     ],
+     "rot": [
+      0,
+      178.1,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/s3hill_bench.fbx",
+     "name": "HillBench_N3",
+     "pos": [
+      -177.126,
+      -16.22,
+      140.227
+     ],
+     "rot": [
+      0,
+      178.1,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/s3hill_bench.fbx",
+     "name": "HillBench_N4",
+     "pos": [
+      -170.876,
+      -16.22,
+      140.434
+     ],
+     "rot": [
+      0,
+      178.1,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/s3hill_bench.fbx",
+     "name": "HillBench_S1",
+     "pos": [
+      -165.821,
+      -16.22,
+      128.403
+     ],
+     "rot": [
+      0,
+      348.78,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/s3hill_bench.fbx",
+     "name": "HillBench_S2",
+     "pos": [
+      -161.608,
+      -16.22,
+      129.239
+     ],
+     "rot": [
+      0,
+      348.78,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/s3hill_bench.fbx",
+     "name": "HillBench_S3",
+     "pos": [
+      -159.377,
+      -16.22,
+      129.681
+     ],
+     "rot": [
+      0,
+      348.78,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/s3hill_bench.fbx",
+     "name": "HillBench_W1",
+     "pos": [
+      -190.0,
+      -16.22,
+      141.0
+     ],
+     "rot": [
+      0,
+      127.0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_S3_HillBins",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Props/s3hill_bin.fbx",
+     "name": "HillBin_1",
+     "pos": [
+      -173.5,
+      -16.22,
+      127.7
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/s3hill_bin.fbx",
+     "name": "HillBin_2",
+     "pos": [
+      -170.4,
+      -16.22,
+      138.6
+     ],
+     "rot": [
+      0,
+      20.0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_S3Hill",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.6,
+   "lightmapped": true,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/s3hill_litter.fbx",
+     "name": "s3hill_litter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_S3_HillWeeds",
+   "static": false,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "HillWeed_01",
+     "pos": [
+      -169.255,
+      -31.17,
+      100.75
+     ],
+     "rot": [
+      0,
+      99.71,
+      0
+     ],
+     "scale": [
+      0.5
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "HillWeed_02",
+     "pos": [
+      -168.995,
+      -31.17,
+      100.75
+     ],
+     "rot": [
+      0,
+      323.08,
+      0
+     ],
+     "scale": [
+      0.36
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "HillWeed_03",
+     "pos": [
+      -169.171,
+      -30.99,
+      101.1
+     ],
+     "rot": [
+      0,
+      117.27,
+      0
+     ],
+     "scale": [
+      0.55
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "HillWeed_04",
+     "pos": [
+      -169.031,
+      -30.99,
+      101.1
+     ],
+     "rot": [
+      0,
+      332.86,
+      0
+     ],
+     "scale": [
+      0.4
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "HillWeed_05",
+     "pos": [
+      -169.087,
+      -30.8,
+      101.45
+     ],
+     "rot": [
+      0,
+      136.73,
+      0
+     ],
+     "scale": [
+      0.34
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "HillWeed_06",
+     "pos": [
+      -169.033,
+      -30.59,
+      101.8
+     ],
+     "rot": [
+      0,
+      318.64,
+      0
+     ],
+     "scale": [
+      0.45
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "HillWeed_07",
+     "pos": [
+      -168.93,
+      -30.38,
+      102.1
+     ],
+     "rot": [
+      0,
+      270.4,
+      0
+     ],
+     "scale": [
+      0.36
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "HillWeed_08",
+     "pos": [
+      -166.27,
+      -30.59,
+      101.8
+     ],
+     "rot": [
+      0,
+      263.53,
+      0
+     ],
+     "scale": [
+      0.38
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "HillWeed_09",
+     "pos": [
+      -166.9,
+      -30.8,
+      101.46
+     ],
+     "rot": [
+      0,
+      77.15,
+      0
+     ],
+     "scale": [
+      0.3
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "HillWeed_10",
+     "pos": [
+      -174.116,
+      -16.22,
+      141.014
+     ],
+     "rot": [
+      0,
+      59.13,
+      0
+     ],
+     "scale": [
+      0.77
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "HillWeed_11",
+     "pos": [
+      -168.955,
+      -16.22,
+      141.153
+     ],
+     "rot": [
+      0,
+      11.17,
+      0
+     ],
+     "scale": [
+      0.58
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "HillWeed_12",
+     "pos": [
+      -164.929,
+      -16.22,
+      141.268
+     ],
+     "rot": [
+      0,
+      65.03,
+      0
+     ],
+     "scale": [
+      0.68
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "HillWeed_13",
+     "pos": [
+      -162.108,
+      -16.22,
+      141.412
+     ],
+     "rot": [
+      0,
+      239.96,
+      0
+     ],
+     "scale": [
+      0.5
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "HillWeed_14",
+     "pos": [
+      -165.152,
+      -16.22,
+      141.271
+     ],
+     "rot": [
+      0,
+      23.17,
+      0
+     ],
+     "scale": [
+      0.67
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "HillWeed_15",
+     "pos": [
+      -182.539,
+      -16.22,
+      140.745
+     ],
+     "rot": [
+      0,
+      85.39,
+      0
+     ],
+     "scale": [
+      0.75
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "HillWeed_16",
+     "pos": [
+      -162.063,
+      -16.22,
+      141.368
+     ],
+     "rot": [
+      0,
+      204.13,
+      0
+     ],
+     "scale": [
+      0.71
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "HillWeed_17",
+     "pos": [
+      -180.823,
+      -16.22,
+      140.795
+     ],
+     "rot": [
+      0,
+      55.85,
+      0
+     ],
+     "scale": [
+      0.77
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "HillWeed_18",
+     "pos": [
+      -166.049,
+      -16.22,
+      141.289
+     ],
+     "rot": [
+      0,
+      118.47,
+      0
+     ],
+     "scale": [
+      0.56
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "HillWeed_19",
+     "pos": [
+      -167.856,
+      -16.22,
+      141.219
+     ],
+     "rot": [
+      0,
+      82.21,
+      0
+     ],
+     "scale": [
+      0.76
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "HillWeed_20",
+     "pos": [
+      -161.919,
+      -16.22,
+      141.419
+     ],
+     "rot": [
+      0,
+      243.39,
+      0
+     ],
+     "scale": [
+      0.68
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "HillWeed_21",
+     "pos": [
+      -173.429,
+      -16.22,
+      141.01
+     ],
+     "rot": [
+      0,
+      42.67,
+      0
+     ],
+     "scale": [
+      0.59
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "HillWeed_22",
+     "pos": [
+      -183.532,
+      -16.22,
+      140.679
+     ],
+     "rot": [
+      0,
+      359.11,
+      0
+     ],
+     "scale": [
+      0.7
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "HillWeed_23",
+     "pos": [
+      -172.945,
+      -16.22,
+      141.022
+     ],
+     "rot": [
+      0,
+      215.55,
+      0
+     ],
+     "scale": [
+      0.76
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "HillWeed_24",
+     "pos": [
+      -166.934,
+      -16.22,
+      141.253
+     ],
+     "rot": [
+      0,
+      256.7,
+      0
+     ],
+     "scale": [
+      0.47
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "HillWeed_25",
+     "pos": [
+      -183.06,
+      -16.22,
+      140.661
+     ],
+     "rot": [
+      0,
+      198.92,
+      0
+     ],
+     "scale": [
+      0.71
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "HillWeed_26",
+     "pos": [
+      -173.275,
+      -16.145,
+      137.266
+     ],
+     "rot": [
+      0,
+      179.21,
+      0
+     ],
+     "scale": [
+      0.53
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "HillWeed_27",
+     "pos": [
+      -173.308,
+      -16.145,
+      137.302
+     ],
+     "rot": [
+      0,
+      349.45,
+      0
+     ],
+     "scale": [
+      0.58
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "HillWeed_28",
+     "pos": [
+      -161.835,
+      -16.145,
+      137.952
+     ],
+     "rot": [
+      0,
+      321.74,
+      0
+     ],
+     "scale": [
+      0.55
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "HillWeed_29",
+     "pos": [
+      -161.925,
+      -16.145,
+      138.034
+     ],
+     "rot": [
+      0,
+      295.9,
+      0
+     ],
+     "scale": [
+      0.48
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "HillWeed_30",
+     "pos": [
+      -180.257,
+      -16.145,
+      136.858
+     ],
+     "rot": [
+      0,
+      10.74,
+      0
+     ],
+     "scale": [
+      0.59
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "HillWeed_31",
+     "pos": [
+      -180.478,
+      -16.145,
+      137.619
+     ],
+     "rot": [
+      0,
+      212.23,
+      0
+     ],
+     "scale": [
+      0.49
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "HillWeed_32",
+     "pos": [
+      -184.244,
+      -16.145,
+      129.182
+     ],
+     "rot": [
+      0,
+      339.01,
+      0
+     ],
+     "scale": [
+      0.54
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "HillWeed_33",
+     "pos": [
+      -184.555,
+      -16.145,
+      129.824
+     ],
+     "rot": [
+      0,
+      229.79,
+      0
+     ],
+     "scale": [
+      0.49
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "HillWeed_34",
+     "pos": [
+      -170.589,
+      -16.145,
+      131.515
+     ],
+     "rot": [
+      0,
+      184.68,
+      0
+     ],
+     "scale": [
+      0.46
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "HillWeed_35",
+     "pos": [
+      -170.899,
+      -16.145,
+      132.008
+     ],
+     "rot": [
+      0,
+      233.89,
+      0
+     ],
+     "scale": [
+      0.54
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundLimits_S3Hill",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/s3hill_limit.fbx",
+     "name": "s3hill_limit",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0.0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

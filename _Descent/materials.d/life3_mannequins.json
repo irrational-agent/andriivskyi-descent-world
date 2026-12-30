@@ -1,0 +1,15 @@
+{
+ "materials": [
+  {
+   "name": "M_Life3_Mannequins",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/life3_mannequins_albedo.png",
+   "normal": "props/life3_mannequins_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.08,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

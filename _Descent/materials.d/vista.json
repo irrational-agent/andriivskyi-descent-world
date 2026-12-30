@@ -1,0 +1,300 @@
+{
+ "materials": [
+  {
+   "name": "M_Vista_TerrainNear",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_land_near_albedo.png",
+   "smoothness": 0.06,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_TerrainMid",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_land_mid_albedo.png",
+   "smoothness": 0.05,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_TerrainFar",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_land_far_albedo.png",
+   "smoothness": 0.04,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_Water",
+   "shader": "standard",
+   "color": "#3C4E56",
+   "normal": "vista/vista_water_normal.png",
+   "normal_scale": 0.35,
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_WaterBand",
+   "shader": "standard",
+   "color": "#3C4E56",
+   "normal": "vista/vista_water_normal.png",
+   "normal_scale": 0.35,
+   "smoothness": 0.57,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_WaterSlick",
+   "shader": "standard",
+   "color": "#3C4E56",
+   "normal": "vista/vista_water_normal.png",
+   "normal_scale": 0.35,
+   "smoothness": 0.59,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_Skirt",
+   "shader": "unlit",
+   "color": "#C8C9C6"
+  },
+  {
+   "name": "M_Vista_Canopy",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_canopy_albedo.png",
+   "normal": "vista/vista_canopy_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.1,
+   "metallic": 0,
+   "tile_m": 48.0,
+   "macro_m": 70.0,
+   "macro_strength": 0.3
+  },
+  {
+   "name": "M_Vista_CanopyMid",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_canopymid_albedo.png",
+   "normal": "vista/vista_canopymid_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.08,
+   "metallic": 0,
+   "tile_m": 120.0,
+   "macro_m": 400.0,
+   "macro_strength": 0.35
+  },
+  {
+   "name": "M_Vista_CanopyMidEdge",
+   "shader": "standard",
+   "color": "#B3B9AE",
+   "albedo": "vista/vista_canopymid_albedo.png",
+   "normal": "vista/vista_canopymid_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.08,
+   "metallic": 0,
+   "tile_m": 120.0,
+   "macro_m": 400.0,
+   "macro_strength": 0.35
+  },
+  {
+   "name": "M_Vista_StreetCrown",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_crown_albedo.png",
+   "smoothness": 0.08,
+   "metallic": 0,
+   "tile_m": 8.0
+  },
+  {
+   "name": "M_Vista_Bark",
+   "shader": "standard",
+   "color": "#6A625A",
+   "smoothness": 0.08,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_City",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_city_albedo.png",
+   "ms": "vista/vista_city_ms.png",
+   "smoothness": 1.0,
+   "metallic": 1.0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_Front",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_front_albedo.png",
+   "ms": "vista/vista_front_ms.png",
+   "smoothness": 1.0,
+   "metallic": 1.0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_SteelWhite",
+   "shader": "standard",
+   "color": "#D9DBDA",
+   "smoothness": 0.45,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_SteelGrey",
+   "shader": "standard",
+   "color": "#59605F",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_SteelDark",
+   "shader": "standard",
+   "color": "#3A3F44",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_TrussPanel",
+   "shader": "cutout",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_truss_albedo_a.png",
+   "cutoff": 0.35,
+   "smoothness": 0.25,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_ChimneyBrick",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_chimney_brick_albedo.png",
+   "smoothness": 0.1,
+   "metallic": 0,
+   "tile_m": 2.0
+  },
+  {
+   "name": "M_Vista_ChimneyBrickDark",
+   "shader": "standard",
+   "color": "#8C8580",
+   "albedo": "vista/vista_chimney_brick_albedo.png",
+   "smoothness": 0.1,
+   "metallic": 0,
+   "tile_m": 2.0
+  },
+  {
+   "name": "M_Vista_TowerBereg",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_tower_bereg_albedo.png",
+   "ms": "vista/vista_tower_bereg_ms.png",
+   "smoothness": 1.0,
+   "metallic": 1.0,
+   "tile_m": 12.0
+  },
+  {
+   "name": "M_Vista_TowerFrame",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_tower_frame_albedo.png",
+   "ms": "vista/vista_tower_frame_ms.png",
+   "smoothness": 1.0,
+   "metallic": 1.0,
+   "tile_m": 12.0
+  },
+  {
+   "name": "M_Vista_TowerFar",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_tower_far_albedo.png",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_Arcade",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_arcade_albedo.png",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_Concrete",
+   "shader": "standard",
+   "color": "#A6A49C",
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_Asphalt",
+   "shader": "standard",
+   "color": "#55544F",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_Yellow",
+   "shader": "standard",
+   "color": "#DDBA55",
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_CraneYellow",
+   "shader": "standard",
+   "color": "#D9A320",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_ChimneyRed",
+   "shader": "standard",
+   "color": "#A23A2E",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_ChimneyWhite",
+   "shader": "standard",
+   "color": "#D6D4CE",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Vista_BrickLight",
+   "shader": "standard",
+   "color": "#B09A84",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_VistaVoz_Walls",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "vista/vista_voz_albedo.png",
+   "normal": "vista/vista_voz_normal.png",
+   "normal_scale": 0.8,
+   "ms": "vista/vista_voz_ms.png",
+   "smoothness": 1.0,
+   "metallic": 1.0,
+   "tile_m": 0
+  }
+ ]
+}

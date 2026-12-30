@@ -1,0 +1,94 @@
+{
+ "groups": [
+  {
+   "name": "Bld_Link_View_Block",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.15,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_view_block.fbx",
+     "name": "link_view_block",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_Link_View_Villa",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.15,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_view_villa.fbx",
+     "name": "link_view_villa",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_Link_View_House22",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.15,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_view_house22.fbx",
+     "name": "link_view_house22",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}

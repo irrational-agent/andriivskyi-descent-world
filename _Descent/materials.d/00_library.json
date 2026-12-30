@@ -1,0 +1,56 @@
+{
+ "materials": [
+  {
+   "name": "M_Neutral_White",
+   "shader": "standard",
+   "color": "#E6E3DC",
+   "smoothness": 0.15
+  },
+  {
+   "name": "M_Neutral_Grey",
+   "shader": "standard",
+   "color": "#9A9894",
+   "smoothness": 0.15
+  },
+  {
+   "name": "M_Neutral_Dark",
+   "shader": "standard",
+   "color": "#3C3B39",
+   "smoothness": 0.2
+  },
+  {
+   "name": "M_Plaster_Neutral",
+   "shader": "standard",
+   "color": "#D8D0C2",
+   "smoothness": 0.12,
+   "tile_m": 2.0
+  },
+  {
+   "name": "M_Stone_Neutral",
+   "shader": "standard",
+   "color": "#8E8880",
+   "smoothness": 0.18,
+   "tile_m": 1.0
+  },
+  {
+   "name": "M_Ground_Neutral",
+   "shader": "standard",
+   "color": "#6F6758",
+   "smoothness": 0.08,
+   "tile_m": 4.0
+  },
+  {
+   "name": "M_Metal_Neutral",
+   "shader": "standard",
+   "color": "#8C8E90",
+   "smoothness": 0.5,
+   "metallic": 0.8
+  },
+  {
+   "name": "M_Glass_Neutral",
+   "shader": "transparent",
+   "color": "#9FB4BD55",
+   "smoothness": 0.9
+  }
+ ]
+}

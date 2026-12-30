@@ -1,0 +1,25 @@
+{
+ "materials": [
+  {
+   "name": "M_AlleyBeyond_Corten",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "alley/beyond_corten_albedo.png",
+   "normal": "alley/beyond_corten_normal.png",
+   "tile_m": 2.0,
+   "smoothness": 0.2,
+   "metallic": 0
+  },
+  {
+   "name": "M_AlleyBeyond_Sheet",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "alley/canopy_sheet_albedo.png",
+   "normal": "alley/canopy_sheet_normal.png",
+   "ms": "alley/canopy_sheet_ms.png",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

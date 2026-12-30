@@ -1,0 +1,35 @@
+{
+ "groups": [
+  {
+   "name": "VegVista_HillWest",
+   "static": true,
+   "batching": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Vegetation/hill_west_wood.fbx",
+     "name": "hill_west_wood",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "probe_above": 4.0
+    }
+   ]
+  }
+ ]
+}

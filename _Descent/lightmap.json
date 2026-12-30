@@ -1,0 +1,202 @@
+{
+ "base_density": 10,
+ "min_chart_texels": 2,
+ "probe_share": 0.35,
+ "probe_max_area": 12,
+ "models": [
+  {
+   "asset": "Models/Ground/stylobate_terrace.fbx",
+   "density": 10
+  },
+  {
+   "asset": "Models/Ground/stylobate_gallery.fbx",
+   "density": 10
+  },
+  {
+   "asset": "Models/Ground/stylobate_annexlot.fbx",
+   "density": 6
+  },
+  {
+   "asset": "Models/Buildings/stylobate_walls.fbx",
+   "density": 8
+  },
+  {
+   "asset": "Models/Buildings/stylobate_parapet.fbx",
+   "density": 12,
+   "lit": "lightmap"
+  },
+  {
+   "asset": "Models/Buildings/stylobate_annex.fbx",
+   "density": 8
+  },
+  {
+   "asset": "Models/Buildings/stylobate_palisade.fbx",
+   "density": 8
+  },
+  {
+   "asset": "Models/Buildings/stylobate_railings.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Props/props_car2_suv.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Props/props_car2_suv2.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Props/props_car2_hatch.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Props/props_car2_sedan.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Props/stairs_bench.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Props/stairs_lamp.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Ground/ground_street.fbx",
+   "density": 6
+  },
+  {
+   "asset": "Models/Ground/ground_square.fbx",
+   "density": 6
+  },
+  {
+   "asset": "Models/Ground/ground_south.fbx",
+   "density": 6
+  },
+  {
+   "asset": "Models/Ground/ground_south_marks.fbx",
+   "density": 6
+  },
+  {
+   "asset": "Models/Ground/ground_lawn.fbx",
+   "density": 3
+  },
+  {
+   "asset": "Models/Ground/ground_streetlow.fbx",
+   "density": 3
+  },
+  {
+   "asset": "Models/Ground/ground_far.fbx",
+   "density": 0.8
+  },
+  {
+   "asset": "Models/Ground/ground_fence_mound.fbx",
+   "density": 8
+  },
+  {
+   "asset": "Models/Ground/ground_fence_lawn.fbx",
+   "density": 8
+  },
+  {
+   "asset": "Models/Ground/ground_walls.fbx",
+   "density": 4
+  },
+  {
+   "asset": "Models/Ground/ground_fence_mound_grille.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Ground/ground_fence_lawn_grille.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Ground/ground_bendrail.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Monuments/church_capitals.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Ground/ground_street3.fbx",
+   "density": 6
+  },
+  {
+   "asset": "Models/Ground/ground_far3.fbx",
+   "density": 1
+  },
+  {
+   "asset": "Models/Ground/ground_outer3.fbx",
+   "density": 0.4
+  },
+  {
+   "asset": "Models/Ground/ground_rubble3.fbx",
+   "density": 4
+  },
+  {
+   "asset": "Models/Alley/alley_props_kiosk.fbx",
+   "density": 14,
+   "lit": "lightmap"
+  },
+  {
+   "asset": "Models/Buildings/bld34_passage_grille.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Buildings/bld34_passage_chain.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Props/props_stone_group.fbx",
+   "lit": "probes"
+  },
+  {
+   "asset": "Models/Hill/hill_ground_paving_e.fbx",
+   "density": 4
+  },
+  {
+   "asset": "Models/Hill/hill_ground_paving_w.fbx",
+   "density": 4
+  },
+  {
+   "asset": "Models/Hill/hill_ground_lawn_e.fbx",
+   "density": 2
+  },
+  {
+   "asset": "Models/Hill/hill_ground_lawn_w.fbx",
+   "density": 2
+  },
+  {
+   "asset": "Models/Hill/hill_ground_slope.fbx",
+   "density": 0.8
+  },
+  {
+   "asset": "Models/Hill/hill_ground_lane.fbx",
+   "density": 2
+  },
+  {
+   "asset": "Models/Hill/hill_ground_walls.fbx",
+   "density": 4
+  },
+  {
+   "asset": "Models/Hill/hill_ground_edge_e.fbx",
+   "density": 2
+  },
+  {
+   "asset": "Models/Hill/hill_ground_edge_w.fbx",
+   "density": 2
+  },
+  {
+   "asset": "Models/Link/link_ground_bank_near.fbx",
+   "density": 1.5
+  },
+  {
+   "asset": "Models/Link/link_ground_bank_far.fbx",
+   "density": 0.6
+  },
+  {
+   "asset": "Models/Link/link_ground_bank_strips.fbx",
+   "density": 1.5
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "groups": [
+  {
+   "name": "Bld_34_Passage",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 4.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_passage.fbx",
+     "name": "bld34_passage",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_34_PassageGrille",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_passage_grille.fbx",
+     "name": "bld34_passage_grille",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_34Passage",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 2.0,
+   "lightmapped": true,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bld34_passage_decals.fbx",
+     "name": "bld34_passage_decals",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

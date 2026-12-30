@@ -1,0 +1,257 @@
+{
+ "groups": [
+  {
+   "name": "Monument_Church_Body_Occluder",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/church_walls.fbx",
+     "name": "church_walls",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Monuments/church_base.fbx",
+     "name": "church_base",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Monuments/church_openings.fbx",
+     "name": "church_openings",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monument_Church_Entablature",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/church_entablature.fbx",
+     "name": "church_entablature",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monument_Church_Roofs",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.4,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/church_roofs.fbx",
+     "name": "church_roofs",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monument_Church_Columns",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/church_columns.fbx",
+     "name": "church_columns",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monument_Church_Capitals",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/church_capitals.fbx",
+     "name": "church_capitals",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monument_Church_Ornament",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/church_ornament.fbx",
+     "name": "church_ornament",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monument_Church_Drum",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/church_drum.fbx",
+     "name": "church_drum",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monument_Church_Dome",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.4,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/church_dome.fbx",
+     "name": "church_dome",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Monument_Church_Turrets",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Monuments/church_turrets.fbx",
+     "name": "church_turrets",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

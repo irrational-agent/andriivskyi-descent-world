@@ -1,0 +1,55 @@
+{
+ "materials": [
+  {
+   "name": "M_Link_Stairs",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "link/stairs_atlas_albedo.png",
+   "normal": "link/stairs_atlas_normal.png",
+   "ms": "link/stairs_atlas_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 1.0,
+   "macro_m": 5.0,
+   "macro_strength": 0.12
+  },
+  {
+   "name": "M_Link_StairsPanel",
+   "shader": "cutout",
+   "color": "#FFFFFF",
+   "albedo": "link/stairs_panel_albedo_a.png",
+   "normal": "link/stairs_panel_normal.png",
+   "cutoff": 0.5,
+   "smoothness": 0.34,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Link_StairsFar",
+   "shader": "decal",
+   "render_queue": 2990,
+   "grazing_alpha": 0.6,
+   "color": "#FFFFFF",
+   "albedo": "link/stairs_panel_albedo_a.png",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Link_StairsConcrete_Weathered",
+   "shader": "standard",
+   "color": "#F2EADC",
+   "albedo": "link/pavilion_concrete_albedo.png",
+   "normal": "link/pavilion_concrete_normal.png",
+   "ms": "link/pavilion_concrete_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 3.0,
+   "macro_m": 6.0,
+   "macro_strength": 0.22,
+   "grime": 0.16,
+   "grime_height_m": 0.5,
+   "streaks": 0.25
+  }
+ ]
+}

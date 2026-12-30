@@ -1,0 +1,6 @@
+{"materials": [
+ {"name": "M_Life_FestoonCable", "cloth": 1.0, "shader": "standard", "color": "#1C1C1E", "smoothness": 0.4, "metallic": 0},
+ {"name": "M_Life_FestoonBulb", "cloth": 1.0, "shader": "standard", "color": "#8E959A", "smoothness": 0.93, "metallic": 0.5},
+ {"name": "M_Life_FestoonIron", "cloth": 1.0, "shader": "standard", "color": "#3C3D3E", "albedo": "Lib/castiron_paint/castiron_paint_albedo.png", "normal": "Lib/castiron_paint/castiron_paint_normal.png", "ms": "Lib/castiron_paint/castiron_paint_ms.png", "smoothness": 0.373, "metallic": 0},
+ {"name": "M_Life_FestoonBulbWarm", "cloth": 1.0, "shader": "standard", "color": "#E6E0D0", "smoothness": 0.95, "metallic": 0.45}
+]}

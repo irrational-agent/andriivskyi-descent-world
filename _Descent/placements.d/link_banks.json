@@ -1,0 +1,297 @@
+{
+ "groups": [
+  {
+   "name": "Ground_Link_Banks",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.15,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_bank_near.fbx",
+     "name": "link_ground_bank_near",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Link_BanksFar",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.06,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_bank_far.fbx",
+     "name": "link_ground_bank_far",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_LinkBanks",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.15,
+   "lightmapped": true,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_bank_strips.fbx",
+     "name": "link_ground_bank_strips",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "VegSward_LinkEdge",
+   "static": false,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_bank_grass_00.fbx",
+     "name": "link_ground_bank_grass_00",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_01.fbx",
+     "name": "link_ground_bank_grass_01",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_02.fbx",
+     "name": "link_ground_bank_grass_02",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_03.fbx",
+     "name": "link_ground_bank_grass_03",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_04.fbx",
+     "name": "link_ground_bank_grass_04",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_05.fbx",
+     "name": "link_ground_bank_grass_05",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_06.fbx",
+     "name": "link_ground_bank_grass_06",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_07.fbx",
+     "name": "link_ground_bank_grass_07",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_08.fbx",
+     "name": "link_ground_bank_grass_08",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_09.fbx",
+     "name": "link_ground_bank_grass_09",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_10.fbx",
+     "name": "link_ground_bank_grass_10",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_11.fbx",
+     "name": "link_ground_bank_grass_11",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_bank_grass_12.fbx",
+     "name": "link_ground_bank_grass_12",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundLimits_LinkWay",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_limit.fbx",
+     "name": "link_ground_limit",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

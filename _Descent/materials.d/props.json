@@ -1,0 +1,1398 @@
+{
+ "materials": [
+  {
+   "name": "M_Props_WoodPine",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_wood_pine_albedo.png",
+   "normal": "props/props_wood_pine_normal.png",
+   "tile_m": 1.0,
+   "smoothness": 0.22,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_WoodGrey",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_wood_grey_albedo.png",
+   "normal": "props/props_wood_grey_normal.png",
+   "tile_m": 1.0,
+   "smoothness": 0.15,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Canvas",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_canvas_albedo.png",
+   "normal": "props/props_canvas_normal.png",
+   "tile_m": 0.5,
+   "smoothness": 0.08,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_AwningYellow",
+   "shader": "standard",
+   "color": "#FFFEE3",
+   "albedo": "props/props_canvas_albedo.png",
+   "normal": "props/props_canvas_normal.png",
+   "tile_m": 0.5,
+   "smoothness": 0.08,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_ClothBlue",
+   "shader": "standard",
+   "color": "#2E4C86",
+   "smoothness": 0.05,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Market", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_market_albedo.png",
+   "tile_m": 0,
+   "smoothness": 0.1,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Paintings",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_paintings_albedo.png",
+   "tile_m": 0,
+   "smoothness": 0.35,
+   "metallic": 0,
+   "normal": "props/props_paintings_normal.png",
+   "normal_scale": 0.8
+  },
+  {
+   "name": "M_Props_PaintingsB",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_paintings_b_albedo.png",
+   "tile_m": 0,
+   "smoothness": 0.35,
+   "metallic": 0,
+   "normal": "props/props_paintings_b_normal.png",
+   "normal_scale": 0.8
+  },
+  {
+   "name": "M_Props_Signs",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_signs_albedo.png",
+   "tile_m": 0,
+   "smoothness": 0.45,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Galvanized",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_galv_albedo.png",
+   "ms": "props/props_galv_ms.png",
+   "tile_m": 1.0,
+   "smoothness": 0.42,
+   "metallic": 0.6
+  },
+  {
+   "name": "M_Props_PlasticBlack",
+   "shader": "standard",
+   "color": "#1C1C1E",
+   "smoothness": 0.4,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_SignalRed",
+   "shader": "standard",
+   "color": "#9E140F",
+   "smoothness": 0.9,
+   "metallic": 0,
+   "emission": "#FF2A14",
+   "emission_intensity": 0.5
+  },
+  {
+   "name": "M_Props_SignalOff",
+   "shader": "standard",
+   "color": "#14261C",
+   "smoothness": 0.9,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_ReflectYellow",
+   "shader": "standard",
+   "color": "#E0B21C",
+   "smoothness": 0.6,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_ReflectRed",
+   "shader": "standard",
+   "color": "#A3181F",
+   "smoothness": 0.55,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_ReflectWhite",
+   "shader": "standard",
+   "color": "#DAD9D4",
+   "smoothness": 0.55,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_BoardWhite",
+   "shader": "standard",
+   "color": "#D8D7D2",
+   "smoothness": 0.4,
+   "metallic": 0,
+   "streaks": 0.15
+  },
+  {
+   "name": "M_Props_BoardGrey",
+   "shader": "standard",
+   "color": "#B2AEA3",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "streaks": 0.2
+  },
+  {
+   "name": "M_Props_AmberLens",
+   "shader": "standard",
+   "color": "#C47A1A",
+   "smoothness": 0.85,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_DarkMetal",
+   "shader": "standard",
+   "color": "#3A3D40",
+   "smoothness": 0.35,
+   "metallic": 0.1
+  },
+  {
+   "name": "M_Props_FrameDark",
+   "shader": "standard",
+   "color": "#3B2A1E",
+   "smoothness": 0.4,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_FrameWhite",
+   "shader": "standard",
+   "color": "#E8E4DA",
+   "smoothness": 0.35,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_RackGreen",
+   "shader": "standard",
+   "color": "#2D6A3B",
+   "smoothness": 0.4,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_FloodBody",
+   "shader": "standard",
+   "color": "#5C6165",
+   "smoothness": 0.35,
+   "metallic": 0.2
+  },
+  {
+   "name": "M_Props_GateSteel",
+   "shader": "standard",
+   "color": "#4A4D50",
+   "smoothness": 0.3,
+   "metallic": 0.1
+  },
+  {
+   "name": "M_Props_PlanterRed",
+   "shader": "standard",
+   "color": "#8A3A2C",
+   "normal": "props/props_wood_grey_normal.png",
+   "tile_m": 1.0,
+   "smoothness": 0.25,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Flowers",
+   "shader": "foliage",
+   "color": "#FFFFFF",
+   "albedo": "props/props_flowers_albedo_a.png",
+   "cutoff": 0.45,
+   "wind": 0.15,
+   "translucency": 0.35,
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0,
+   "crown_radius": 0.25,
+   "inner_occlusion": 0.2
+  },
+  {
+   "name": "M_Props_InfoBlue",
+   "shader": "standard",
+   "color": "#4D6576",
+   "smoothness": 0.35,
+   "metallic": 0.05
+  },
+  {
+   "name": "M_Props_SteelSatin",
+   "shader": "standard",
+   "color": "#A9ACAE",
+   "albedo": "Lib/steel_brushed/steel_brushed_albedo.png",
+   "normal": "Lib/steel_brushed/steel_brushed_normal.png",
+   "smoothness": 0.48,
+   "metallic": 0.85
+  },
+  {
+   "name": "M_Props_Market2", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_market2_albedo.png",
+   "tile_m": 0,
+   "smoothness": 0.12,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Bronze",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_monument_albedo.png",
+   "normal": "props/props_monument_normal.png",
+   "normal_scale": 1.0,
+   "ms": "props/props_monument_ms.png",
+   "ao": "props/props_monument_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 1.0,
+   "metallic": 0.0
+  },
+  {
+   "name": "M_Props_Corten",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_corten_albedo.png",
+   "normal": "props/props_corten_normal.png",
+   "tile_m": 1.0,
+   "smoothness": 0.18,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_ViewPanel",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_viewpanel_albedo.png",
+   "tile_m": 0,
+   "smoothness": 0.55,
+   "metallic": 0.85
+  },
+  {
+   "name": "M_Props_PaintRed",
+   "shader": "standard",
+   "color": "#A81C1C",
+   "smoothness": 0.45,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_WoodStain",
+   "shader": "standard",
+   "color": "#8C6A4E",
+   "albedo": "props/props_wood_pine_albedo.png",
+   "normal": "props/props_wood_pine_normal.png",
+   "tile_m": 1.0,
+   "smoothness": 0.2,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_BronzePlate",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_bronzeplate_albedo.png",
+   "normal": "props/props_bronze_normal.png",
+   "tile_m": 0.6,
+   "smoothness": 0.42,
+   "metallic": 0.35
+  },
+  {
+   "name": "M_Props_MapleRed",
+   "shader": "foliage",
+   "color": "#FFFFFF",
+   "albedo": "props/props_maple_red_albedo_a.png",
+   "cutoff": 0.4,
+   "wind": 0.12,
+   "translucency": 0.5,
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0,
+   "crown_radius": 0.5,
+   "inner_occlusion": 0.12,
+   "shade_through": 0.45,
+   "saturation": 1.0,
+   "hue_variation": 0.05,
+   "cluster_variation": 0.1
+  },
+  {
+   "name": "M_Props_Contact",
+   "shader": "decal",
+   "color": "#FFFFFF",
+   "albedo": "props/props_contact_blend_albedo_a.png",
+   "smoothness": 0.0,
+   "metallic": 0,
+   "tile_m": 0,
+   "render_queue": 2470,
+   "grazing_alpha": 0.0
+  },
+  {
+   "name": "M_Props_Stickers",
+   "shader": "decal",
+   "color": "#FFFFFF",
+   "albedo": "props/props_stickers_blend_albedo_a.png",
+   "smoothness": 0.25,
+   "metallic": 0,
+   "tile_m": 0,
+   "render_queue": 2470,
+   "grazing_alpha": 0.0
+  },
+  {
+   "name": "M_Props_Market8", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_market8_albedo.png",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_TarpBlue", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#3E5A78", "albedo": "props/props_tarp_albedo.png", "normal": "props/props_tarp_normal.png", "normal_scale": 1.0,
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_TarpYellow",
+   "shader": "standard",
+   "color": "#E5C130",
+   "albedo": "props/props_tarp_albedo.png",
+   "normal": "props/props_tarp_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_TentWhite",
+   "shader": "standard",
+   "color": "#D6D3C9",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_FilmRoll",
+   "shader": "standard",
+   "color": "#B9BEBD",
+   "smoothness": 0.65,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_FigureWhite",
+   "shader": "standard",
+   "color": "#D6D4CE",
+   "smoothness": 0.25,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_GardenStone",
+   "shader": "standard",
+   "color": "#8C877E",
+   "albedo": "Lib/granite_grey/granite_grey_albedo.png",
+   "normal": "Lib/granite_grey/granite_grey_normal.png",
+   "normal_scale": 1.0,
+   "tile_m": 0,
+   "smoothness": 0.15,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_LampGlass",
+   "neighbours": 0,
+   "shader": "foliage",
+   "color": "#FFFFFF",
+   "albedo": "props/props_lampglass_albedo.png",
+   "smoothness": 0.7,
+   "metallic": 0,
+   "tile_m": 0,
+   "translucency": 1.0,
+   "shade_through": 0.08,
+   "wind": 0,
+   "hue_variation": 0,
+   "cluster_variation": 0,
+   "inner_occlusion": 0,
+   "saturation": 1.0
+  },
+  {
+   "name": "M_Props_TentCanvas", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_tent_canvas_albedo.png",
+   "smoothness": 0.18,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Cloth4", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_cloth4_albedo.png",
+   "smoothness": 0.1,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Market12", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_market12_albedo.png",
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_PlinthDark",
+   "shader": "standard",
+   "color": "#8E9296",
+   "albedo": "Lib/granite_grey/granite_grey_albedo.png",
+   "normal": "Lib/granite_grey/granite_grey_normal.png",
+   "normal_scale": 1.0,
+   "tile_m": 0,
+   "smoothness": 0.2,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Cloth15", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_cloth15_albedo.png",
+   "normal": "props/props_cloth15_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.08,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Goods13", "cloth": 1.0,
+   "shader": "cutout",
+   "cutoff": 0.5,
+   "color": "#FFFFFF",
+   "albedo": "props/props_goods13_albedo_a.png",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_TentBlue", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_tent_blue_albedo.png",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_SculptStone",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_sculptstone_albedo.png",
+   "normal": "props/props_sculptstone_normal.png",
+   "normal_scale": 1.0,
+   "tile_m": 1.0,
+   "smoothness": 0.12,
+   "metallic": 0,
+   "grime": 0.25,
+   "grime_height_m": 0.6,
+   "streaks": 0.35
+  },
+  {
+   "name": "M_Props_RockMonument",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_rockmon_albedo.png",
+   "normal": "props/props_rockmon_normal.png",
+   "normal_scale": 1.0,
+   "ao": "props/props_rockmon_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.1,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Sculpture",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_sculpture_albedo.png",
+   "normal": "props/props_sculpture_normal.png",
+   "normal_scale": 1.0,
+   "ao": "props/props_sculpture_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.16,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_BulbClear",
+   "shader": "standard",
+   "color": "#8E959A",
+   "smoothness": 0.93,
+   "metallic": 0.5
+  },
+  {
+   "name": "M_Props_ClothRed", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#A3271C",
+   "smoothness": 0.12,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_ClothGreen", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#2C6B3C",
+   "smoothness": 0.12,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_ShrubBurgundy",
+   "shader": "foliage",
+   "color": "#FFFFFF",
+   "albedo": "props/props_shrub_burgundy_albedo_a.png",
+   "cutoff": 0.4,
+   "wind": 0.08,
+   "translucency": 0.35,
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0,
+   "crown_radius": 0.45,
+   "inner_occlusion": 0.3,
+   "shade_through": 0.3,
+   "saturation": 1.0,
+   "hue_variation": 0.05,
+   "cluster_variation": 0.1
+  },
+  {
+   "name": "M_Props_ShrubGreen",
+   "shader": "foliage",
+   "color": "#FFFFFF",
+   "albedo": "props/props_shrub_green_albedo_a.png",
+   "cutoff": 0.4,
+   "wind": 0.08,
+   "translucency": 0.35,
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0,
+   "crown_radius": 0.45,
+   "inner_occlusion": 0.3,
+   "shade_through": 0.3,
+   "saturation": 1.0,
+   "hue_variation": 0.05,
+   "cluster_variation": 0.1
+  },
+  {
+   "name": "M_Props_UmbrellaCloth", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_umbrella_albedo.png",
+   "normal": "props/props_umbrella_normal.png",
+   "normal_scale": 1.0,
+   "tile_m": 0,
+   "smoothness": 0.1,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_ConcreteBlock",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_concreteblock_albedo.png",
+   "normal": "props/props_concreteblock_normal.png",
+   "normal_scale": 1.0,
+   "tile_m": 0.5,
+   "smoothness": 0.06,
+   "metallic": 0,
+   "grime": 0.3,
+   "grime_height_m": 0.3
+  },
+  {
+   "name": "M_Props_Cafe15", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_cafe15_albedo.png",
+   "smoothness": 0.1,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_AlleyRoof",
+   "shader": "standard",
+   "color": "#5A5752",
+   "smoothness": 0.25,
+   "metallic": 0,
+   "tile_m": 1.0
+  },
+  {
+   "name": "M_Props_Deck15",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_deck15_albedo.png",
+   "smoothness": 0.18,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Antiq16", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_antiq16_albedo.png",
+   "ms": "props/props_antiq16_ms.png",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Advert16",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_advert16_albedo.png",
+   "smoothness": 0.14,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_BollardSteel",
+   "shader": "standard",
+   "color": "#989A9B",
+   "albedo": "Lib/steel_brushed/steel_brushed_bollard_albedo.png",
+   "normal": "Lib/steel_brushed/steel_brushed_normal.png",
+   "ms": "Lib/steel_brushed/steel_brushed_ms.png",
+   "smoothness": 0.6,
+   "metallic": 0.88
+  },
+  {
+   "name": "M_Props_BandSteel",
+   "shader": "standard",
+   "color": "#ADB3B6",
+   "normal": "Lib/steel_brushed/steel_brushed_normal.png",
+   "smoothness": 0.62,
+   "metallic": 0.65
+  },
+  {
+   "name": "M_Props_ScooterGreen",
+   "shader": "standard",
+   "color": "#3DB878",
+   "smoothness": 0.62,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Ribbon",
+   "shader": "foliage",
+   "color": "#FFFFFF",
+   "albedo": "props/props_st3_albedo.png",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 0,
+   "translucency": 0.8,
+   "shade_through": 0.25,
+   "wind": 0.3,
+   "hue_variation": 0,
+   "cluster_variation": 0.08,
+   "inner_occlusion": 0,
+   "saturation": 1.0
+  },
+  {
+   "name": "M_Props_Tarp", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_tarp_albedo.png",
+   "normal": "props/props_tarp_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.22,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_TarpInner", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_tarp_albedo.png",
+   "normal": "props/props_tarp_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.1,
+   "metallic": 0,
+   "tile_m": 0,
+   "emission": "#7F786E",
+   "emission_intensity": 0
+  },
+  {
+   "name": "M_Props_St3b", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_st3b_albedo.png",
+   "ms": "props/props_st3b_ms.png",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Shirts", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_shirts_albedo.png",
+   "smoothness": 0.08,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarPaint_HatchWhite",
+   "shader": "standard",
+   "color": "#D9DAD8",
+   "albedo": "props/props_car_hatch_albedo.png",
+   "normal": "props/props_car_hatch_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.9,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarPaint_HatchBlue",
+   "shader": "standard",
+   "color": "#33507F",
+   "albedo": "props/props_car_hatch_albedo.png",
+   "normal": "props/props_car_hatch_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.9,
+   "metallic": 0.62,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarPaint_SedanBlack",
+   "shader": "standard",
+   "color": "#46494F",
+   "albedo": "props/props_car_sedan_albedo.png",
+   "normal": "props/props_car_sedan_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.9,
+   "metallic": 0.85,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarPaint_SedanSilver",
+   "shader": "standard",
+   "color": "#B9BDC0",
+   "albedo": "props/props_car_sedan_albedo.png",
+   "normal": "props/props_car_sedan_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.88,
+   "metallic": 0.72,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarPaint_SedanRed",
+   "shader": "standard",
+   "color": "#74171C",
+   "albedo": "props/props_car_sedan_albedo.png",
+   "normal": "props/props_car_sedan_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.9,
+   "metallic": 0.1,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarPaint_SuvGrey",
+   "shader": "standard",
+   "color": "#8E949A",
+   "albedo": "props/props_car_suv_albedo.png",
+   "normal": "props/props_car_suv_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.91,
+   "metallic": 0.92,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarPaint_SuvBlack",
+   "shader": "standard",
+   "color": "#46494F",
+   "albedo": "props/props_car_suv_albedo.png",
+   "normal": "props/props_car_suv_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.9,
+   "metallic": 0.85,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarPaint_SuvWhite",
+   "shader": "standard",
+   "color": "#D9DAD8",
+   "albedo": "props/props_car_suv_albedo.png",
+   "normal": "props/props_car_suv_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.9,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarTrim",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_cartrim_albedo.png",
+   "normal": "props/props_cartrim_normal.png",
+   "normal_scale": 1.0,
+   "ms": "props/props_cartrim_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarPlate",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_carplate_albedo.png",
+   "smoothness": 0.5,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_CarGlass",
+   "shader": "transparent",
+   "color": "#1A20229E",
+   "smoothness": 0.94,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_CarLampGlass",
+   "shader": "transparent",
+   "color": "#0C0E100A",
+   "smoothness": 0.95,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_CarGlassFar",
+   "shader": "standard",
+   "color": "#39444B",
+   "smoothness": 0.93,
+   "metallic": 0.6
+  },
+  {
+   "name": "M_Props_St3",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_st3_albedo.png",
+   "tile_m": 0,
+   "smoothness": 0.32,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Row", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_row_albedo.png",
+   "normal": "props/props_row_normal.png",
+   "normal_scale": 1.0,
+   "ms": "props/props_row_ms.png",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_BagFilm",
+   "shader": "transparent",
+   "color": "#DDE4E850",
+   "smoothness": 0.86,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_01",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_01_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_02",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_02_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_03",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_03_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_04",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_04_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_05",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_05_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_06",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_06_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_07",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_07_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_08",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_08_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_09",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_09_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_10",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_10_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_11",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_11_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_12",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_12_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_13",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_13_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_14",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_14_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_15",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_15_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_16",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_16_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_01_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_White",
+   "shader": "carpaint",
+   "color": "#C2C3C0",
+   "metallic": 0,
+   "base_smoothness": 0.45,
+   "smoothness": 0.95,
+   "dust": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_Silver",
+   "shader": "carpaint",
+   "color": "#A9ADB0",
+   "metallic": 0.75,
+   "base_smoothness": 0.62,
+   "smoothness": 0.96,
+   "dust": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_Grey",
+   "shader": "carpaint",
+   "color": "#54595E",
+   "metallic": 0.7,
+   "base_smoothness": 0.62,
+   "smoothness": 0.96,
+   "dust": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_Graphite",
+   "shader": "carpaint",
+   "color": "#2B2E31",
+   "metallic": 0.6,
+   "base_smoothness": 0.62,
+   "smoothness": 0.96,
+   "dust": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_Black",
+   "shader": "carpaint",
+   "color": "#0E0F11",
+   "metallic": 0.3,
+   "base_smoothness": 0.5,
+   "smoothness": 0.965,
+   "dust": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_Red",
+   "shader": "carpaint",
+   "color": "#6E1216",
+   "metallic": 0.35,
+   "base_smoothness": 0.5,
+   "smoothness": 0.96,
+   "dust": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_Blue",
+   "shader": "carpaint",
+   "color": "#1F3A66",
+   "metallic": 0.6,
+   "base_smoothness": 0.62,
+   "smoothness": 0.96,
+   "dust": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_Beige",
+   "shader": "carpaint",
+   "color": "#8C8271",
+   "metallic": 0.65,
+   "base_smoothness": 0.62,
+   "smoothness": 0.95,
+   "dust": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint",
+   "shader": "carpaint",
+   "color": "#54595E",
+   "metallic": 0.65,
+   "base_smoothness": 0.5,
+   "smoothness": 0.95,
+   "dust": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Trim",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_cartrim2_albedo.png",
+   "normal": "props/props_cartrim2_normal.png",
+   "normal_scale": 1.0,
+   "ms": "props/props_cartrim2_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_BoulderA",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_boulder_a_albedo.png",
+   "normal": "props/props_boulder_a_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.16,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_BoulderB",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_boulder_b_albedo.png",
+   "normal": "props/props_boulder_b_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.16,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_BoulderC",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_boulder_c_albedo.png",
+   "normal": "props/props_boulder_c_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.16,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_PlinthGranite",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_plinthgranite_albedo.png",
+   "normal": "props/props_plinthgranite_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.2,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Books17",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_books17_albedo.png",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_TarpYellowInner",
+   "shader": "standard",
+   "color": "#E5C130",
+   "albedo": "props/props_tarp_albedo.png",
+   "normal": "props/props_tarp_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0,
+   "emission": "#5E4C0C",
+   "emission_intensity": 0
+  },
+  {
+   "name": "M_Props_ScreenCloth", "cloth": 1.0,
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_screencloth_albedo.png",
+   "normal": "props/props_screencloth_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_PostSteelLight",
+   "shader": "standard",
+   "color": "#A5A6A5",
+   "smoothness": 0.45,
+   "metallic": 0.4
+  },
+  {
+   "name": "M_Props_SouthSigns",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_southsigns_albedo.png",
+   "tile_m": 0,
+   "smoothness": 0.45,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_Pebbles",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_pebbles_albedo.png",
+   "normal": "props/props_pebbles_normal.png",
+   "ao": "props/props_pebbles_ao.png",
+   "normal_scale": 1.0,
+   "tile_m": 1.2,
+   "smoothness": 0.18,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_LampSteel",
+   "shader": "standard",
+   "color": "#76828A",
+   "smoothness": 0.38,
+   "metallic": 0.1
+  },
+  {
+   "name": "M_Props_BedSett",
+   "shader": "standard",
+   "color": "#A7A298",
+   "albedo": "Lib/granite_grey/granite_grey_albedo.png",
+   "normal": "Lib/granite_grey/granite_grey_normal.png",
+   "normal_scale": 1.0,
+   "tile_m": 1.0,
+   "smoothness": 0.2,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_StepStone",
+   "shader": "standard",
+   "color": "#B4AFA4",
+   "albedo": "Lib/render_grey/render_grey_albedo.png",
+   "normal": "Lib/render_grey/render_grey_normal.png",
+   "normal_scale": 0.8,
+   "tile_m": 1.5,
+   "smoothness": 0.14,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_StoneGroup",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_boulder_stonegroup_albedo.png",
+   "normal": "props/props_boulder_stonegroup_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.14,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_StoneGroup18",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_stonegroup18_albedo.png",
+   "normal": "props/props_stonegroup18_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.08,
+   "metallic": 0,
+   "tile_m": 0,
+   "ao": "props/props_stonegroup18_ao.png",
+   "ao_strength": 1.0
+  },
+  {
+   "name": "M_Props_Steps18",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_steps18_albedo.png",
+   "normal": "props/props_steps18_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Post18",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_post18_albedo.png",
+   "normal": "props/props_post18_normal.png",
+   "ms": "props/props_post18_ms.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.55,
+   "metallic": 0.6,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Signs18",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_signs18_albedo.png",
+   "smoothness": 0.4,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_GateBlue18",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_gate18_albedo.png",
+   "normal": "props/props_gate18_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.28,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_LinkGate18",
+   "shader": "standard",
+   "color": "#674D3B",
+   "albedo": "Lib/sheet_plain/sheet_plain_albedo.png",
+   "normal": "Lib/sheet_plain/sheet_plain_normal.png",
+   "smoothness": 0.3,
+   "metallic": 0
+  },
+  {
+   "name": "M_Props_PostGrey18",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_postgrey18_albedo.png",
+   "normal": "props/props_postgrey18_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Stripes18",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_stripes18_albedo.png",
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

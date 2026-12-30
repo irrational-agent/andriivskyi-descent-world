@@ -1,0 +1,12 @@
+{
+ "groups": [
+  {"name": "Bld_S3_No30", "static": true, "collider": "keep", "lightmap_scale": 1.0, "lightmapped": true, "cast_shadows": true, "snap_to_ground": false,
+   "items": [{"asset": "Models/Buildings/s3n30.fbx", "name": "s3n30", "pos": [0, 0, 0], "rot": [0, 0, 0]}]},
+  {"name": "Props_S3_GreenGate", "static": true, "collider": "keep", "lightmap_scale": 1.0, "lightmapped": true, "cast_shadows": true, "snap_to_ground": false,
+   "items": [{"asset": "Models/Buildings/s3greengate.fbx", "name": "s3greengate", "pos": [0, 0, 0], "rot": [0, 0, 0]}]},
+  {"name": "Props_S3_Yard", "static": true, "collider": "keep", "lightmap_scale": 0.6, "lightmapped": true, "cast_shadows": true, "snap_to_ground": false,
+   "items": [{"asset": "Models/Buildings/s3yard.fbx", "name": "s3yard", "pos": [0, 0, 0], "rot": [0, 0, 0]}]},
+  {"name": "Veg_S3_No30Creeper", "static": false, "collider": "none", "lightmapped": false, "cast_shadows": true, "snap_to_ground": false,
+   "items": [{"asset": "Models/Buildings/s3n30_creeper.fbx", "name": "s3n30_creeper", "pos": [0, 0, 0], "rot": [0, 0, 0]}, {"asset": "Models/Buildings/s3n30_boxplants.fbx", "name": "s3n30_boxplants", "pos": [0, 0, 0], "rot": [0, 0, 0]}]}
+ ]
+}

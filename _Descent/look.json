@@ -1,0 +1,151 @@
+{
+ "sun": {
+  "mode": "mixed",
+  "azimuth": 276,
+  "elevation": 29,
+  "color": "#FFE2BE",
+  "intensity": 2.0,
+  "shadow_angle": 0.8
+ },
+ "sky": {
+  "hdri": "Assets/Descent/Sky/autumn_field_puresky_4k.hdr",
+  "hdri_clamp": 12,
+  "exposure": 1.3,
+  "sun_size": 0.04,
+  "atmosphere": 1.0,
+  "tint": "#7F8FA6",
+  "ground": "#5E5850",
+  "aureole": [
+   0.4,
+   25,
+   85
+  ],
+  "horizon_gain": [
+   0.5,
+   3,
+   30
+  ],
+  "cloud_layer": "Assets/Descent/Sky/clouds_kloofendal48",
+  "cloud_gain": 0.6,
+  "cloud_tint": [
+   1.0,
+   0.98,
+   0.94
+  ]
+ },
+ "ambient": {
+  "mode": "trilight",
+  "sky": [
+   0.587,
+   0.886,
+   1.403
+  ],
+  "equator": [
+   0.62,
+   0.86,
+   1.24
+  ],
+  "ground": [
+   0.176,
+   0.16,
+   0.136
+  ],
+  "intensity": 1.7,
+  "reflection": 0.85
+ },
+ "fog": {
+  "on": true,
+  "mode": "exp",
+  "density": 7e-05,
+  "color": "#C8C9C6",
+  "linear": [
+   0.48,
+   0.5,
+   0.53
+  ]
+ },
+ "shadows": {
+  "distance_shadowmask": true
+ },
+ "grading": {
+  "exposure": 0.3,
+  "temperature": 8,
+  "tint": 2,
+  "saturation": 2,
+  "contrast": 0,
+  "lift": [
+   1,
+   1,
+   1,
+   -0.03
+  ],
+  "gamma": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "gain": [
+   1.0,
+   1.0,
+   1.0,
+   0
+  ],
+  "shadow_saturation": [
+   0.7,
+   0.08
+  ],
+  "hue_sat": [],
+  "film_curve": [0.0, 0.0, 0.0707, 0.0463, 0.1458, 0.1117, 0.3527, 0.3106, 0.5033, 0.4761, 0.6545, 0.6488, 0.7973, 0.816, 0.857, 0.8832, 1.0, 1.0],
+  "film_chroma": 0.5,
+  "highlight_saturation": [
+   1.4,
+   0.65
+  ]
+ },
+ "bloom": {
+  "intensity": 0.35,
+  "threshold": 1.3,
+  "soft_knee": 0.6,
+  "diffusion": 6,
+  "clamp": 8
+ },
+ "ao": {
+  "intensity": 0.65,
+  "thickness": 1.4,
+  "color": "#141210"
+ },
+ "camera": {
+  "near_clip": 0.05,
+  "far_clip": 30000
+ },
+ "bake": {
+  "texels_per_m": 10,
+  "max_lightmap": 2048,
+  "direct_samples": 16,
+  "indirect_samples": 32,
+  "environment_samples": 32,
+  "bounces": 3,
+  "ao_distance": 0.0,
+  "albedo_boost": 1.2,
+  "indirect_scale": 1.0,
+  "tree_casters": true
+ },
+ "ground_rect": [
+  -300,
+  -235,
+  460,
+  495
+ ],
+ "_bake_full": {
+  "texels_per_m": 10,
+  "max_lightmap": 2048,
+  "direct_samples": 128,
+  "indirect_samples": 256,
+  "environment_samples": 256,
+  "bounces": 3,
+  "ao_distance": 0.0,
+  "albedo_boost": 1.2,
+  "indirect_scale": 1.0
+ }
+}

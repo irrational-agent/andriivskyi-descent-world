@@ -1,0 +1,24 @@
+{
+ "materials": [
+  {
+   "name": "M_Hill_LawnEdge",
+   "shader": "foliage",
+   "render_queue": 2459,
+   "color": "#FFFFFF",
+   "albedo": "hill/lawnedge_albedo_a.png",
+   "cutoff": 0.45,
+   "wind": 0.12,
+   "translucency": 0.25,
+   "smoothness": 0.05,
+   "metallic": 0,
+   "tile_m": 0,
+   "instancing": true,
+   "crown_radius": 0.3,
+   "inner_occlusion": 0.05,
+   "shade_through": 0.05,
+   "saturation": 1.0,
+   "hue_variation": 0.0,
+   "cluster_variation": 0.05
+  }
+ ]
+}

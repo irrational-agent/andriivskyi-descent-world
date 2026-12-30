@@ -1,0 +1,68 @@
+{
+ "groups": [
+  {
+   "name": "Bld_Hill_No4",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Hill/hill_houses_no4.fbx",
+     "name": "hill_houses_no4",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_Hill_Lane",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Hill/hill_houses_no7.fbx",
+     "name": "hill_houses_no7",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Hill/hill_houses_no5.fbx",
+     "name": "hill_houses_no5",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

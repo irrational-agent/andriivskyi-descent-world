@@ -1,0 +1,68 @@
+{
+ "groups": [
+  {
+   "name": "Props_PosterStand",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": true,
+   "items": [
+    {
+     "asset": "Models/Props/props_poster_stand.fbx",
+     "name": "PosterStand_Bugs",
+     "pos": [
+      27.941,
+      0.0,
+      -51.443
+     ],
+     "rot": [
+      0,
+      227.8,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_PosterStandContact",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": true,
+   "items": [
+    {
+     "asset": "Models/Props/props_contact_bollard.fbx",
+     "name": "Contact_PosterStand_Bugs_1",
+     "pos": [
+      27.522,
+      0.0,
+      -50.979
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/props_contact_bollard.fbx",
+     "name": "Contact_PosterStand_Bugs_2",
+     "pos": [
+      28.36,
+      0.0,
+      -51.907
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

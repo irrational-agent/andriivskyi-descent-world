@@ -1,0 +1,227 @@
+{
+ "groups": [
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "name": "Alley_Stairs",
+   "collider": "keep",
+   "lightmapped": true,
+   "lightmap_scale": 2.4,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_stairs_a.fbx",
+     "name": "AlleyStairs_Upper",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_stairs_b.fbx",
+     "name": "AlleyStairs_Lower",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "name": "GroundLane_EdgeSlabs",
+   "collider": "none",
+   "lightmapped": true,
+   "lightmap_scale": 2.0,
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_stairs_edge.fbx",
+     "name": "LaneEdge_Slabs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "name": "GroundDecals_LaneEdge",
+   "collider": "none",
+   "lightmapped": true,
+   "lightmap_scale": 0.6,
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_stairs_edge_dirt.fbx",
+     "name": "LaneEdge_Dirt",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "name": "Alley_RailStairs",
+   "collider": "none",
+   "lightmapped": false,
+   "lightmap_scale": 1.0,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_stairs_rail_a.fbx",
+     "name": "AlleyStairs_RailUpper",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_stairs_rail_b.fbx",
+     "name": "AlleyStairs_RailLower",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "static": true,
+   "snap_to_ground": false,
+   "name": "Alley_Railing",
+   "collider": "none",
+   "lightmapped": false,
+   "lightmap_scale": 1.0,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_stairs_fence_1.fbx",
+     "name": "AlleyRailing_1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_stairs_fence_2.fbx",
+     "name": "AlleyRailing_2",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_stairs_fence_3.fbx",
+     "name": "AlleyRailing_3",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_stairs_fence_4.fbx",
+     "name": "AlleyRailing_4",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_stairs_fence_5.fbx",
+     "name": "AlleyRailing_5",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_stairs_fence_6.fbx",
+     "name": "AlleyRailing_6",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

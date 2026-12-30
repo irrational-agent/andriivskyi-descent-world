@@ -1,0 +1,14 @@
+{
+ "materials": [
+  {
+   "name": "M_Link_ViewHouses",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "link/view_houses_albedo.png",
+   "ms": "link/view_houses_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

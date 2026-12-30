@@ -1,0 +1,14 @@
+{
+ "materials": [
+  {
+   "name": "M_Life_Litter",
+   "shader": "decal",
+   "color": "#FFFFFF",
+   "albedo": "ground/life_litter_albedo.png",
+   "normal": "ground/life_litter_normal.png",
+   "normal_scale": 1.0,
+   "smoothness": 0.08,
+   "tile_m": 0
+  }
+ ]
+}

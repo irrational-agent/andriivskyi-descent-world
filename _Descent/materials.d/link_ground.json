@@ -1,0 +1,89 @@
+{
+ "materials": [
+  {
+   "name": "M_Link_Pave",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "link/paving_pave_albedo.png",
+   "normal": "link/paving_pave_normal.png",
+   "ms": "link/paving_pave_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 4.0,
+   "macro_m": 9.0,
+   "macro_strength": 0.1
+  },
+  {
+   "name": "M_Link_PaveBay",
+   "shader": "standard",
+   "color": "#F4DCD2",
+   "albedo": "link/paving_pave_albedo.png",
+   "normal": "link/paving_pave_normal.png",
+   "ms": "link/paving_pave_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 4.0,
+   "macro_m": 9.0,
+   "macro_strength": 0.1
+  },
+  {
+   "name": "M_Link_PaveTrim",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "link/paving_trim_albedo.png",
+   "normal": "link/paving_trim_normal.png",
+   "ms": "link/paving_trim_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 4.0,
+   "macro_m": 7.0,
+   "macro_strength": 0.1
+  },
+  {
+   "name": "M_Link_Walls",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "link/paving_walls_albedo.png",
+   "normal": "link/paving_walls_normal.png",
+   "ms": "link/paving_walls_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 4.0,
+   "macro_m": 6.0,
+   "macro_strength": 0.1,
+   "height": "link/paving_walls_height.png",
+   "parallax_m": 0.022
+  },
+  {
+   "name": "M_Link_WallStone",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "link/wall_stone_albedo.png",
+   "normal": "ground/ground_rubblehill_normal.png",
+   "ms": "ground/ground_rubblehill_ms.png",
+   "ao": "ground/ground_rubblehill_ao.png",
+   "ao_strength": 0.9,
+   "height": "ground/ground_rubblehill_height.png",
+   "parallax_m": 0.024,
+   "normal_scale": 1.7,
+   "smoothness": 0.5,
+   "metallic": 0,
+   "tile_m": 2.6,
+   "macro_m": 7.0,
+   "macro_strength": 0.12
+  },
+  {
+   "name": "M_Link_Gravel",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "link/paving_gravel_albedo.png",
+   "normal": "link/paving_gravel_normal.png",
+   "ms": "link/paving_gravel_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 3.0,
+   "macro_m": 5.0,
+   "macro_strength": 0.22
+  }
+ ]
+}

@@ -1,0 +1,628 @@
+{
+ "groups": [
+  {
+   "name": "Props_South_Cars",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "batching": false,
+   "items": [
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_S17_01",
+     "pos": [
+      26.45,
+      -5.538,
+      -90.06
+     ],
+     "rot": [
+      -1.73,
+      108,
+      0.89
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Grey",
+      "M_Props_Car2Plate=M_Props_Car2Plate_17"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_S17_02",
+     "pos": [
+      25.61,
+      -5.428,
+      -92.71
+     ],
+     "rot": [
+      -0.86,
+      106,
+      3.58
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_18"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_S17_03",
+     "pos": [
+      24.86,
+      -5.212,
+      -95.24
+     ],
+     "rot": [
+      -0.79,
+      107,
+      5.53
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Blue",
+      "M_Props_Car2Plate=M_Props_Car2Plate_19"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_S17_04",
+     "pos": [
+      24.14,
+      -4.928,
+      -97.98
+     ],
+     "rot": [
+      -0.86,
+      104,
+      5.7
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Navy",
+      "M_Props_Car2Plate=M_Props_Car2Plate_20"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_van.fbx",
+     "name": "Car_S17_05",
+     "pos": [
+      23.24,
+      -4.664,
+      -100.64
+     ],
+     "rot": [
+      -0.58,
+      103,
+      5.12
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Silver",
+      "M_Props_Car2Plate=M_Props_Car2Plate_21"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv2.fbx",
+     "name": "Car_S17_06",
+     "pos": [
+      23.06,
+      -4.38,
+      -103.6
+     ],
+     "rot": [
+      0.28,
+      279,
+      -5.56
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Beige",
+      "M_Props_Car2Plate=M_Props_Car2Plate_22"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_van.fbx",
+     "name": "Car_S17_07",
+     "pos": [
+      22.55,
+      -4.102,
+      -106.35
+     ],
+     "rot": [
+      -0.59,
+      98,
+      5.73
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_VanYellow",
+      "M_Props_Car2Plate=M_Props_Car2Plate_29"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv2.fbx",
+     "name": "Car_S17_08",
+     "pos": [
+      22.69,
+      -3.83,
+      -109.14
+     ],
+     "rot": [
+      -0.57,
+      98,
+      5.2
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Graphite",
+      "M_Props_Car2Plate=M_Props_Car2Plate_30"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_S17_10",
+     "pos": [
+      43.63,
+      -5.035,
+      -88.04
+     ],
+     "rot": [
+      1.91,
+      251,
+      -3.98
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_23"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_S17_11",
+     "pos": [
+      45.12,
+      -4.795,
+      -90.57
+     ],
+     "rot": [
+      2.59,
+      249.2,
+      -5.31
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Red",
+      "M_Props_Car2Plate=M_Props_Car2Plate_24"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_S17_12",
+     "pos": [
+      46.8,
+      -4.462,
+      -93.27
+     ],
+     "rot": [
+      1.89,
+      252.4,
+      -4.43
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Black",
+      "M_Props_Car2Plate=M_Props_Car2Plate_25"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_S17_13",
+     "pos": [
+      48.47,
+      -4.285,
+      -95.67
+     ],
+     "rot": [
+      1.12,
+      250.4,
+      -2.92
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Silver",
+      "M_Props_Car2Plate=M_Props_Car2Plate_26"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv2.fbx",
+     "name": "Car_S17_14",
+     "pos": [
+      50.23,
+      -4.108,
+      -98.27
+     ],
+     "rot": [
+      0.61,
+      253.0,
+      -3.26
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_31"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_S17_15",
+     "pos": [
+      51.88,
+      -3.939,
+      -100.62
+     ],
+     "rot": [
+      -0.14,
+      249.8,
+      -3.59
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Beige",
+      "M_Props_Car2Plate=M_Props_Car2Plate_32"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_vanbus.fbx",
+     "name": "Car_S17_16",
+     "pos": [
+      11.91,
+      -5.407,
+      -91.52
+     ],
+     "rot": [
+      -3.92,
+      177.5,
+      0.51
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Grey",
+      "M_Props_Car2Plate=M_Props_Car2Plate_27"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv2.fbx",
+     "name": "Car_S17_17",
+     "pos": [
+      11.6,
+      -4.801,
+      -98.64
+     ],
+     "rot": [
+      -5.3,
+      184.8,
+      -0.65
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Silver",
+      "M_Props_Car2Plate=M_Props_Car2Plate_28"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_van.fbx",
+     "name": "Car_S17_18",
+     "pos": [
+      10.41,
+      -4.183,
+      -104.65
+     ],
+     "rot": [
+      -6.3,
+      194.5,
+      -1.2
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_VanWhite",
+      "M_Props_Car2Plate=M_Props_Car2Plate_33"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_S17_19",
+     "pos": [
+      8.96,
+      -3.531,
+      -110.35
+     ],
+     "rot": [
+      -6.07,
+      193.8,
+      -0.24
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Black",
+      "M_Props_Car2Plate=M_Props_Car2Plate_34"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_S17_20",
+     "pos": [
+      7.59,
+      -3.0,
+      -115.73
+     ],
+     "rot": [
+      -5.04,
+      192.6,
+      0.57
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Red",
+      "M_Props_Car2Plate=M_Props_Car2Plate_35"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_vanbus.fbx",
+     "name": "Car_S17_22",
+     "pos": [
+      48.15,
+      -3.178,
+      -112.68
+     ],
+     "rot": [
+      -2.65,
+      253.5,
+      -1.5
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Blue",
+      "M_Props_Car2Plate=M_Props_Car2Plate_36"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_S17_23",
+     "pos": [
+      26.0,
+      -2.488,
+      -125.37
+     ],
+     "rot": [
+      1.56,
+      73.0,
+      3.76
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Black",
+      "M_Props_Car2Plate=M_Props_Car2Plate_37"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_S17_24",
+     "pos": [
+      31.24,
+      -2.56,
+      -124.05
+     ],
+     "rot": [
+      0.45,
+      77.9,
+      3.75
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Navy",
+      "M_Props_Car2Plate=M_Props_Car2Plate_38"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_S17_25",
+     "pos": [
+      49.71,
+      -3.079,
+      -118.24
+     ],
+     "rot": [
+      1.66,
+      75.5,
+      0.91
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Graphite",
+      "M_Props_Car2Plate=M_Props_Car2Plate_39"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_S17_26",
+     "pos": [
+      55.37,
+      -3.256,
+      -116.85
+     ],
+     "rot": [
+      1.89,
+      75.2,
+      1.63
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Navy",
+      "M_Props_Car2Plate=M_Props_Car2Plate_40"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_S17_27",
+     "pos": [
+      58.84,
+      -3.908,
+      -99.73
+     ],
+     "rot": [
+      2.44,
+      318.1,
+      -0.76
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Silver",
+      "M_Props_Car2Plate=M_Props_Car2Plate_41"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_S17_28",
+     "pos": [
+      64.18,
+      -3.638,
+      -105.68
+     ],
+     "rot": [
+      1.33,
+      318.1,
+      0.06
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Black",
+      "M_Props_Car2Plate=M_Props_Car2Plate_42"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv2.fbx",
+     "name": "Car_S17_29",
+     "pos": [
+      81.34,
+      -1.959,
+      -124.82
+     ],
+     "rot": [
+      6.9,
+      318.2,
+      0.07
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Grey",
+      "M_Props_Car2Plate=M_Props_Car2Plate_43"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_S17_30",
+     "pos": [
+      85.67,
+      -1.154,
+      -129.66
+     ],
+     "rot": [
+      6.92,
+      318.2,
+      0.18
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_44"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_S17_31",
+     "pos": [
+      91.67,
+      -0.061,
+      -136.37
+     ],
+     "rot": [
+      7.03,
+      318.2,
+      -0.09
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Blue",
+      "M_Props_Car2Plate=M_Props_Car2Plate_45"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_S17_32",
+     "pos": [
+      76.89,
+      -1.892,
+      -129.49
+     ],
+     "rot": [
+      -6.88,
+      138.1,
+      0.34
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_46"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_S17_33",
+     "pos": [
+      -0.87,
+      -0.095,
+      -151.97
+     ],
+     "rot": [
+      -5.43,
+      194.4,
+      -1.21
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_47"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_S17_34",
+     "pos": [
+      -2.66,
+      0.553,
+      -158.97
+     ],
+     "rot": [
+      -4.5,
+      194.4,
+      -1.14
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Navy",
+      "M_Props_Car2Plate=M_Props_Car2Plate_48"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_van.fbx",
+     "name": "Car_S17_35",
+     "pos": [
+      -4.62,
+      1.121,
+      -166.98
+     ],
+     "rot": [
+      -3.62,
+      193.9,
+      -0.95
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_VanWhite",
+      "M_Props_Car2Plate=M_Props_Car2Plate_15"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_S17_36",
+     "pos": [
+      11.63,
+      1.3,
+      -170.03
+     ],
+     "rot": [
+      3.61,
+      13.9,
+      0.3
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Silver",
+      "M_Props_Car2Plate=M_Props_Car2Plate_16"
+     ]
+    }
+   ]
+  }
+ ]
+}

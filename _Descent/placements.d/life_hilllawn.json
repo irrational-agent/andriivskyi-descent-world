@@ -1,0 +1,378 @@
+{
+ "groups": [
+  {
+   "name": "VegSward_HillEdge",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_00.fbx",
+     "name": "hill_lawnedge_00",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_01.fbx",
+     "name": "hill_lawnedge_01",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_02.fbx",
+     "name": "hill_lawnedge_02",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_03.fbx",
+     "name": "hill_lawnedge_03",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_04.fbx",
+     "name": "hill_lawnedge_04",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_05.fbx",
+     "name": "hill_lawnedge_05",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_06.fbx",
+     "name": "hill_lawnedge_06",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_07.fbx",
+     "name": "hill_lawnedge_07",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_08.fbx",
+     "name": "hill_lawnedge_08",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_09.fbx",
+     "name": "hill_lawnedge_09",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_10.fbx",
+     "name": "hill_lawnedge_10",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_11.fbx",
+     "name": "hill_lawnedge_11",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_12.fbx",
+     "name": "hill_lawnedge_12",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_13.fbx",
+     "name": "hill_lawnedge_13",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_14.fbx",
+     "name": "hill_lawnedge_14",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_15.fbx",
+     "name": "hill_lawnedge_15",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_16.fbx",
+     "name": "hill_lawnedge_16",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_17.fbx",
+     "name": "hill_lawnedge_17",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_18.fbx",
+     "name": "hill_lawnedge_18",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_19.fbx",
+     "name": "hill_lawnedge_19",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_20.fbx",
+     "name": "hill_lawnedge_20",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_21.fbx",
+     "name": "hill_lawnedge_21",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_22.fbx",
+     "name": "hill_lawnedge_22",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_23.fbx",
+     "name": "hill_lawnedge_23",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_24.fbx",
+     "name": "hill_lawnedge_24",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/hill_lawnedge_tufts.fbx",
+     "name": "hill_lawnedge_tufts",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

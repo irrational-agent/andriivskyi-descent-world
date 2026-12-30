@@ -1,0 +1,7 @@
+{"materials": [
+ {"name": "M_LifeCafe_Glass", "shader": "transparent", "color": "#6A727647", "smoothness": 0.95, "metallic": 0},
+ {"name": "M_LifeCafe_Sheet", "shader": "cutout", "cutoff": 0.5, "color": "#FFFFFF", "albedo": "bld34/life_cafe34_albedo_a.png", "smoothness": 0.35, "metallic": 0, "tile_m": 0, "emission": "#FFFFFF", "emission_intensity": 1.0, "emission_map": "bld34/life_cafe34_emission.png"},
+ {"name": "M_LifeCafe_WallWarm", "shader": "standard", "color": "#E2BE8C", "albedo": "Lib/plaster_paint/plaster_paint_albedo.png", "normal": "Lib/plaster_paint/plaster_paint_normal.png", "ms": "Lib/plaster_paint/plaster_paint_ms.png", "smoothness": 0.15, "metallic": 0, "tile_m": 2.0},
+ {"name": "M_LifeCafe_SlatWhite", "shader": "standard", "color": "#F4F3EE", "albedo": "Lib/paint_wood/paint_wood_albedo.png", "normal": "Lib/paint_wood/paint_wood_normal.png", "ms": "Lib/paint_wood/paint_wood_ms.png", "smoothness": 0.3, "metallic": 0, "tile_m": 1.0},
+ {"name": "M_LifeCafe_Weeds", "shader": "cutout", "cutoff": 0.45, "color": "#D8E8E8", "albedo": "trees/weeds_albedo_a.png", "normal": "trees/weeds_normal.png", "smoothness": 0.15, "metallic": 0, "tile_m": 0}
+]}

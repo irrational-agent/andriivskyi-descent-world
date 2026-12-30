@@ -1,0 +1,9 @@
+{
+ "lights": [
+  {"name": "No38_Cafe_0", "type": "point", "pos": [-18.282, -5.674, -49.907], "color": "#FFD6A2", "intensity": 1.0, "range": 5.0, "shadow_radius": 0.06},
+  {"name": "No38_Cafe_1", "type": "point", "pos": [-20.361, -5.594, -47.519], "color": "#FFD6A2", "intensity": 1.0, "range": 5.0, "shadow_radius": 0.06},
+  {"name": "No38_Cafe_2", "type": "point", "pos": [-21.933, -5.674, -44.773], "color": "#FFD6A2", "intensity": 1.0, "range": 5.0, "shadow_radius": 0.06},
+  {"name": "No38_String_Door", "type": "point", "pos": [-18.645, -5.45, -46.308], "color": "#FFCB94", "intensity": 0.45, "range": 3.2, "shadow_radius": 0.06},
+  {"name": "No38_String_Wall", "type": "point", "pos": [-20.73, -5.25, -43.618], "color": "#FFCB94", "intensity": 0.45, "range": 3.2, "shadow_radius": 0.06}
+ ]
+}

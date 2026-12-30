@@ -1,0 +1,29 @@
+{
+ "materials": [
+  {
+   "name": "M_AlleyStairs",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "alley/stairs_atlas_albedo.png",
+   "normal": "alley/stairs_atlas_normal.png",
+   "ms": "alley/stairs_atlas_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 1.0,
+   "macro_m": 6.0,
+   "macro_strength": 0.1
+  },
+  {
+   "name": "M_AlleyStairs_Net",
+   "shader": "decal",
+   "render_queue": 2990,
+   "grazing_alpha": 0.6,
+   "color": "#FFFFFF",
+   "albedo": "alley/stairs_net_albedo_a.png",
+   "normal": "alley/stairs_net_normal.png",
+   "smoothness": 0.04,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+name: Something looks wrong
+description: A mistake in the world, or a place that differs from the real street
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: English and Ukrainian are both fine.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where is it?
+      description: For example "the third stall to the left of the church stairs". A screenshot is best. You can paste it right here.
+    validations:
+      required: true
+  - type: textarea
+    id: real
+    attributes:
+      label: How does it look in reality?
+      description: A link to a photo or a video, if you have one. Please link to pictures made by other people and do not upload them here.
+  - type: dropdown
+    id: how
+    attributes:
+      label: How were you in the world?
+      options:
+        - Desktop
+        - VR

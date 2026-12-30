@@ -1,0 +1,3 @@
+{"materials": [
+ {"name": "M_Props_ChairPlastic", "shader": "standard", "color": "#FFFFFF", "albedo": "props/life3_chair_plastic_albedo.png", "ms": "props/life3_chair_plastic_ms.png", "smoothness": 0.36, "metallic": 0, "tile_m": 0}
+]}

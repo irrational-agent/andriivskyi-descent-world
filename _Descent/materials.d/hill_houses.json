@@ -1,0 +1,90 @@
+{
+ "materials": [
+  {
+   "name": "M_HillHouses_Teal",
+   "shader": "standard",
+   "color": "#5CB1B6",
+   "albedo": "bldsq/plaster_light_albedo.png",
+   "normal": "Lib/bldsq_plaster/bldsq_plaster_normal.png",
+   "ms": "Lib/bldsq_plaster/bldsq_plaster_ms.png",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 2.0,
+   "macro_m": 21,
+   "macro_strength": 0.1,
+   "grime": 0.12,
+   "grime_height_m": 0.8,
+   "streaks": 0.06
+  },
+  {
+   "name": "M_HillHouses_Ochre",
+   "shader": "standard",
+   "color": "#CDB07E",
+   "albedo": "bldsq/plaster_light_albedo.png",
+   "normal": "Lib/bldsq_plaster/bldsq_plaster_normal.png",
+   "ms": "Lib/bldsq_plaster/bldsq_plaster_ms.png",
+   "smoothness": 0.14,
+   "metallic": 0,
+   "tile_m": 2.0,
+   "macro_m": 17,
+   "macro_strength": 0.1,
+   "streaks": 0.08
+  },
+  {
+   "name": "M_HillHouses_Ornament",
+   "shader": "standard",
+   "color": "#F1F0EB",
+   "albedo": "hill/houses_orn_albedo.png",
+   "normal": "hill/houses_orn_normal.png",
+   "smoothness": 0.12,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_HillHouses_RoofDark",
+   "shader": "standard",
+   "color": "#565F69",
+   "albedo": "bldsq/roof_seam_albedo.png",
+   "normal": "bldsq/roof_seam_normal.png",
+   "ms": "bldsq/roof_seam_ms.png",
+   "smoothness": 0.4,
+   "metallic": 0,
+   "tile_m": 0.5,
+   "macro_m": 15,
+   "macro_strength": 0.12
+  },
+  {
+   "name": "M_HillHouses_Rail",
+   "shader": "cutout",
+   "cutoff": 0.45,
+   "color": "#FFFFFF",
+   "albedo": "hill/houses_rail_albedo_a.png",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_HillHouses_CafeGlass",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "hill/houses_cafe_albedo.png",
+   "emission": "#FFFFFF",
+   "emission_intensity": 0.3,
+   "emission_map": "hill/houses_cafe_emission.png",
+   "smoothness": 0.92,
+   "metallic": 0.2,
+   "tile_m": 0,
+   "ms": "hill/houses_cafe_ms.png"
+  },
+  {
+   "name": "M_HillHouses_GableWall",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "hill/houses_gable_albedo.png",
+   "normal": "hill/houses_gable_normal.png",
+   "smoothness": 0.08,
+   "metallic": 0,
+   "tile_m": 0
+  }
+ ]
+}

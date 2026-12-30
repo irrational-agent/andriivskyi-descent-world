@@ -1,0 +1,25 @@
+{
+ "materials": [
+  {
+   "name": "M_Link_Things",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "link/place_things_albedo.png",
+   "normal": "link/place_things_normal.png",
+   "ms": "link/place_things_ms.png",
+   "smoothness": 1.0,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Link_Boulder",
+   "shader": "standard",
+   "color": "#ADA79B",
+   "albedo": "ground/ground_boulder_albedo.png",
+   "normal": "ground/ground_boulder_normal.png",
+   "smoothness": 0.14,
+   "metallic": 0,
+   "tile_m": 1.2
+  }
+ ]
+}

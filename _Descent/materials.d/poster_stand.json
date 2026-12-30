@@ -1,0 +1,13 @@
+{
+ "materials": [
+  {
+   "name": "M_Props_PosterBugs",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "props/props_poster_bugs_albedo.png",
+   "tile_m": 0,
+   "smoothness": 0.42,
+   "metallic": 0
+  }
+ ]
+}

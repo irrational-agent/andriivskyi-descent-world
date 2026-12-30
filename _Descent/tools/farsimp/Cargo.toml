@@ -1,0 +1,11 @@
+[package]
+name = "farsimp"
+version = "0.1.0"
+edition = "2021"
+description = "Leaves out the triangles nobody can tell apart from afar (for the far copies of houses, DescentFar.cs)"
+
+[dependencies]
+meshopt = "0.7"
+
+[profile.release]
+opt-level = 3

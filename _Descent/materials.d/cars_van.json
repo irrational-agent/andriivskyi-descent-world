@@ -1,0 +1,250 @@
+{
+ "materials": [
+  {
+   "name": "M_Props_Car2Plate_29",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_29_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_30",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_30_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_31",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_31_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_32",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_32_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_33",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_33_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_34",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_34_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_35",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_35_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_36",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_36_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_37",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_37_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_38",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_38_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_39",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_39_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_40",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_40_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_41",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_41_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_42",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_42_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_43",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_43_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_44",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_44_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_45",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_45_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_46",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_46_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_47",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_47_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_48",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_48_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_49",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_49_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_50",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_50_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_51",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_51_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Plate_52",
+   "shader": "standard",
+   "color": "#F2F2F0",
+   "albedo": "props/props_carplate2_52_albedo.png",
+   "smoothness": 0.55,
+   "metallic": 0,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_VanWhite",
+   "shader": "carpaint",
+   "color": "#BEBEB9",
+   "metallic": 0,
+   "base_smoothness": 0.42,
+   "smoothness": 0.93,
+   "dust": 0.85,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_VanGrey",
+   "shader": "carpaint",
+   "color": "#35383B",
+   "metallic": 0.35,
+   "base_smoothness": 0.55,
+   "smoothness": 0.95,
+   "dust": 0.75,
+   "tile_m": 0
+  },
+  {
+   "name": "M_Props_Car2Paint_VanYellow",
+   "shader": "carpaint",
+   "color": "#B78C20",
+   "metallic": 0,
+   "base_smoothness": 0.45,
+   "smoothness": 0.94,
+   "dust": 0.75,
+   "tile_m": 0
+  }
+ ]
+}

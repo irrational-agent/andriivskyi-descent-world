@@ -1,0 +1,186 @@
+{
+ "groups": [
+  {
+   "name": "Link_StairsDeck",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmapped": true,
+   "lightmap_scale": 0.5,
+   "cast_shadows": true,
+   "layer": "Environment",
+   "items": [
+    {
+     "asset": "Models/Link/link_stairs_deck_a.fbx",
+     "name": "Link_Stairs_deck_a",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_stairs_deck_b.fbx",
+     "name": "Link_Stairs_deck_b",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_stairs_deck_c.fbx",
+     "name": "Link_Stairs_deck_c",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Link_StairsRail",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmapped": false,
+   "lightmap_scale": 1,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_stairs_rail_a.fbx",
+     "name": "Link_Stairs_rail_a",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_stairs_rail_b.fbx",
+     "name": "Link_Stairs_rail_b",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_stairs_rail_c.fbx",
+     "name": "Link_Stairs_rail_c",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Link_StairsPanels",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": false,
+   "lightmap_scale": 1,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_stairs_panels.fbx",
+     "name": "Link_Stairs_panels",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Link_StairsPiers",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": true,
+   "lightmap_scale": 0.5,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_stairs_piers.fbx",
+     "name": "Link_Stairs_piers",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Link_StairsExit",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmapped": true,
+   "lightmap_scale": 0.5,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_stairs_exit.fbx",
+     "name": "Link_Stairs_exit",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

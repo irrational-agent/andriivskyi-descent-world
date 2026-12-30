@@ -1,0 +1,188 @@
+{
+ "groups": [
+  {
+   "name": "Ground_Stairs",
+   "lightmap_scale": 2.0,
+   "static": true,
+   "collider": "keep",
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/stairs_walk.fbx",
+     "name": "Stairs_Walk",
+     "pos": [
+      2.97,
+      0.0,
+      -20.55
+     ],
+     "rot": [
+      0,
+      157.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Main",
+   "lightmap_scale": 1.5,
+   "static": true,
+   "collider": "keep",
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/stairs_main.fbx",
+     "name": "Stairs_Main",
+     "pos": [
+      2.97,
+      0.0,
+      -20.55
+     ],
+     "rot": [
+      0,
+      157.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Benches",
+   "lightmap_scale": 1.0,
+   "static": true,
+   "collider": "keep",
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Props/stairs_bench.fbx",
+     "name": "StairsBench_L1_E",
+     "pos": [
+      9.954,
+      -2.864,
+      -31.009
+     ],
+     "rot": [
+      0,
+      247.5,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/stairs_bench.fbx",
+     "name": "StairsBench_L1_W",
+     "pos": [
+      5.427,
+      -2.864,
+      -32.884
+     ],
+     "rot": [
+      0,
+      67.5,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/stairs_bench.fbx",
+     "name": "StairsBench_L2_E",
+     "pos": [
+      13.465,
+      -5.409,
+      -39.485
+     ],
+     "rot": [
+      0,
+      247.5,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/stairs_bench.fbx",
+     "name": "StairsBench_L2_W",
+     "pos": [
+      8.938,
+      -5.409,
+      -41.361
+     ],
+     "rot": [
+      0,
+      67.5,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/stairs_bench.fbx",
+     "name": "StairsBench_T_E",
+     "pos": [
+      6.037,
+      0.0,
+      -21.553
+     ],
+     "rot": [
+      0,
+      247.5,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/stairs_bench.fbx",
+     "name": "StairsBench_T_W",
+     "pos": [
+      1.51,
+      0.0,
+      -23.428
+     ],
+     "rot": [
+      0,
+      67.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Lamps",
+   "lightmap_scale": 0.5,
+   "static": true,
+   "collider": "keep",
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Props/stairs_lamp.fbx",
+     "name": "StairsLamp_L1_E",
+     "pos": [
+      11.358,
+      -3.475,
+      -30.427
+     ],
+     "rot": [
+      0,
+      247.5,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Props/stairs_lamp.fbx",
+     "name": "StairsLamp_L2_E",
+     "pos": [
+      14.87,
+      -6.265,
+      -38.904
+     ],
+     "rot": [
+      0,
+      247.5,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

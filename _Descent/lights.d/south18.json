@@ -1,0 +1,21 @@
+{
+ "lights": [
+  {"name": "South18_Stall_Sq_W1", "type": "area", "pos": [7.39, -2.43, -101.36], "rot": [90, 102, 0], "size": [2.0, 1.3], "color": "#EDF3EA", "intensity": 0.4, "range": 6},
+  {"name": "South18_Umbrella_Sq_W4", "type": "area", "pos": [7.22, -3.36, -89.18], "rot": [90, 79, 0], "size": [1.9, 1.9], "color": "#F4F1E8", "intensity": 0.32, "range": 6},
+  {"name": "South18_TentGoods_Sq_W5", "type": "area", "pos": [7.39, -3.58, -86.15], "rot": [90, 82, 0], "size": [2.6, 1.7], "color": "#F4F2EC", "intensity": 0.4, "range": 6},
+  {"name": "South18_Stall_Head_E4", "type": "area", "pos": [-1.9, -4.65, -75.07], "rot": [90, 69, 0], "size": [2.0, 1.3], "color": "#ECF0F6", "intensity": 0.4, "range": 6},
+  {"name": "South18_Stall_WS07", "type": "area", "pos": [4.67, -0.99, -113.38], "rot": [90, 101, 0], "size": [1.8, 1.2], "color": "#F4F1E8", "intensity": 0.32, "range": 6},
+  {"name": "South18_Stall_WS05", "type": "area", "pos": [6.19, -1.78, -106.82], "rot": [90, 100, 0], "size": [2.0, 1.2], "color": "#F4F1E8", "intensity": 0.4, "range": 6},
+  {"name": "South18_Stall_WS03", "type": "area", "pos": [7.79, -2.73, -98.27], "rot": [90, 93, 0], "size": [2.0, 1.3], "color": "#EDF3EA", "intensity": 0.4, "range": 6},
+  {"name": "South18_Stall_WS02", "type": "area", "pos": [8.03, -3.0, -95.31], "rot": [90, 90, 0], "size": [2.6, 1.7], "color": "#F4F2EC", "intensity": 0.4, "range": 6},
+  {"name": "South18_Stall_WS01", "type": "area", "pos": [7.79, -3.29, -91.65], "rot": [90, 94, 0], "size": [2.0, 1.2], "color": "#F6EED8", "intensity": 0.4, "range": 6},
+  {"name": "South18_Stall_Sq_W1_In", "type": "point", "pos": [7.39, -2.8, -101.37], "color": "#F1F2EC", "intensity": 0.55, "range": 5, "shadow_radius": 0.35},
+  {"name": "South18_TentGoods_Sq_W5_In", "type": "point", "pos": [7.39, -3.85, -86.15], "color": "#F1F2EC", "intensity": 0.55, "range": 5, "shadow_radius": 0.35},
+  {"name": "South18_Stall_Head_E4_In", "type": "point", "pos": [-1.9, -5.02, -75.07], "color": "#F1F2EC", "intensity": 0.55, "range": 5, "shadow_radius": 0.35},
+  {"name": "South18_Stall_WS07_In", "type": "point", "pos": [4.66, -1.36, -113.39], "color": "#F1F2EC", "intensity": 0.4, "range": 5, "shadow_radius": 0.35},
+  {"name": "South18_Stall_WS05_In", "type": "point", "pos": [6.18, -2.15, -106.82], "color": "#F1F2EC", "intensity": 0.55, "range": 5, "shadow_radius": 0.35},
+  {"name": "South18_Stall_WS03_In", "type": "point", "pos": [7.79, -3.1, -98.27], "color": "#F1F2EC", "intensity": 0.55, "range": 5, "shadow_radius": 0.35},
+  {"name": "South18_Stall_WS02_In", "type": "point", "pos": [8.03, -3.27, -95.31], "color": "#F1F2EC", "intensity": 0.55, "range": 5, "shadow_radius": 0.35},
+  {"name": "South18_Stall_WS01_In", "type": "point", "pos": [7.79, -3.66, -91.65], "color": "#F1F2EC", "intensity": 0.55, "range": 5, "shadow_radius": 0.35}
+ ]
+}

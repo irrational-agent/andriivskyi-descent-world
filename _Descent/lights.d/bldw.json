@@ -1,0 +1,6 @@
+{
+ "lights": [
+  {"name": "RedShop_Display0", "type": "point", "pos": [-26.787, -5.017, -36.613], "color": "#FFE2BC", "intensity": 0.6, "range": 3.5, "shadow_radius": 0.05},
+  {"name": "RedShop_Display1", "type": "point", "pos": [-28.353, -5.017, -34.268], "color": "#FFE2BC", "intensity": 0.6, "range": 3.5, "shadow_radius": 0.05}
+ ]
+}

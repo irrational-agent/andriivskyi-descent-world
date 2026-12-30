@@ -1,0 +1,6 @@
+{
+ "materials": [
+ {"name": "M_HillStairs_Step", "shader": "standard", "color": "#FFFFFF", "albedo": "hill/stairs_step_albedo.png", "normal": "hill/stairs_step_normal.png", "ms": "hill/stairs_step_ms.png", "smoothness": 0.25, "metallic": 0, "tile_m": 0},
+ {"name": "M_HillStairs_Slab", "shader": "standard", "color": "#FFFFFF", "albedo": "hill/stairs_slab_albedo.png", "normal": "hill/stairs_slab_normal.png", "ms": "hill/stairs_slab_ms.png", "smoothness": 0.25, "metallic": 0, "tile_m": 0},
+ {"name": "M_HillStairs_Iron", "shader": "cutout", "cutoff": 0.5, "color": "#FFFFFF", "albedo": "hill/stairs_iron_albedo_a.png", "normal": "hill/stairs_iron_normal.png", "ms": "hill/stairs_iron_ms.png", "smoothness": 0.35, "metallic": 0, "tile_m": 0}
+ ]}

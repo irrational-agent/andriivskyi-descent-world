@@ -1,0 +1,2018 @@
+{
+ "groups": [
+  {
+   "name": "Props_Link_Lamps",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_lamp_1.fbx",
+     "name": "Link_lamp_1_01",
+     "pos": [
+      -135.41,
+      -16.203,
+      8.39
+     ],
+     "rot": [
+      0.0,
+      250.3,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lamp_1.fbx",
+     "name": "Link_lamp_1_02",
+     "pos": [
+      -142.22,
+      -16.072,
+      3.21
+     ],
+     "rot": [
+      0.0,
+      339.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lamp_2.fbx",
+     "name": "Link_lamp_2_01",
+     "pos": [
+      -150.76,
+      -16.13,
+      -0.32
+     ],
+     "rot": [
+      0.0,
+      335.9,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lamp_1.fbx",
+     "name": "Link_lamp_1_03",
+     "pos": [
+      -159.11,
+      -16.08,
+      -4.4
+     ],
+     "rot": [
+      0.0,
+      331.8,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lamp_3.fbx",
+     "name": "Link_lamp_3_01",
+     "pos": [
+      -167.05,
+      -15.978,
+      -9.07
+     ],
+     "rot": [
+      0.0,
+      327.2,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lamp_3.fbx",
+     "name": "Link_lamp_3_02",
+     "pos": [
+      -181.65,
+      -15.999,
+      -14.34
+     ],
+     "rot": [
+      0.0,
+      151.3,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lamp_1.fbx",
+     "name": "Link_lamp_1_04",
+     "pos": [
+      -190.1,
+      -15.929,
+      -18.67
+     ],
+     "rot": [
+      0.0,
+      151.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lamp_1.fbx",
+     "name": "Link_lamp_1_05",
+     "pos": [
+      -194.3,
+      -15.742,
+      -28.63
+     ],
+     "rot": [
+      0.0,
+      107.8,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Masts",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_mast.fbx",
+     "name": "Link_mast_01",
+     "pos": [
+      -239.89,
+      -12.415,
+      -84.02
+     ],
+     "rot": [
+      0.0,
+      96.4,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast.fbx",
+     "name": "Link_mast_02",
+     "pos": [
+      -242.32,
+      -12.925,
+      -109.45
+     ],
+     "rot": [
+      0.0,
+      89.7,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast.fbx",
+     "name": "Link_mast_03",
+     "pos": [
+      -238.99,
+      -14.757,
+      -129.82
+     ],
+     "rot": [
+      0.0,
+      72.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast.fbx",
+     "name": "Link_mast_04",
+     "pos": [
+      -232.29,
+      -15.296,
+      -145.13
+     ],
+     "rot": [
+      0.0,
+      61.8,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast_box.fbx",
+     "name": "Link_mast_box_01",
+     "pos": [
+      -222.39,
+      -13.774,
+      -161.78
+     ],
+     "rot": [
+      0.0,
+      58.5,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast_box.fbx",
+     "name": "Link_mast_box_02",
+     "pos": [
+      -210.62,
+      -12.95,
+      -180.31
+     ],
+     "rot": [
+      0.0,
+      60.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast.fbx",
+     "name": "Link_mast_05",
+     "pos": [
+      -168.55,
+      -15.76,
+      -17.75
+     ],
+     "rot": [
+      0.0,
+      310.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast.fbx",
+     "name": "Link_mast_06",
+     "pos": [
+      -213.8,
+      -15.392,
+      -53.8
+     ],
+     "rot": [
+      0.0,
+      338.4,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast.fbx",
+     "name": "Link_mast_07",
+     "pos": [
+      -219.6,
+      -12.409,
+      -66.5
+     ],
+     "rot": [
+      0.0,
+      150.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast.fbx",
+     "name": "Link_mast_08",
+     "pos": [
+      -245.2,
+      -15.058,
+      -56.6
+     ],
+     "rot": [
+      0.0,
+      175.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_mast.fbx",
+     "name": "Link_mast_09",
+     "pos": [
+      -252.3,
+      -14.071,
+      -75.0
+     ],
+     "rot": [
+      0.0,
+      40.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Benches",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_place_1",
+     "pos": [
+      -174.72,
+      -15.757,
+      -24.76
+     ],
+     "rot": [
+      0.0,
+      291.2,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_place_2",
+     "pos": [
+      -175.92,
+      -15.706,
+      -27.46
+     ],
+     "rot": [
+      0.0,
+      297.1,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_place_3",
+     "pos": [
+      -177.18,
+      -15.662,
+      -29.7
+     ],
+     "rot": [
+      0.0,
+      301.1,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_place_4",
+     "pos": [
+      -179.48,
+      -15.591,
+      -33.16
+     ],
+     "rot": [
+      0.0,
+      306.6,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_place_5",
+     "pos": [
+      -181.24,
+      -15.556,
+      -35.02
+     ],
+     "rot": [
+      0.0,
+      324.6,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_place_6",
+     "pos": [
+      -184.33,
+      -15.543,
+      -35.99
+     ],
+     "rot": [
+      0.0,
+      354.3,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_place_7",
+     "pos": [
+      -187.04,
+      -15.543,
+      -36.22
+     ],
+     "rot": [
+      0.0,
+      351.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_bay_1",
+     "pos": [
+      -119.2,
+      -16.24,
+      16.35
+     ],
+     "rot": [
+      0.0,
+      172.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_bay_2",
+     "pos": [
+      -122.6,
+      -16.24,
+      16.45
+     ],
+     "rot": [
+      0.0,
+      170.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_loop_1",
+     "pos": [
+      -253.38,
+      -13.946,
+      -71.73
+     ],
+     "rot": [
+      0.0,
+      30.0,
+      1.72
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_loop_2",
+     "pos": [
+      -250.99,
+      -13.698,
+      -73.06
+     ],
+     "rot": [
+      0.0,
+      28.9,
+      2.2
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_loop_3",
+     "pos": [
+      -248.59,
+      -13.427,
+      -74.41
+     ],
+     "rot": [
+      0.0,
+      29.9,
+      2.45
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_loop_4",
+     "pos": [
+      -246.21,
+      -13.15,
+      -75.83
+     ],
+     "rot": [
+      0.0,
+      32.0,
+      2.5
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_isle_a",
+     "pos": [
+      -249.37,
+      -14.566,
+      -58.8
+     ],
+     "rot": [
+      0.0,
+      175.6,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_isle_b",
+     "pos": [
+      -248.0,
+      -14.582,
+      -61.45
+     ],
+     "rot": [
+      0.0,
+      356.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_isle_c",
+     "pos": [
+      -240.05,
+      -13.86,
+      -66.3
+     ],
+     "rot": [
+      0.0,
+      82.0,
+      4.83
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_isle_d",
+     "pos": [
+      -240.0,
+      -13.499,
+      -69.3
+     ],
+     "rot": [
+      0.0,
+      86.0,
+      2.66
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_terrace_1",
+     "pos": [
+      -223.116,
+      -11.75,
+      -71.763
+     ],
+     "rot": [
+      0.0,
+      154.16,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_terrace_2",
+     "pos": [
+      -221.19,
+      -11.75,
+      -70.83
+     ],
+     "rot": [
+      0.0,
+      154.16,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_terrace_3",
+     "pos": [
+      -219.264,
+      -11.75,
+      -69.897
+     ],
+     "rot": [
+      0.0,
+      154.16,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_side1_1",
+     "pos": [
+      -228.18,
+      -15.305,
+      -135.46
+     ],
+     "rot": [
+      0.0,
+      155.4,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_side1_2",
+     "pos": [
+      -225.57,
+      -15.309,
+      -136.2
+     ],
+     "rot": [
+      0.0,
+      244.3,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_side1_3",
+     "pos": [
+      -226.37,
+      -15.327,
+      -138.75
+     ],
+     "rot": [
+      0.0,
+      333.2,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_side2_1",
+     "pos": [
+      -213.37,
+      -13.332,
+      -162.4
+     ],
+     "rot": [
+      0.0,
+      318.1,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_side2_2",
+     "pos": [
+      -211.54,
+      -13.479,
+      -159.77
+     ],
+     "rot": [
+      0.0,
+      290.9,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_side2_3",
+     "pos": [
+      -211.71,
+      -13.742,
+      -155.86
+     ],
+     "rot": [
+      0.0,
+      247.2,
+      -0.66
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_side2_4",
+     "pos": [
+      -216.62,
+      -14.354,
+      -148.65
+     ],
+     "rot": [
+      0.0,
+      238.6,
+      -0.84
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_side2_5",
+     "pos": [
+      -214.9,
+      -14.142,
+      -151.06
+     ],
+     "rot": [
+      0.0,
+      238.3,
+      -0.76
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_square",
+     "pos": [
+      -207.1,
+      -12.505,
+      -175.95
+     ],
+     "rot": [
+      0.0,
+      180.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_landing_1_a",
+     "pos": [
+      -198.6,
+      -8.558,
+      -203.95
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_landing_1_b",
+     "pos": [
+      -201.171,
+      -8.558,
+      -202.582
+     ],
+     "rot": [
+      0.0,
+      82.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_landing_2_a",
+     "pos": [
+      -189.5,
+      -4.888,
+      -179.15
+     ],
+     "rot": [
+      0.0,
+      180.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_landing_2_b",
+     "pos": [
+      -192.2,
+      -4.888,
+      -180.8
+     ],
+     "rot": [
+      0.0,
+      105.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_landing_3_a",
+     "pos": [
+      -185.0,
+      -1.898,
+      -199.35
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bench.fbx",
+     "name": "Link_bench_landing_3_b",
+     "pos": [
+      -187.35,
+      -1.898,
+      -197.6
+     ],
+     "rot": [
+      0.0,
+      84.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_benchwall.fbx",
+     "name": "Link_benchwall",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Small",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_lampbase.fbx",
+     "name": "Link_lamp_3_02_base",
+     "pos": [
+      -181.65,
+      -15.999,
+      -14.34
+     ],
+     "rot": [
+      0.0,
+      151.3,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lampbase.fbx",
+     "name": "Link_lamp_1_04_base",
+     "pos": [
+      -190.1,
+      -15.929,
+      -18.67
+     ],
+     "rot": [
+      0.0,
+      151.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lampbase.fbx",
+     "name": "Link_lamp_1_05_base",
+     "pos": [
+      -194.3,
+      -15.742,
+      -28.63
+     ],
+     "rot": [
+      0.0,
+      107.8,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_01",
+     "pos": [
+      -188.83,
+      -15.542,
+      -36.69
+     ],
+     "rot": [
+      0.0,
+      332.4,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_02",
+     "pos": [
+      -178.36,
+      -15.633,
+      -31.41
+     ],
+     "rot": [
+      0.0,
+      303.7,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_03",
+     "pos": [
+      -174.09,
+      -15.793,
+      -23.06
+     ],
+     "rot": [
+      0.0,
+      292.4,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_04",
+     "pos": [
+      -120.9,
+      -16.239,
+      16.75
+     ],
+     "rot": [
+      0.0,
+      171.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_05",
+     "pos": [
+      -244.6,
+      -12.981,
+      -76.87
+     ],
+     "rot": [
+      0.0,
+      33.9,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_06",
+     "pos": [
+      -246.65,
+      -14.602,
+      -58.58
+     ],
+     "rot": [
+      0.0,
+      175.8,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_07",
+     "pos": [
+      -212.87,
+      -11.749,
+      -70.91
+     ],
+     "rot": [
+      0.0,
+      331.2,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_08",
+     "pos": [
+      -226.53,
+      -15.307,
+      -135.21
+     ],
+     "rot": [
+      0.0,
+      110.3,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_09",
+     "pos": [
+      -211.14,
+      -13.622,
+      -157.79
+     ],
+     "rot": [
+      0.0,
+      266.3,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_steel.fbx",
+     "name": "Link_bin_steel_10",
+     "pos": [
+      -204.55,
+      -12.502,
+      -175.9
+     ],
+     "rot": [
+      0.0,
+      180.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_signpost_stairs.fbx",
+     "name": "Link_signpost_stairs_01",
+     "pos": [
+      -208.6,
+      -12.528,
+      -175.1
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_infopost.fbx",
+     "name": "Link_infopost_01",
+     "pos": [
+      -242.08,
+      -14.406,
+      -63.541
+     ],
+     "rot": [
+      0.0,
+      4.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_signpost_yard.fbx",
+     "name": "Link_signpost_yard_01",
+     "pos": [
+      -83.32,
+      -16.24,
+      22.59
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bollard.fbx",
+     "name": "Link_bollard_01",
+     "pos": [
+      -161.95,
+      -16.004,
+      -9.62
+     ],
+     "rot": [
+      0.0,
+      239.3,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bollard.fbx",
+     "name": "Link_bollard_02",
+     "pos": [
+      -162.69,
+      -16.026,
+      -8.38
+     ],
+     "rot": [
+      0.0,
+      239.3,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_dark.fbx",
+     "name": "Link_bin_dark_01",
+     "pos": [
+      -198.1,
+      -15.488,
+      -45.35
+     ],
+     "rot": [
+      0.0,
+      334.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_dark.fbx",
+     "name": "Link_bin_dark_02",
+     "pos": [
+      -196.35,
+      -8.557,
+      -203.6
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_dark.fbx",
+     "name": "Link_bin_dark_03",
+     "pos": [
+      -187.3,
+      -4.887,
+      -179.45
+     ],
+     "rot": [
+      0.0,
+      180.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_bin_dark.fbx",
+     "name": "Link_bin_dark_04",
+     "pos": [
+      -183.0,
+      -1.897,
+      -199.1
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_boulder.fbx",
+     "name": "Link_boulder_01",
+     "pos": [
+      -174.0,
+      1.72,
+      -181.25
+     ],
+     "rot": [
+      0.0,
+      238.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_plate_closed.fbx",
+     "name": "Link_plate_closed_01",
+     "pos": [
+      -216.235,
+      -15.49,
+      -194.9
+     ],
+     "rot": [
+      0.0,
+      92.39,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Rails",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_way_barfence_00.fbx",
+     "name": "Link_barfence_00",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_barfence_01.fbx",
+     "name": "Link_barfence_01",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_rail_drive_1.fbx",
+     "name": "Link_rail_drive_1",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_rail_drive_2.fbx",
+     "name": "Link_rail_drive_2",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_rail_drive_3.fbx",
+     "name": "Link_rail_drive_3",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_rail_drive_4.fbx",
+     "name": "Link_rail_drive_4",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_rail_drive_5.fbx",
+     "name": "Link_rail_drive_5",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_rail_gate.fbx",
+     "name": "Link_rail_gate",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_rail_view_00.fbx",
+     "name": "Link_rail_view_00",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_way_rail_view_01.fbx",
+     "name": "Link_rail_view_01",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Gate",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_gate_pillar.fbx",
+     "name": "Link_gate_pillar_01",
+     "pos": [
+      -172.13,
+      -15.905,
+      -9.62
+     ],
+     "rot": [
+      0.0,
+      337.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_gate_pillar.fbx",
+     "name": "Link_gate_pillar_02",
+     "pos": [
+      -173.67,
+      -15.867,
+      -10.28
+     ],
+     "rot": [
+      0.0,
+      337.0,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_gate_leaf.fbx",
+     "name": "Link_gate_leaf_01",
+     "pos": [
+      -172.397,
+      -15.887,
+      -9.734
+     ],
+     "rot": [
+      0.0,
+      107.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Cart",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_cart.fbx",
+     "name": "Link_cart_01",
+     "pos": [
+      -175.05,
+      -15.962,
+      -13.55
+     ],
+     "rot": [
+      -0.92,
+      150.0,
+      0.43
+     ],
+     "probe_above": 0.6
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Flush",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_01",
+     "pos": [
+      -231.69,
+      -15.344,
+      -138.93
+     ],
+     "rot": [
+      0.55,
+      154.4,
+      0.69
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_02",
+     "pos": [
+      -221.17,
+      -13.769,
+      -160.33
+     ],
+     "rot": [
+      -5.12,
+      148.4,
+      0.69
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_03",
+     "pos": [
+      -120.48,
+      -16.24,
+      9.07
+     ],
+     "rot": [
+      0.0,
+      249.5,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_04",
+     "pos": [
+      -121.68,
+      -16.235,
+      5.97
+     ],
+     "rot": [
+      -0.17,
+      249.9,
+      -0.14
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_05",
+     "pos": [
+      -100.03,
+      -16.24,
+      15.75
+     ],
+     "rot": [
+      0.0,
+      243.2,
+      0.0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_06",
+     "pos": [
+      -79.7,
+      -16.264,
+      30.75
+     ],
+     "rot": [
+      -1.07,
+      233.3,
+      0.05
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_07",
+     "pos": [
+      -197.84,
+      -15.533,
+      -40.34
+     ],
+     "rot": [
+      -0.11,
+      226.9,
+      -0.69
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_08",
+     "pos": [
+      -250.2,
+      -14.561,
+      -59.9
+     ],
+     "rot": [
+      -0.09,
+      201.1,
+      0.76
+     ]
+    },
+    {
+     "asset": "Models/Link/link_grate.fbx",
+     "name": "Link_grate_01",
+     "pos": [
+      -229.47,
+      -15.348,
+      -137.65
+     ],
+     "rot": [
+      0.62,
+      154.5,
+      -0.66
+     ]
+    },
+    {
+     "asset": "Models/Link/link_grate.fbx",
+     "name": "Link_grate_02",
+     "pos": [
+      -133.6,
+      -16.231,
+      5.58
+     ],
+     "rot": [
+      -0.34,
+      250.4,
+      -0.86
+     ]
+    },
+    {
+     "asset": "Models/Link/link_grate.fbx",
+     "name": "Link_grate_03",
+     "pos": [
+      -173.25,
+      -15.96,
+      -13.26
+     ],
+     "rot": [
+      -0.52,
+      233.5,
+      -0.86
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid_green.fbx",
+     "name": "Link_lid_green_01",
+     "pos": [
+      -235.21,
+      -11.721,
+      -95.05
+     ],
+     "rot": [
+      5.85,
+      0.0,
+      23.74
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid_green.fbx",
+     "name": "Link_lid_green_02",
+     "pos": [
+      -234.79,
+      -13.709,
+      -122.06
+     ],
+     "rot": [
+      -13.58,
+      0.0,
+      29.06
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid_green.fbx",
+     "name": "Link_lid_green_03",
+     "pos": [
+      -233.0,
+      -11.754,
+      -85.41
+     ],
+     "rot": [
+      12.11,
+      0.0,
+      18.22
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid_green.fbx",
+     "name": "Link_lid_green_04",
+     "pos": [
+      -235.34,
+      -15.578,
+      -140.68
+     ],
+     "rot": [
+      -7.37,
+      0.0,
+      13.91
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid_green.fbx",
+     "name": "Link_lid_green_05",
+     "pos": [
+      -233.11,
+      -15.476,
+      -146.98
+     ],
+     "rot": [
+      -1.55,
+      0.0,
+      8.1
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_09",
+     "pos": [
+      -80.25,
+      -16.246,
+      29.3
+     ],
+     "rot": [
+      0.53,
+      26.0,
+      -0.28
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_10",
+     "pos": [
+      -81.1,
+      -16.24,
+      27.45
+     ],
+     "rot": [
+      0.01,
+      43.0,
+      -0.01
+     ]
+    },
+    {
+     "asset": "Models/Link/link_lid.fbx",
+     "name": "Link_lid_11",
+     "pos": [
+      -80.4,
+      -16.24,
+      26.5
+     ],
+     "rot": [
+      0.0,
+      60.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Canopy",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_canopy.fbx",
+     "name": "Link_canopy_01",
+     "pos": [
+      -222.9,
+      -11.75,
+      -77.05
+     ],
+     "rot": [
+      0.0,
+      331.2,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Pavilion",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.5,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Link/link_pavilion.fbx",
+     "name": "Link_pavilion_01",
+     "pos": [
+      -201.53,
+      -15.5,
+      -48.1
+     ],
+     "rot": [
+      0.0,
+      334.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Turf",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmap_scale": 0.3,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_pavilion_turf.fbx",
+     "name": "Link_pavilion_turf_01",
+     "pos": [
+      -201.53,
+      -15.5,
+      -48.1
+     ],
+     "rot": [
+      0.0,
+      334.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Props_Link_Cars",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "batching": false,
+   "items": [
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_Link_01",
+     "pos": [
+      -95.24,
+      -16.24,
+      23.84
+     ],
+     "rot": [
+      0.0,
+      119.4,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Navy",
+      "M_Props_Car2Plate=M_Props_Car2Plate_49"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_Link_02",
+     "pos": [
+      -98.48,
+      -16.24,
+      23.01
+     ],
+     "rot": [
+      0.0,
+      126.8,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_50"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_Link_03",
+     "pos": [
+      -100.9,
+      -16.24,
+      21.57
+     ],
+     "rot": [
+      0.0,
+      127.9,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Silver",
+      "M_Props_Car2Plate=M_Props_Car2Plate_61"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_Link_04",
+     "pos": [
+      -103.45,
+      -16.24,
+      20.37
+     ],
+     "rot": [
+      0.0,
+      131.4,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Graphite",
+      "M_Props_Car2Plate=M_Props_Car2Plate_62"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv2.fbx",
+     "name": "Car_Link_05",
+     "pos": [
+      -105.95,
+      -16.24,
+      19.06
+     ],
+     "rot": [
+      0.0,
+      130.7,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_63"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_Link_06",
+     "pos": [
+      -110.0,
+      -16.24,
+      16.93
+     ],
+     "rot": [
+      0.0,
+      128.9,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Red",
+      "M_Props_Car2Plate=M_Props_Car2Plate_64"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv2.fbx",
+     "name": "Car_Link_07",
+     "pos": [
+      -112.36,
+      -16.24,
+      15.47
+     ],
+     "rot": [
+      0.0,
+      131.9,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Black",
+      "M_Props_Car2Plate=M_Props_Car2Plate_65"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv2.fbx",
+     "name": "Car_Link_08",
+     "pos": [
+      -83.0,
+      -16.24,
+      20.25
+     ],
+     "rot": [
+      0.0,
+      237.0,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Black",
+      "M_Props_Car2Plate=M_Props_Car2Plate_66"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_Link_09",
+     "pos": [
+      -88.44,
+      -16.24,
+      16.78
+     ],
+     "rot": [
+      0.0,
+      146.0,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Beige",
+      "M_Props_Car2Plate=M_Props_Car2Plate_67"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_Link_10",
+     "pos": [
+      -91.1,
+      -16.24,
+      15.36
+     ],
+     "rot": [
+      0.0,
+      150.0,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Silver",
+      "M_Props_Car2Plate=M_Props_Car2Plate_68"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv2.fbx",
+     "name": "Car_Link_11",
+     "pos": [
+      -96.63,
+      -16.24,
+      12.27
+     ],
+     "rot": [
+      0.0,
+      151.0,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Blue",
+      "M_Props_Car2Plate=M_Props_Car2Plate_69"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_Link_12",
+     "pos": [
+      -82.25,
+      -16.247,
+      31.3
+     ],
+     "rot": [
+      0.29,
+      47.0,
+      -0.12
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Wine",
+      "M_Props_Car2Plate=M_Props_Car2Plate_70"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_sedan.fbx",
+     "name": "Car_Link_13",
+     "pos": [
+      -81.5,
+      -16.24,
+      18.0
+     ],
+     "rot": [
+      0.0,
+      239.0,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_Silver",
+      "M_Props_Car2Plate=M_Props_Car2Plate_71"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_hatch.fbx",
+     "name": "Car_Link_14",
+     "pos": [
+      -88.0,
+      -16.24,
+      27.5
+     ],
+     "rot": [
+      0.0,
+      72.0,
+      0.0
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_72"
+     ]
+    },
+    {
+     "asset": "Models/Props/props_car2_suv.fbx",
+     "name": "Car_Link_15",
+     "pos": [
+      -116.3,
+      -16.206,
+      3.12
+     ],
+     "rot": [
+      -0.53,
+      341.0,
+      -0.11
+     ],
+     "materials": [
+      "M_Props_Car2Paint=M_Props_Car2Paint_White",
+      "M_Props_Car2Plate=M_Props_Car2Plate_73"
+     ]
+    }
+   ]
+  }
+ ]
+}

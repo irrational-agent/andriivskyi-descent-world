@@ -1,0 +1,1350 @@
+{
+ "groups": [
+  {
+   "name": "Ground_Alley",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmapped": true,
+   "lightmap_scale": 0.6,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_ground_a.fbx",
+     "name": "AlleyGround_A",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_b.fbx",
+     "name": "AlleyGround_B",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_c.fbx",
+     "name": "AlleyGround_C",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_d.fbx",
+     "name": "AlleyGround_D",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_e.fbx",
+     "name": "AlleyGround_E",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_f.fbx",
+     "name": "AlleyGround_F",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_g.fbx",
+     "name": "AlleyGround_G",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_AlleyDeck",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": true,
+   "lightmap_scale": 0.8,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_ground_c_deck.fbx",
+     "name": "AlleyGround_C_deck",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_d_deck.fbx",
+     "name": "AlleyGround_D_deck",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_e_deck.fbx",
+     "name": "AlleyGround_E_deck",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_f_deck.fbx",
+     "name": "AlleyGround_F_deck",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_g_deck.fbx",
+     "name": "AlleyGround_G_deck",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_AlleyBank",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "snap",
+   "lightmapped": true,
+   "lightmap_scale": 0.2,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_ground_a_bank.fbx",
+     "name": "AlleyGround_A_bank",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_b_bank.fbx",
+     "name": "AlleyGround_B_bank",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_c_bank.fbx",
+     "name": "AlleyGround_C_bank",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_d_bank.fbx",
+     "name": "AlleyGround_D_bank",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_e_bank.fbx",
+     "name": "AlleyGround_E_bank",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_f_bank.fbx",
+     "name": "AlleyGround_F_bank",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_g_bank.fbx",
+     "name": "AlleyGround_G_bank",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_Alley",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": true,
+   "lightmap_scale": 0.4,
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_ground_a_decals.fbx",
+     "name": "AlleyGround_A_decals",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_b_decals.fbx",
+     "name": "AlleyGround_B_decals",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_c_decals.fbx",
+     "name": "AlleyGround_C_decals",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_d_decals.fbx",
+     "name": "AlleyGround_D_decals",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_e_decals.fbx",
+     "name": "AlleyGround_E_decals",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_f_decals.fbx",
+     "name": "AlleyGround_F_decals",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_ground_g_decals.fbx",
+     "name": "AlleyGround_G_decals",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundWeeds_Alley",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": true,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_01",
+     "pos": [
+      -27.253,
+      0.0,
+      43.926
+     ],
+     "rot": [
+      0,
+      104.3,
+      0
+     ],
+     "scale": [
+      0.283
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_02",
+     "pos": [
+      -23.346,
+      0.0,
+      44.643
+     ],
+     "rot": [
+      0,
+      330.3,
+      0
+     ],
+     "scale": [
+      0.2
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_03",
+     "pos": [
+      -18.528,
+      0.0,
+      44.531
+     ],
+     "rot": [
+      0,
+      230.6,
+      0
+     ],
+     "scale": [
+      0.27
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_04",
+     "pos": [
+      -10.243,
+      0.0,
+      43.396
+     ],
+     "rot": [
+      0,
+      50.4,
+      0
+     ],
+     "scale": [
+      0.287
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_05",
+     "pos": [
+      -6.434,
+      0.0,
+      42.61
+     ],
+     "rot": [
+      0,
+      119.2,
+      0
+     ],
+     "scale": [
+      0.18
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_06",
+     "pos": [
+      2.64,
+      0.0,
+      43.939
+     ],
+     "rot": [
+      0,
+      29.5,
+      0
+     ],
+     "scale": [
+      0.31
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_07",
+     "pos": [
+      10.332,
+      0.0,
+      46.323
+     ],
+     "rot": [
+      0,
+      245.7,
+      0
+     ],
+     "scale": [
+      0.225
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_08",
+     "pos": [
+      18.182,
+      0.0,
+      47.754
+     ],
+     "rot": [
+      0,
+      134.0,
+      0
+     ],
+     "scale": [
+      0.168
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_09",
+     "pos": [
+      24.27,
+      0.0,
+      43.952
+     ],
+     "rot": [
+      0,
+      134.9,
+      0
+     ],
+     "scale": [
+      0.284
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_10",
+     "pos": [
+      27.592,
+      0.0,
+      36.79
+     ],
+     "rot": [
+      0,
+      344.7,
+      0
+     ],
+     "scale": [
+      0.244
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_11",
+     "pos": [
+      30.031,
+      0.0,
+      29.285
+     ],
+     "rot": [
+      0,
+      69.4,
+      0
+     ],
+     "scale": [
+      0.257
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_12",
+     "pos": [
+      33.838,
+      0.0,
+      17.428
+     ],
+     "rot": [
+      0,
+      90.1,
+      0
+     ],
+     "scale": [
+      0.209
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_13",
+     "pos": [
+      39.681,
+      0.0,
+      7.54
+     ],
+     "rot": [
+      0,
+      327.3,
+      0
+     ],
+     "scale": [
+      0.253
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_14",
+     "pos": [
+      46.022,
+      0.0,
+      -3.695
+     ],
+     "rot": [
+      0,
+      6.9,
+      0
+     ],
+     "scale": [
+      0.279
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_15",
+     "pos": [
+      52.09,
+      0.0,
+      -11.546
+     ],
+     "rot": [
+      0,
+      111.5,
+      0
+     ],
+     "scale": [
+      0.172
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_16",
+     "pos": [
+      67.06,
+      0.0,
+      -16.879
+     ],
+     "rot": [
+      0,
+      223.6,
+      0
+     ],
+     "scale": [
+      0.244
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_17",
+     "pos": [
+      74.378,
+      0.0,
+      -17.114
+     ],
+     "rot": [
+      0,
+      66.0,
+      0
+     ],
+     "scale": [
+      0.319
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "Weed_Alley_18",
+     "pos": [
+      86.399,
+      0.0,
+      -16.021
+     ],
+     "rot": [
+      0,
+      18.1,
+      0
+     ],
+     "scale": [
+      0.316
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_19",
+     "pos": [
+      97.481,
+      0.0,
+      -16.717
+     ],
+     "rot": [
+      0,
+      291.9,
+      0
+     ],
+     "scale": [
+      0.168
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "Weed_Alley_20",
+     "pos": [
+      107.423,
+      0.0,
+      -18.972
+     ],
+     "rot": [
+      0,
+      302.0,
+      0
+     ],
+     "scale": [
+      0.265
+     ]
+    }
+   ]
+  },
+  {
+   "name": "VegSward_AlleyBed",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": true,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_01",
+     "pos": [
+      -33.938,
+      0.0,
+      56.528
+     ],
+     "rot": [
+      0,
+      324.7,
+      0
+     ],
+     "scale": [
+      0.457
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Grass_AlleyBed_02",
+     "pos": [
+      -34.332,
+      0.0,
+      56.933
+     ],
+     "rot": [
+      0,
+      138.1,
+      0
+     ],
+     "scale": [
+      0.526
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "Grass_AlleyBed_03",
+     "pos": [
+      -33.835,
+      0.0,
+      54.525
+     ],
+     "rot": [
+      0,
+      158.2,
+      0
+     ],
+     "scale": [
+      0.411
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_04",
+     "pos": [
+      -34.159,
+      0.0,
+      54.973
+     ],
+     "rot": [
+      0,
+      92.7,
+      0
+     ],
+     "scale": [
+      0.518
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "Grass_AlleyBed_05",
+     "pos": [
+      -33.238,
+      0.0,
+      56.371
+     ],
+     "rot": [
+      0,
+      155.7,
+      0
+     ],
+     "scale": [
+      0.436
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Grass_AlleyBed_06",
+     "pos": [
+      -32.942,
+      0.0,
+      56.155
+     ],
+     "rot": [
+      0,
+      263.6,
+      0
+     ],
+     "scale": [
+      0.405
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_07",
+     "pos": [
+      -34.561,
+      0.0,
+      54.345
+     ],
+     "rot": [
+      0,
+      19.3,
+      0
+     ],
+     "scale": [
+      0.444
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_08",
+     "pos": [
+      -34.939,
+      0.0,
+      54.891
+     ],
+     "rot": [
+      0,
+      156.6,
+      0
+     ],
+     "scale": [
+      0.539
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "Grass_AlleyBed_09",
+     "pos": [
+      -34.448,
+      0.0,
+      55.901
+     ],
+     "rot": [
+      0,
+      240.4,
+      0
+     ],
+     "scale": [
+      0.461
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Grass_AlleyBed_10",
+     "pos": [
+      -35.227,
+      0.0,
+      55.66
+     ],
+     "rot": [
+      0,
+      82.9,
+      0
+     ],
+     "scale": [
+      0.397
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Grass_AlleyBed_11",
+     "pos": [
+      -33.549,
+      0.0,
+      55.432
+     ],
+     "rot": [
+      0,
+      153.2,
+      0
+     ],
+     "scale": [
+      0.529
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Grass_AlleyBed_12",
+     "pos": [
+      -33.265,
+      0.0,
+      54.876
+     ],
+     "rot": [
+      0,
+      115.9,
+      0
+     ],
+     "scale": [
+      0.408
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "Grass_AlleyBed_13",
+     "pos": [
+      -33.557,
+      0.0,
+      55.735
+     ],
+     "rot": [
+      0,
+      355.2,
+      0
+     ],
+     "scale": [
+      0.521
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "Grass_AlleyBed_14",
+     "pos": [
+      -35.206,
+      0.0,
+      56.311
+     ],
+     "rot": [
+      0,
+      219.3,
+      0
+     ],
+     "scale": [
+      0.464
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_15",
+     "pos": [
+      -32.77,
+      0.0,
+      55.295
+     ],
+     "rot": [
+      0,
+      79.4,
+      0
+     ],
+     "scale": [
+      0.453
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Grass_AlleyBed_16",
+     "pos": [
+      -34.225,
+      0.0,
+      54.624
+     ],
+     "rot": [
+      0,
+      29.9,
+      0
+     ],
+     "scale": [
+      0.514
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_17",
+     "pos": [
+      -33.078,
+      0.0,
+      55.146
+     ],
+     "rot": [
+      0,
+      99.7,
+      0
+     ],
+     "scale": [
+      0.559
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "Grass_AlleyBed_18",
+     "pos": [
+      -33.673,
+      0.0,
+      56.241
+     ],
+     "rot": [
+      0,
+      81.2,
+      0
+     ],
+     "scale": [
+      0.474
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_19",
+     "pos": [
+      -33.284,
+      0.0,
+      55.551
+     ],
+     "rot": [
+      0,
+      177.4,
+      0
+     ],
+     "scale": [
+      0.404
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_20",
+     "pos": [
+      -35.279,
+      0.0,
+      56.033
+     ],
+     "rot": [
+      0,
+      198.9,
+      0
+     ],
+     "scale": [
+      0.48
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Grass_AlleyBed_21",
+     "pos": [
+      -32.948,
+      0.0,
+      54.741
+     ],
+     "rot": [
+      0,
+      10.7,
+      0
+     ],
+     "scale": [
+      0.498
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_22",
+     "pos": [
+      -34.943,
+      0.0,
+      54.553
+     ],
+     "rot": [
+      0,
+      148.0,
+      0
+     ],
+     "scale": [
+      0.575
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Grass_AlleyBed_23",
+     "pos": [
+      -32.701,
+      0.0,
+      55.974
+     ],
+     "rot": [
+      0,
+      77.1,
+      0
+     ],
+     "scale": [
+      0.46
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Grass_AlleyBed_24",
+     "pos": [
+      -34.993,
+      0.0,
+      55.975
+     ],
+     "rot": [
+      0,
+      65.7,
+      0
+     ],
+     "scale": [
+      0.475
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Grass_AlleyBed_25",
+     "pos": [
+      -34.571,
+      0.0,
+      55.626
+     ],
+     "rot": [
+      0,
+      19.6,
+      0
+     ],
+     "scale": [
+      0.545
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Grass_AlleyBed_26",
+     "pos": [
+      -33.818,
+      0.0,
+      54.939
+     ],
+     "rot": [
+      0,
+      330.6,
+      0
+     ],
+     "scale": [
+      0.496
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "Grass_AlleyBed_27",
+     "pos": [
+      -34.551,
+      0.0,
+      55.166
+     ],
+     "rot": [
+      0,
+      53.5,
+      0
+     ],
+     "scale": [
+      0.511
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Grass_AlleyBed_28",
+     "pos": [
+      -32.998,
+      0.0,
+      55.79
+     ],
+     "rot": [
+      0,
+      223.9,
+      0
+     ],
+     "scale": [
+      0.491
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_29",
+     "pos": [
+      -34.916,
+      0.0,
+      55.554
+     ],
+     "rot": [
+      0,
+      176.2,
+      0
+     ],
+     "scale": [
+      0.494
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "Grass_AlleyBed_30",
+     "pos": [
+      -33.597,
+      0.0,
+      56.747
+     ],
+     "rot": [
+      0,
+      99.6,
+      0
+     ],
+     "scale": [
+      0.397
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "Grass_AlleyBed_31",
+     "pos": [
+      -34.335,
+      0.0,
+      56.41
+     ],
+     "rot": [
+      0,
+      196.0,
+      0
+     ],
+     "scale": [
+      0.558
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Grass_AlleyBed_32",
+     "pos": [
+      -34.194,
+      0.0,
+      55.986
+     ],
+     "rot": [
+      0,
+      116.4,
+      0
+     ],
+     "scale": [
+      0.383
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "Grass_AlleyBed_33",
+     "pos": [
+      -33.426,
+      0.0,
+      54.468
+     ],
+     "rot": [
+      0,
+      322.7,
+      0
+     ],
+     "scale": [
+      0.563
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "Grass_AlleyBed_34",
+     "pos": [
+      -35.222,
+      0.0,
+      55.369
+     ],
+     "rot": [
+      0,
+      206.1,
+      0
+     ],
+     "scale": [
+      0.412
+     ]
+    }
+   ]
+  }
+ ]
+}

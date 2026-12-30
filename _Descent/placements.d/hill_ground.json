@@ -1,0 +1,221 @@
+{
+ "groups": [
+  {
+   "name": "Ground_Hill_Paving",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.4,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Hill/hill_ground_paving_e.fbx",
+     "name": "hill_ground_paving_e",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Hill/hill_ground_paving_w.fbx",
+     "name": "hill_ground_paving_w",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Hill_Lawn",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.2,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Hill/hill_ground_lawn_e.fbx",
+     "name": "hill_ground_lawn_e",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Hill/hill_ground_lawn_w.fbx",
+     "name": "hill_ground_lawn_w",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Hill_Slope",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.08,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Hill/hill_ground_slope.fbx",
+     "name": "hill_ground_slope",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Hill_Lane",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.2,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Hill/hill_ground_lane.fbx",
+     "name": "hill_ground_lane",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundWalls_Hill",
+   "static": true,
+   "collider": "mesh",
+   "lightmap_scale": 0.4,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Hill/hill_ground_walls.fbx",
+     "name": "hill_ground_walls",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_Hill",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.2,
+   "lightmapped": true,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Hill/hill_ground_edge_e.fbx",
+     "name": "hill_ground_edge_e",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Hill/hill_ground_edge_w.fbx",
+     "name": "hill_ground_edge_w",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundLimits_Hill",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Hill/hill_ground_limit.fbx",
+     "name": "hill_ground_limit",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

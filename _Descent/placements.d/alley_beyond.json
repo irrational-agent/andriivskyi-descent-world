@@ -1,0 +1,445 @@
+{
+ "groups": [
+  {
+   "name": "Ground_AlleyBeyond",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "keep",
+   "lightmapped": true,
+   "lightmap_scale": 0.3,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_beyond_ground.fbx",
+     "name": "AlleyBeyondGround",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alley_WallBeyond",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": true,
+   "lightmap_scale": 0.8,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_beyond_wall.fbx",
+     "name": "AlleyBeyondWall",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alley_RailBeyond",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": false,
+   "lightmap_scale": 0.5,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_beyond_rail.fbx",
+     "name": "AlleyBeyondRail",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alley_CanopiesBeyond",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": false,
+   "lightmap_scale": 0.5,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_beyond_canopy_1.fbx",
+     "name": "AlleyBeyondCanopy1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_beyond_canopy_2.fbx",
+     "name": "AlleyBeyondCanopy2",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alley_CanopyRoofsBeyond",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": true,
+   "lightmap_scale": 0.3,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_beyond_canopy_1_roof.fbx",
+     "name": "AlleyBeyondCanopy1Roof",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_beyond_canopy_2_roof.fbx",
+     "name": "AlleyBeyondCanopy2Roof",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alley_CanopyMeshBeyond",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": false,
+   "lightmap_scale": 0.5,
+   "cast_shadows": false,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_beyond_canopy_1_mesh.fbx",
+     "name": "AlleyBeyondCanopy1Mesh",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_beyond_canopy_2_mesh.fbx",
+     "name": "AlleyBeyondCanopy2Mesh",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alley_ArtBeyond",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": false,
+   "lightmap_scale": 0.3,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_beyond_canopy_1_art.fbx",
+     "name": "AlleyBeyondCanopy1Art",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_beyond_canopy_2_art.fbx",
+     "name": "AlleyBeyondCanopy2Art",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Alley/alley_beyond_pictures.fbx",
+     "name": "AlleyBeyondPictures",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alley_YardWall",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": true,
+   "lightmap_scale": 0.8,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_beyond_yardwall.fbx",
+     "name": "AlleyBeyondYardwall",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alley_YardFence",
+   "static": true,
+   "snap_to_ground": false,
+   "collider": "none",
+   "lightmapped": false,
+   "lightmap_scale": 0.5,
+   "cast_shadows": true,
+   "items": [
+    {
+     "asset": "Models/Alley/alley_beyond_yardfence.fbx",
+     "name": "AlleyBeyondYardfence",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "VegShrubs_AlleyBeyond",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": true,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_shrub_mass_a.fbx",
+     "name": "trees_shrub_mass_a_beyond_01",
+     "pos": [
+      145.49,
+      -0.05,
+      -45.16
+     ],
+     "rot": [
+      0,
+      30,
+      0
+     ],
+     "scale": [
+      1.05
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_shrub_bank.fbx",
+     "name": "trees_shrub_bank_beyond_02",
+     "pos": [
+      147.57,
+      -0.05,
+      -43.4
+     ],
+     "rot": [
+      0,
+      140,
+      0
+     ],
+     "scale": [
+      1.25
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_shrub_mass_b.fbx",
+     "name": "trees_shrub_mass_b_beyond_03",
+     "pos": [
+      148.65,
+      -0.05,
+      -41.4
+     ],
+     "rot": [
+      0,
+      250,
+      0
+     ],
+     "scale": [
+      1.0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_shrub_syringa.fbx",
+     "name": "trees_shrub_syringa_beyond_04",
+     "pos": [
+      151.03,
+      -0.05,
+      -40.63
+     ],
+     "rot": [
+      0,
+      80,
+      0
+     ],
+     "scale": [
+      1.15
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_shrub_spiraea.fbx",
+     "name": "trees_shrub_spiraea_beyond_05",
+     "pos": [
+      145.28,
+      -0.05,
+      -42.62
+     ],
+     "rot": [
+      0,
+      200,
+      0
+     ],
+     "scale": [
+      0.9
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_shrub_spiraea.fbx",
+     "name": "trees_shrub_spiraea_beyond_06",
+     "pos": [
+      124.5,
+      -0.05,
+      -29.51
+     ],
+     "rot": [
+      0,
+      20,
+      0
+     ],
+     "scale": [
+      0.75
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_shrub_bank.fbx",
+     "name": "trees_shrub_bank_beyond_07",
+     "pos": [
+      126.85,
+      -0.05,
+      -32.84
+     ],
+     "rot": [
+      0,
+      110,
+      0
+     ],
+     "scale": [
+      0.7
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_shrub_spiraea.fbx",
+     "name": "trees_shrub_spiraea_beyond_08",
+     "pos": [
+      130.46,
+      -0.05,
+      -35.58
+     ],
+     "rot": [
+      0,
+      300,
+      0
+     ],
+     "scale": [
+      0.85
+     ]
+    }
+   ]
+  }
+ ]
+}

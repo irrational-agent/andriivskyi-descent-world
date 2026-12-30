@@ -1,0 +1,11 @@
+{
+ "materials": [
+  {"name": "M_Link_PavPanel", "shader": "standard", "color": "#FFFFFF", "albedo": "link/pavilion_panel_albedo.png", "normal": "link/pavilion_panel_normal.png", "ms": "link/pavilion_panel_ms.png", "smoothness": 1.0, "metallic": 0, "tile_m": 2.4},
+  {"name": "M_Link_PavConcrete", "shader": "standard", "color": "#FFFFFF", "albedo": "link/pavilion_concrete_albedo.png", "normal": "link/pavilion_concrete_normal.png", "ms": "link/pavilion_concrete_ms.png", "smoothness": 1.0, "metallic": 0, "tile_m": 3.0},
+  {"name": "M_Link_PavTurf", "shader": "standard", "color": "#FFFFFF", "albedo": "link/pavilion_turf_albedo.png", "normal": "link/pavilion_turf_normal.png", "smoothness": 0.05, "metallic": 0, "tile_m": 2.4, "macro_m": 5.0, "macro_strength": 0.35},
+  {"name": "M_Link_PavAtlas", "shader": "standard", "color": "#FFFFFF", "albedo": "link/pavilion_atlas_albedo.png", "normal": "link/pavilion_atlas_normal.png", "ms": "link/pavilion_atlas_ms.png", "smoothness": 1.0, "metallic": 0, "tile_m": 0},
+  {"name": "M_Link_PavCloth", "shader": "standard", "color": "#A8322A", "albedo": "props/props_canvas_albedo.png", "normal": "props/props_canvas_normal.png", "smoothness": 0.08, "metallic": 0, "tile_m": 0.5},
+  {"name": "M_Link_PavWood", "shader": "standard", "color": "#FFFFFF", "albedo": "link/pavilion_slats_albedo.png", "normal": "link/pavilion_slats_normal.png", "ms": "link/pavilion_slats_ms.png", "smoothness": 1.0, "metallic": 0, "tile_m": 1.2, "grain": "u"},
+  {"name": "M_Link_PavBlades", "render_queue": 2463, "shader": "foliage", "color": "#FFFFFF", "color_gain": [0.80, 1.05, 0.62], "albedo": "trees/lawnblades_dry_albedo_a.png", "cutoff": 0.45, "wind": 0.12, "translucency": 0.3, "smoothness": 0.08, "metallic": 0, "tile_m": 0, "instancing": true, "crown_radius": 0.3, "inner_occlusion": 0.05, "shade_through": 0.2, "saturation": 1.0, "hue_variation": 0.1, "cluster_variation": 0.1}
+ ]
+}

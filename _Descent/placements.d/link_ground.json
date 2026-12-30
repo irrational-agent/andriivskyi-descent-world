@@ -1,0 +1,294 @@
+{
+ "groups": [
+  {
+   "name": "Ground_Link_Paving",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.4,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_path_s.fbx",
+     "name": "link_ground_path_s",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_path_m.fbx",
+     "name": "link_ground_path_m",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_path_n.fbx",
+     "name": "link_ground_path_n",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_place.fbx",
+     "name": "link_ground_place",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_drive.fbx",
+     "name": "link_ground_drive",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Link_Yard",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.3,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_yard.fbx",
+     "name": "link_ground_yard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Link_LowerYard",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.04,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_lower_yard.fbx",
+     "name": "link_ground_lower_yard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundWalls_Link",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 0.4,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_gabion_low.fbx",
+     "name": "link_ground_gabion_low",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_gabion_up.fbx",
+     "name": "link_ground_gabion_up",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_wall_drive.fbx",
+     "name": "link_ground_wall_drive",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_parapet.fbx",
+     "name": "link_ground_parapet",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_wall_north.fbx",
+     "name": "link_ground_wall_north",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDecals_Link",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0.2,
+   "lightmapped": true,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_edges.fbx",
+     "name": "link_ground_edges",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GroundDrains_Link",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 0,
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Link/link_ground_drain_00.fbx",
+     "name": "link_ground_drain_00",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_drain_01.fbx",
+     "name": "link_ground_drain_01",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Link/link_ground_drain_02.fbx",
+     "name": "link_ground_drain_02",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

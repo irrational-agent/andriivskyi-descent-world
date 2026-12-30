@@ -1,0 +1,120 @@
+{
+ "materials": [
+  {
+   "name": "M_Link_Lawn",
+   "shader": "groundblend",
+   "specular_f0": 0.012,
+   "indirect_tint": [
+    1.3,
+    1.03,
+    0.87
+   ],
+   "color": "#C6E8C6",
+   "color_gain": [
+    1.55,
+    1.41,
+    1.42
+   ],
+   "layer1_albedo": "ground/ground_grass_dry/ground_grass_dry_albedo.png",
+   "layer1_normal": "ground/ground_grass_dry/ground_grass_dry_normal.png",
+   "layer1_height": "ground/ground_grass_dry/ground_grass_dry_height.png",
+   "layer1_tile_m": 1.9,
+   "layer2_albedo": "hill/ground_hillearth_albedo.png",
+   "layer2_normal": "hill/ground_hillearth_normal.png",
+   "layer2_height": "hill/ground_hillearth_height.png",
+   "layer2_tile_m": 2.4,
+   "layer3_albedo": "ground/ground_grass_lush/ground_grass_lush_albedo.png",
+   "layer3_normal": "ground/ground_grass_lush/ground_grass_lush_normal.png",
+   "layer3_height": "ground/ground_grass_lush/ground_grass_lush_height.png",
+   "layer3_tile_m": 1.6,
+   "layer1_smoothness": 0.01,
+   "layer2_smoothness": 0.01,
+   "layer3_smoothness": 0.01,
+   "layer1_normal_scale": 1.0,
+   "layer2_normal_scale": 1.0,
+   "layer3_normal_scale": 1.0,
+   "layer1_height_scale": 0.55,
+   "layer2_height_scale": 0.7,
+   "layer3_height_scale": 0.8,
+   "layer1_ao_strength": 0.25,
+   "layer2_ao_strength": 0.8,
+   "layer3_ao_strength": 0.25,
+   "blend_mask": "link/bank_lawn_blend_mask.png",
+   "blend_rect": [
+    -262.0,
+    -214.0,
+    176.0,
+    196.0
+   ],
+   "blend_soft": 0.16,
+   "macro_m": 17.0,
+   "macro_strength": 0.12,
+   "sward_normal": "sward/sward_relief_normal.png",
+   "sward_mask": "sward/sward_relief_mask.png",
+   "sward_tile_m": 6.0,
+   "sward_axis_deg": 409.5,
+   "sward_params": [
+    0.38,
+    0.34,
+    0.3,
+    0.4
+   ],
+   "tile_m": 1.6,
+   "smoothness": 0.06,
+   "metallic": 0
+  },
+  {
+   "name": "M_Link_Bank",
+   "shader": "groundblend",
+   "specular_f0": 0.012,
+   "indirect_tint": [
+    1.3,
+    1.03,
+    0.87
+   ],
+   "color": "#FFF9EC",
+   "layer1_albedo": "ground/ground_grass_lush/ground_grass_lush_albedo.png",
+   "layer1_normal": "ground/ground_grass_lush/ground_grass_lush_normal.png",
+   "layer1_height": "ground/ground_grass_lush/ground_grass_lush_height.png",
+   "layer1_tile_m": 1.6,
+   "layer2_albedo": "link/bank_litter_albedo.png",
+   "layer2_normal": "ground/ground_litter/ground_litter_normal.png",
+   "layer2_height": "ground/ground_litter/ground_litter_height.png",
+   "layer2_tile_m": 2.2,
+   "layer3_albedo": "ground/ground_south_soil_albedo.png",
+   "layer3_normal": "Lib/soil/soil_normal.png",
+   "layer3_height": "ground/ground_litter/ground_litter_height.png",
+   "layer3_tile_m": 1.4,
+   "layer1_smoothness": 0.06,
+   "layer2_smoothness": 0.05,
+   "layer3_smoothness": 0.05,
+   "layer1_normal_scale": 1.0,
+   "layer2_normal_scale": 1.0,
+   "layer3_normal_scale": 1.0,
+   "layer1_height_scale": 0.55,
+   "layer2_height_scale": 0.65,
+   "layer3_height_scale": 0.4,
+   "layer1_ao_strength": 0.8,
+   "layer2_ao_strength": 0.8,
+   "layer3_ao_strength": 0.8,
+   "blend_mask": "link/bank_wood_blend_mask.png",
+   "blend_rect": [
+    -300.0,
+    -216.0,
+    236.0,
+    272.0
+   ],
+   "blend_soft": 0.25,
+   "macro_m": 11.0,
+   "macro_strength": 0.22,
+   "tile_m": 1.6,
+   "smoothness": 0.06,
+   "metallic": 0,
+   "color_gain": [
+    0.82,
+    1.17,
+    1.3
+   ]
+  }
+ ]
+}

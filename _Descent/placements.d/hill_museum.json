@@ -1,0 +1,8 @@
+{
+ "groups": [
+  {"name": "Bld_HillMuseum_Front", "static": true, "collider": "keep", "lightmap_scale": 0.35, "lightmapped": true, "cast_shadows": true, "snap_to_ground": false, "items": [{"asset": "Models/Hill/hill_museum_front.fbx", "name": "hill_museum_front", "pos": [0, 0, 0], "rot": [0, 0, 0]}]},
+  {"name": "Bld_HillMuseum_West", "static": true, "collider": "none", "lightmap_scale": 0.25, "lightmapped": true, "cast_shadows": true, "snap_to_ground": false, "items": [{"asset": "Models/Hill/hill_museum_west.fbx", "name": "hill_museum_west", "pos": [0, 0, 0], "rot": [0, 0, 0]}]},
+  {"name": "Bld_HillMuseum_Back", "static": true, "collider": "none", "lightmap_scale": 0.2, "lightmapped": true, "cast_shadows": true, "snap_to_ground": false, "items": [{"asset": "Models/Hill/hill_museum_back.fbx", "name": "hill_museum_back", "pos": [0, 0, 0], "rot": [0, 0, 0]}]},
+  {"name": "Bld_HillMuseum_East", "static": true, "collider": "none", "lightmap_scale": 0.25, "lightmapped": true, "cast_shadows": true, "snap_to_ground": false, "items": [{"asset": "Models/Hill/hill_museum_east.fbx", "name": "hill_museum_east", "pos": [0, 0, 0], "rot": [0, 0, 0]}]},
+  {"name": "Bld_HillMuseum_Roof", "static": true, "collider": "none", "lightmap_scale": 0.1, "lightmapped": true, "cast_shadows": true, "snap_to_ground": false, "items": [{"asset": "Models/Hill/hill_museum_roof.fbx", "name": "hill_museum_roof", "pos": [0, 0, 0], "rot": [0, 0, 0]}]}
+ ]}

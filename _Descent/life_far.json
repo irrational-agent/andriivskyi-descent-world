@@ -1,0 +1,56 @@
+{
+ "columns": 512,
+ "rows": 6,
+ "stride": 18,
+ "wheel": [
+  114.1,
+  -55.07374456662829,
+  478.4
+ ],
+ "axis": [
+  0.42261826174069944,
+  0.0,
+  0.9063077870366499
+ ],
+ "wheel_seconds": 170,
+ "meshes": [
+  {
+   "name": "far",
+   "verts": 26466,
+   "tris": 12706,
+   "start": 0
+  },
+  {
+   "name": "wake",
+   "verts": 792,
+   "tris": 720,
+   "start": 2058024
+  }
+ ],
+ "ways": [
+  {
+   "name": "fairway",
+   "length": 7791.1
+  },
+  {
+   "name": "motorboats",
+   "length": 5904.5
+  },
+  {
+   "name": "sails_a",
+   "length": 1700.5
+  },
+  {
+   "name": "sails_b",
+   "length": 1011.2
+  },
+  {
+   "name": "podilskyi",
+   "length": 3368.7
+  },
+  {
+   "name": "havanskyi",
+   "length": 373.7
+  }
+ ]
+}

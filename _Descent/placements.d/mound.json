@@ -1,0 +1,7837 @@
+{
+ "groups": [
+  {
+   "name": "VegSward_Crest",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": true,
+   "snap_to_ground": true,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m014",
+     "pos": [
+      -30.43,
+      -0.083,
+      0.68
+     ],
+     "rot": [
+      6.6,
+      207.9,
+      -9.0
+     ],
+     "scale": [
+      0.686,
+      0.69,
+      0.617
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m045",
+     "pos": [
+      -30.09,
+      -0.093,
+      0.56
+     ],
+     "rot": [
+      -2.1,
+      164.6,
+      -11.0
+     ],
+     "scale": [
+      0.672,
+      0.681,
+      0.671
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m075",
+     "pos": [
+      -30.55,
+      -0.042,
+      0.33
+     ],
+     "rot": [
+      -3.7,
+      23.4,
+      9.1
+     ],
+     "scale": [
+      0.789,
+      0.744,
+      0.842
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m108",
+     "pos": [
+      -29.27,
+      -0.084,
+      1.03
+     ],
+     "rot": [
+      -12.3,
+      82.2,
+      -0.0
+     ],
+     "scale": [
+      0.732,
+      0.77,
+      0.804
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m109",
+     "pos": [
+      -29.9,
+      -0.111,
+      0.8
+     ],
+     "rot": [
+      -10.8,
+      52.2,
+      6.0
+     ],
+     "scale": [
+      0.688,
+      0.662,
+      0.703
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m215",
+     "pos": [
+      -29.9,
+      -0.115,
+      0.51
+     ],
+     "rot": [
+      6.8,
+      316.9,
+      9.1
+     ],
+     "scale": [
+      0.626,
+      0.644,
+      0.646
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m247",
+     "pos": [
+      -27.49,
+      -0.095,
+      -0.18
+     ],
+     "rot": [
+      15.2,
+      259.8,
+      0.9
+     ],
+     "scale": [
+      0.602,
+      0.586,
+      0.642
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m250",
+     "pos": [
+      -29.59,
+      -0.124,
+      -0.23
+     ],
+     "rot": [
+      -2.3,
+      151.4,
+      -10.2
+     ],
+     "scale": [
+      0.631,
+      0.687,
+      0.629
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m272",
+     "pos": [
+      -31.0,
+      -0.12,
+      0.27
+     ],
+     "rot": [
+      -8.3,
+      120.7,
+      -4.6
+     ],
+     "scale": [
+      0.643,
+      0.642,
+      0.598
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m278",
+     "pos": [
+      -30.35,
+      -0.024,
+      -0.84
+     ],
+     "rot": [
+      4.6,
+      259.8,
+      0.2
+     ],
+     "scale": [
+      0.715,
+      0.798,
+      0.718
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m285",
+     "pos": [
+      19.17,
+      -0.041,
+      20.32
+     ],
+     "rot": [
+      18.6,
+      4.6,
+      -15.3
+     ],
+     "scale": [
+      0.749,
+      0.762,
+      0.762
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m288",
+     "pos": [
+      16.62,
+      -0.122,
+      30.97
+     ],
+     "rot": [
+      -11.6,
+      272.5,
+      -13.0
+     ],
+     "scale": [
+      0.653,
+      0.676,
+      0.606
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m289",
+     "pos": [
+      18.83,
+      -0.143,
+      23.72
+     ],
+     "rot": [
+      13.6,
+      93.6,
+      16.1
+     ],
+     "scale": [
+      0.573,
+      0.616,
+      0.614
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m290",
+     "pos": [
+      47.91,
+      -0.096,
+      -17.29
+     ],
+     "rot": [
+      12.0,
+      52.7,
+      -1.3
+     ],
+     "scale": [
+      0.817,
+      0.799,
+      0.799
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m292",
+     "pos": [
+      18.67,
+      -0.013,
+      14.48
+     ],
+     "rot": [
+      -8.3,
+      162.8,
+      17.2
+     ],
+     "scale": [
+      0.738,
+      0.706,
+      0.727
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m293",
+     "pos": [
+      44.88,
+      -0.017,
+      -15.0
+     ],
+     "rot": [
+      5.2,
+      341.9,
+      -10.1
+     ],
+     "scale": [
+      0.6,
+      0.62,
+      0.601
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m294",
+     "pos": [
+      20.66,
+      -0.095,
+      20.24
+     ],
+     "rot": [
+      16.3,
+      103.6,
+      18.7
+     ],
+     "scale": [
+      0.602,
+      0.584,
+      0.622
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m295",
+     "pos": [
+      18.04,
+      -0.126,
+      22.25
+     ],
+     "rot": [
+      -14.1,
+      269.3,
+      -16.7
+     ],
+     "scale": [
+      0.694,
+      0.701,
+      0.69
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m296",
+     "pos": [
+      58.49,
+      -0.057,
+      -16.9
+     ],
+     "rot": [
+      10.9,
+      77.4,
+      8.4
+     ],
+     "scale": [
+      0.706,
+      0.692,
+      0.763
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m297",
+     "pos": [
+      30.5,
+      -0.139,
+      -3.32
+     ],
+     "rot": [
+      9.1,
+      2.1,
+      -16.6
+     ],
+     "scale": [
+      0.57,
+      0.618,
+      0.596
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m298",
+     "pos": [
+      33.02,
+      -0.048,
+      -7.4
+     ],
+     "rot": [
+      -7.9,
+      190.0,
+      11.8
+     ],
+     "scale": [
+      0.68,
+      0.633,
+      0.695
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m300",
+     "pos": [
+      19.17,
+      -0.088,
+      35.86
+     ],
+     "rot": [
+      15.9,
+      42.1,
+      -2.5
+     ],
+     "scale": [
+      0.595,
+      0.597,
+      0.617
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m301",
+     "pos": [
+      18.79,
+      -0.088,
+      29.87
+     ],
+     "rot": [
+      -15.9,
+      201.5,
+      8.2
+     ],
+     "scale": [
+      0.631,
+      0.574,
+      0.627
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m303",
+     "pos": [
+      19.55,
+      -0.068,
+      25.77
+     ],
+     "rot": [
+      19.8,
+      39.0,
+      -2.8
+     ],
+     "scale": [
+      0.762,
+      0.719,
+      0.787
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m305",
+     "pos": [
+      22.71,
+      -0.059,
+      5.3
+     ],
+     "rot": [
+      -20.9,
+      271.6,
+      -6.1
+     ],
+     "scale": [
+      0.635,
+      0.655,
+      0.668
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m306",
+     "pos": [
+      19.78,
+      -0.089,
+      25.28
+     ],
+     "rot": [
+      -8.9,
+      162.5,
+      18.4
+     ],
+     "scale": [
+      0.665,
+      0.585,
+      0.636
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m310",
+     "pos": [
+      23.21,
+      -0.006,
+      3.59
+     ],
+     "rot": [
+      -21.2,
+      248.4,
+      2.2
+     ],
+     "scale": [
+      0.642,
+      0.626,
+      0.618
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m311",
+     "pos": [
+      32.44,
+      -0.044,
+      -7.09
+     ],
+     "rot": [
+      8.6,
+      122.3,
+      11.4
+     ],
+     "scale": [
+      0.666,
+      0.591,
+      0.639
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m312",
+     "pos": [
+      21.24,
+      -0.039,
+      25.13
+     ],
+     "rot": [
+      12.1,
+      109.0,
+      17.5
+     ],
+     "scale": [
+      0.647,
+      0.671,
+      0.666
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m317",
+     "pos": [
+      18.54,
+      -0.132,
+      30.8
+     ],
+     "rot": [
+      -5.9,
+      298.2,
+      -16.6
+     ],
+     "scale": [
+      0.707,
+      0.669,
+      0.659
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m318",
+     "pos": [
+      22.83,
+      -0.101,
+      -5.01
+     ],
+     "rot": [
+      -7.5,
+      218.1,
+      8.3
+     ],
+     "scale": [
+      0.62,
+      0.565,
+      0.583
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m319",
+     "pos": [
+      56.49,
+      -0.023,
+      -19.19
+     ],
+     "rot": [
+      -11.8,
+      219.9,
+      3.8
+     ],
+     "scale": [
+      0.671,
+      0.657,
+      0.625
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m320",
+     "pos": [
+      21.96,
+      -0.133,
+      -6.56
+     ],
+     "rot": [
+      4.5,
+      63.9,
+      -5.5
+     ],
+     "scale": [
+      0.648,
+      0.653,
+      0.682
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m322",
+     "pos": [
+      36.78,
+      -0.082,
+      -10.99
+     ],
+     "rot": [
+      -0.0,
+      328.1,
+      -11.7
+     ],
+     "scale": [
+      0.644,
+      0.574,
+      0.623
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m325",
+     "pos": [
+      51.79,
+      -0.015,
+      -19.21
+     ],
+     "rot": [
+      -3.7,
+      200.0,
+      3.9
+     ],
+     "scale": [
+      0.573,
+      0.651,
+      0.596
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m327",
+     "pos": [
+      58.4,
+      -0.034,
+      -17.45
+     ],
+     "rot": [
+      12.9,
+      64.8,
+      1.0
+     ],
+     "scale": [
+      0.723,
+      0.777,
+      0.766
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m328",
+     "pos": [
+      23.42,
+      -0.144,
+      7.07
+     ],
+     "rot": [
+      21.0,
+      103.5,
+      11.8
+     ],
+     "scale": [
+      0.644,
+      0.574,
+      0.589
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m329",
+     "pos": [
+      21.34,
+      -0.0,
+      -9.53
+     ],
+     "rot": [
+      3.1,
+      44.5,
+      -8.6
+     ],
+     "scale": [
+      0.635,
+      0.645,
+      0.688
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m333",
+     "pos": [
+      35.81,
+      -0.1,
+      -8.87
+     ],
+     "rot": [
+      14.3,
+      39.7,
+      -4.4
+     ],
+     "scale": [
+      0.573,
+      0.584,
+      0.616
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m334",
+     "pos": [
+      37.34,
+      -0.09,
+      -11.2
+     ],
+     "rot": [
+      -12.2,
+      236.0,
+      -0.0
+     ],
+     "scale": [
+      0.602,
+      0.616,
+      0.578
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m335",
+     "pos": [
+      21.39,
+      -0.132,
+      4.03
+     ],
+     "rot": [
+      10.5,
+      130.7,
+      13.6
+     ],
+     "scale": [
+      0.566,
+      0.615,
+      0.574
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m336",
+     "pos": [
+      27.3,
+      -0.126,
+      1.13
+     ],
+     "rot": [
+      4.3,
+      147.1,
+      20.9
+     ],
+     "scale": [
+      0.605,
+      0.558,
+      0.637
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m337",
+     "pos": [
+      23.47,
+      -0.068,
+      -3.18
+     ],
+     "rot": [
+      5.5,
+      7.3,
+      -14.7
+     ],
+     "scale": [
+      0.61,
+      0.596,
+      0.629
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m338",
+     "pos": [
+      43.89,
+      -0.028,
+      -13.88
+     ],
+     "rot": [
+      -7.1,
+      285.5,
+      -14.3
+     ],
+     "scale": [
+      0.72,
+      0.693,
+      0.714
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m339",
+     "pos": [
+      48.99,
+      -0.037,
+      -18.07
+     ],
+     "rot": [
+      8.9,
+      41.7,
+      -6.7
+     ],
+     "scale": [
+      0.594,
+      0.587,
+      0.607
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m342",
+     "pos": [
+      19.15,
+      -0.081,
+      10.24
+     ],
+     "rot": [
+      2.6,
+      131.6,
+      3.6
+     ],
+     "scale": [
+      0.654,
+      0.668,
+      0.666
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m346",
+     "pos": [
+      20.76,
+      -0.049,
+      8.63
+     ],
+     "rot": [
+      -13.8,
+      308.5,
+      -16.6
+     ],
+     "scale": [
+      0.647,
+      0.691,
+      0.699
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m347",
+     "pos": [
+      20.62,
+      -0.12,
+      9.58
+     ],
+     "rot": [
+      -1.4,
+      170.3,
+      22.1
+     ],
+     "scale": [
+      0.726,
+      0.646,
+      0.722
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m348",
+     "pos": [
+      22.37,
+      -0.068,
+      7.98
+     ],
+     "rot": [
+      -23.2,
+      245.8,
+      3.5
+     ],
+     "scale": [
+      0.632,
+      0.639,
+      0.633
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m351",
+     "pos": [
+      19.78,
+      -0.103,
+      4.13
+     ],
+     "rot": [
+      -0.2,
+      304.5,
+      -0.3
+     ],
+     "scale": [
+      0.629,
+      0.606,
+      0.636
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m352",
+     "pos": [
+      9.06,
+      -0.044,
+      -15.57
+     ],
+     "rot": [
+      -1.6,
+      155.9,
+      0.2
+     ],
+     "scale": [
+      0.673,
+      0.657,
+      0.666
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m354",
+     "pos": [
+      20.0,
+      -0.064,
+      5.47
+     ],
+     "rot": [
+      -0.5,
+      340.3,
+      -3.2
+     ],
+     "scale": [
+      0.786,
+      0.754,
+      0.739
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m355",
+     "pos": [
+      13.04,
+      -0.01,
+      -12.52
+     ],
+     "rot": [
+      0.2,
+      52.0,
+      0.9
+     ],
+     "scale": [
+      0.795,
+      0.744,
+      0.793
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m359",
+     "pos": [
+      20.82,
+      -0.019,
+      -5.76
+     ],
+     "rot": [
+      -0.1,
+      99.3,
+      0.1
+     ],
+     "scale": [
+      0.657,
+      0.619,
+      0.705
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m360",
+     "pos": [
+      12.92,
+      -0.029,
+      17.36
+     ],
+     "rot": [
+      -0.9,
+      112.4,
+      6.8
+     ],
+     "scale": [
+      0.649,
+      0.609,
+      0.597
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m361",
+     "pos": [
+      19.62,
+      -0.099,
+      5.76
+     ],
+     "rot": [
+      -0.6,
+      289.3,
+      -0.6
+     ],
+     "scale": [
+      0.575,
+      0.637,
+      0.607
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m362",
+     "pos": [
+      15.71,
+      -0.117,
+      -10.34
+     ],
+     "rot": [
+      -1.5,
+      198.2,
+      1.1
+     ],
+     "scale": [
+      0.646,
+      0.565,
+      0.598
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m364",
+     "pos": [
+      20.44,
+      -0.126,
+      2.91
+     ],
+     "rot": [
+      0.7,
+      152.7,
+      2.4
+     ],
+     "scale": [
+      0.571,
+      0.611,
+      0.591
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m365",
+     "pos": [
+      19.15,
+      -0.111,
+      9.83
+     ],
+     "rot": [
+      3.4,
+      78.3,
+      0.1
+     ],
+     "scale": [
+      0.67,
+      0.599,
+      0.633
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m366",
+     "pos": [
+      14.26,
+      -0.073,
+      -11.52
+     ],
+     "rot": [
+      -1.2,
+      206.7,
+      0.0
+     ],
+     "scale": [
+      0.67,
+      0.61,
+      0.651
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m368",
+     "pos": [
+      17.34,
+      -0.056,
+      15.19
+     ],
+     "rot": [
+      8.1,
+      44.3,
+      -0.3
+     ],
+     "scale": [
+      0.803,
+      0.733,
+      0.731
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m369",
+     "pos": [
+      13.15,
+      -0.106,
+      -12.04
+     ],
+     "rot": [
+      1.4,
+      340.3,
+      0.5
+     ],
+     "scale": [
+      0.617,
+      0.628,
+      0.593
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m372",
+     "pos": [
+      12.95,
+      -0.079,
+      17.01
+     ],
+     "rot": [
+      1.5,
+      75.0,
+      2.5
+     ],
+     "scale": [
+      0.747,
+      0.717,
+      0.778
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m373",
+     "pos": [
+      10.3,
+      -0.062,
+      17.89
+     ],
+     "rot": [
+      -1.0,
+      260.5,
+      -2.1
+     ],
+     "scale": [
+      0.735,
+      0.805,
+      0.747
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m374",
+     "pos": [
+      19.28,
+      -0.079,
+      7.71
+     ],
+     "rot": [
+      -0.1,
+      158.6,
+      1.2
+     ],
+     "scale": [
+      0.648,
+      0.563,
+      0.599
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m376",
+     "pos": [
+      20.01,
+      -0.079,
+      4.43
+     ],
+     "rot": [
+      -0.5,
+      330.9,
+      -1.5
+     ],
+     "scale": [
+      0.669,
+      0.653,
+      0.625
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m377",
+     "pos": [
+      20.5,
+      -0.049,
+      2.59
+     ],
+     "rot": [
+      -2.2,
+      282.3,
+      -0.9
+     ],
+     "scale": [
+      0.714,
+      0.702,
+      0.666
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m378",
+     "pos": [
+      -27.3,
+      -0.015,
+      0.26
+     ],
+     "rot": [
+      -14.7,
+      85.7,
+      -3.2
+     ],
+     "scale": [
+      0.593,
+      0.644,
+      0.625
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m380",
+     "pos": [
+      12.81,
+      -0.079,
+      -12.31
+     ],
+     "rot": [
+      -1.5,
+      147.6,
+      -0.2
+     ],
+     "scale": [
+      0.77,
+      0.745,
+      0.767
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m381",
+     "pos": [
+      20.6,
+      -0.072,
+      -1.1
+     ],
+     "rot": [
+      0.0,
+      23.3,
+      0.1
+     ],
+     "scale": [
+      0.63,
+      0.632,
+      0.601
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m382",
+     "pos": [
+      13.93,
+      -0.069,
+      -11.66
+     ],
+     "rot": [
+      -0.9,
+      206.4,
+      -0.6
+     ],
+     "scale": [
+      0.724,
+      0.724,
+      0.706
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m385",
+     "pos": [
+      9.44,
+      -0.047,
+      18.18
+     ],
+     "rot": [
+      -1.6,
+      161.0,
+      1.4
+     ],
+     "scale": [
+      0.765,
+      0.804,
+      0.786
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m391",
+     "pos": [
+      9.17,
+      -0.121,
+      -16.06
+     ],
+     "rot": [
+      1.2,
+      1.0,
+      -0.2
+     ],
+     "scale": [
+      0.598,
+      0.554,
+      0.603
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m392",
+     "pos": [
+      13.82,
+      -0.1,
+      16.78
+     ],
+     "rot": [
+      -3.3,
+      216.2,
+      -1.3
+     ],
+     "scale": [
+      0.593,
+      0.594,
+      0.659
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m393",
+     "pos": [
+      19.02,
+      -0.062,
+      9.3
+     ],
+     "rot": [
+      0.5,
+      138.0,
+      1.4
+     ],
+     "scale": [
+      0.575,
+      0.565,
+      0.609
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m394",
+     "pos": [
+      19.97,
+      -0.01,
+      2.94
+     ],
+     "rot": [
+      0.2,
+      69.2,
+      0.1
+     ],
+     "scale": [
+      0.761,
+      0.726,
+      0.761
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m396",
+     "pos": [
+      21.5,
+      -0.041,
+      -3.74
+     ],
+     "rot": [
+      0.6,
+      83.3,
+      0.0
+     ],
+     "scale": [
+      0.753,
+      0.759,
+      0.757
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m399",
+     "pos": [
+      9.14,
+      -0.081,
+      18.27
+     ],
+     "rot": [
+      -1.0,
+      143.4,
+      1.8
+     ],
+     "scale": [
+      0.603,
+      0.601,
+      0.636
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m403",
+     "pos": [
+      20.93,
+      -0.129,
+      -3.08
+     ],
+     "rot": [
+      0.1,
+      338.3,
+      0.2
+     ],
+     "scale": [
+      0.63,
+      0.612,
+      0.629
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m404",
+     "pos": [
+      16.71,
+      -0.129,
+      15.6
+     ],
+     "rot": [
+      -0.6,
+      308.9,
+      -4.7
+     ],
+     "scale": [
+      0.589,
+      0.638,
+      0.575
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m405",
+     "pos": [
+      19.92,
+      -0.032,
+      6.17
+     ],
+     "rot": [
+      2.9,
+      121.1,
+      2.6
+     ],
+     "scale": [
+      0.631,
+      0.606,
+      0.583
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m406",
+     "pos": [
+      16.41,
+      -0.046,
+      -9.35
+     ],
+     "rot": [
+      0.2,
+      106.0,
+      1.6
+     ],
+     "scale": [
+      0.796,
+      0.707,
+      0.742
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m407",
+     "pos": [
+      12.0,
+      -0.077,
+      17.31
+     ],
+     "rot": [
+      -0.6,
+      118.1,
+      2.5
+     ],
+     "scale": [
+      0.645,
+      0.588,
+      0.636
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m411",
+     "pos": [
+      19.85,
+      -0.111,
+      6.84
+     ],
+     "rot": [
+      3.0,
+      27.5,
+      -3.7
+     ],
+     "scale": [
+      0.722,
+      0.689,
+      0.68
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m412",
+     "pos": [
+      16.27,
+      -0.041,
+      16.28
+     ],
+     "rot": [
+      -4.2,
+      136.6,
+      8.8
+     ],
+     "scale": [
+      0.805,
+      0.784,
+      0.853
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m413",
+     "pos": [
+      9.02,
+      -0.0,
+      18.57
+     ],
+     "rot": [
+      -4.3,
+      203.9,
+      -0.4
+     ],
+     "scale": [
+      0.593,
+      0.607,
+      0.612
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m414",
+     "pos": [
+      -28.01,
+      -0.103,
+      -0.33
+     ],
+     "rot": [
+      -9.5,
+      123.6,
+      -11.2
+     ],
+     "scale": [
+      0.596,
+      0.563,
+      0.579
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m416",
+     "pos": [
+      15.22,
+      -0.018,
+      -10.83
+     ],
+     "rot": [
+      -1.1,
+      292.1,
+      -1.4
+     ],
+     "scale": [
+      0.691,
+      0.705,
+      0.711
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m417",
+     "pos": [
+      14.66,
+      -0.091,
+      -11.33
+     ],
+     "rot": [
+      -1.0,
+      189.2,
+      1.1
+     ],
+     "scale": [
+      0.595,
+      0.596,
+      0.611
+     ]
+    }
+   ]
+  },
+  {
+   "name": "trees_GrassWeeds_Mound",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": true,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m004",
+     "pos": [
+      -32.52,
+      -0.0,
+      3.83
+     ],
+     "rot": [
+      8.4,
+      310.2,
+      4.4
+     ],
+     "scale": [
+      0.647,
+      0.632,
+      0.639
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m005",
+     "pos": [
+      -35.05,
+      -0.0,
+      20.98
+     ],
+     "rot": [
+      5.5,
+      221.1,
+      -9.8
+     ],
+     "scale": [
+      1.19,
+      1.329,
+      1.225
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m007",
+     "pos": [
+      -35.96,
+      -0.0,
+      27.04
+     ],
+     "rot": [
+      6.4,
+      227.8,
+      -8.9
+     ],
+     "scale": [
+      1.282,
+      1.206,
+      1.299
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m011",
+     "pos": [
+      -34.85,
+      -0.0,
+      16.01
+     ],
+     "rot": [
+      -5.8,
+      160.4,
+      -9.1
+     ],
+     "scale": [
+      0.628,
+      0.676,
+      0.655
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m012",
+     "pos": [
+      -35.97,
+      -0.0,
+      32.0
+     ],
+     "rot": [
+      -2.9,
+      25.8,
+      11.4
+     ],
+     "scale": [
+      1.019,
+      1.06,
+      1.014
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m013",
+     "pos": [
+      -33.15,
+      -0.0,
+      5.78
+     ],
+     "rot": [
+      4.9,
+      221.7,
+      -8.0
+     ],
+     "scale": [
+      1.003,
+      1.019,
+      0.929
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m016",
+     "pos": [
+      -32.82,
+      -0.0,
+      6.17
+     ],
+     "rot": [
+      -7.5,
+      45.9,
+      8.4
+     ],
+     "scale": [
+      0.844,
+      0.767,
+      0.862
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m017",
+     "pos": [
+      -35.77,
+      -0.0,
+      28.18
+     ],
+     "rot": [
+      9.4,
+      318.7,
+      7.1
+     ],
+     "scale": [
+      0.724,
+      0.668,
+      0.668
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m019",
+     "pos": [
+      -34.5,
+      -0.0,
+      10.92
+     ],
+     "rot": [
+      -7.7,
+      143.2,
+      -6.2
+     ],
+     "scale": [
+      0.965,
+      0.893,
+      0.913
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m023",
+     "pos": [
+      -34.51,
+      -0.0,
+      12.74
+     ],
+     "rot": [
+      -3.9,
+      171.0,
+      -10.1
+     ],
+     "scale": [
+      0.957,
+      0.939,
+      0.952
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m027",
+     "pos": [
+      -33.6,
+      -0.0,
+      8.45
+     ],
+     "rot": [
+      -6.9,
+      40.2,
+      8.6
+     ],
+     "scale": [
+      0.768,
+      0.785,
+      0.78
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m028",
+     "pos": [
+      -36.02,
+      -0.0,
+      27.77
+     ],
+     "rot": [
+      -9.6,
+      131.7,
+      -5.3
+     ],
+     "scale": [
+      0.838,
+      0.752,
+      0.774
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m030",
+     "pos": [
+      -32.45,
+      -0.0,
+      5.05
+     ],
+     "rot": [
+      6.8,
+      223.6,
+      -9.2
+     ],
+     "scale": [
+      1.01,
+      1.054,
+      0.944
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m034",
+     "pos": [
+      -34.57,
+      -0.0,
+      11.79
+     ],
+     "rot": [
+      4.3,
+      348.5,
+      9.2
+     ],
+     "scale": [
+      1.252,
+      1.242,
+      1.282
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m040",
+     "pos": [
+      -34.79,
+      -0.0,
+      14.16
+     ],
+     "rot": [
+      5.6,
+      340.9,
+      8.8
+     ],
+     "scale": [
+      0.697,
+      0.72,
+      0.684
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m041",
+     "pos": [
+      -34.63,
+      -0.0,
+      13.86
+     ],
+     "rot": [
+      -10.8,
+      102.6,
+      -0.1
+     ],
+     "scale": [
+      0.799,
+      0.847,
+      0.779
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m042",
+     "pos": [
+      -34.98,
+      -0.0,
+      15.65
+     ],
+     "rot": [
+      -1.4,
+      185.6,
+      -10.1
+     ],
+     "scale": [
+      1.18,
+      1.219,
+      1.284
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m045",
+     "pos": [
+      -35.68,
+      -0.0,
+      27.15
+     ],
+     "rot": [
+      11.5,
+      270.3,
+      -2.2
+     ],
+     "scale": [
+      0.93,
+      0.86,
+      0.923
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m053",
+     "pos": [
+      -30.84,
+      -0.0,
+      -0.07
+     ],
+     "rot": [
+      -0.9,
+      175.3,
+      -7.1
+     ],
+     "scale": [
+      0.633,
+      0.669,
+      0.61
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m057",
+     "pos": [
+      -31.85,
+      -0.0,
+      2.48
+     ],
+     "rot": [
+      11.6,
+      288.4,
+      2.1
+     ],
+     "scale": [
+      0.786,
+      0.876,
+      0.848
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m059",
+     "pos": [
+      -34.45,
+      -0.0,
+      12.13
+     ],
+     "rot": [
+      10.8,
+      282.3,
+      -0.1
+     ],
+     "scale": [
+      0.914,
+      0.905,
+      1.037
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m060",
+     "pos": [
+      -31.18,
+      -0.0,
+      0.41
+     ],
+     "rot": [
+      4.9,
+      327.0,
+      6.0
+     ],
+     "scale": [
+      0.966,
+      0.903,
+      0.983
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m061",
+     "pos": [
+      -34.34,
+      -0.0,
+      10.49
+     ],
+     "rot": [
+      3.1,
+      0.2,
+      10.0
+     ],
+     "scale": [
+      0.772,
+      0.88,
+      0.814
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m065",
+     "pos": [
+      -36.64,
+      -0.0,
+      35.64
+     ],
+     "rot": [
+      7.8,
+      232.6,
+      -8.2
+     ],
+     "scale": [
+      0.635,
+      0.647,
+      0.618
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m066",
+     "pos": [
+      -36.6,
+      -0.0,
+      36.59
+     ],
+     "rot": [
+      3.2,
+      206.0,
+      -10.6
+     ],
+     "scale": [
+      0.83,
+      0.83,
+      0.905
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m067",
+     "pos": [
+      -34.26,
+      -0.0,
+      9.44
+     ],
+     "rot": [
+      3.6,
+      217.2,
+      -9.3
+     ],
+     "scale": [
+      0.703,
+      0.717,
+      0.717
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m070",
+     "pos": [
+      -32.71,
+      -0.049,
+      4.83
+     ],
+     "rot": [
+      -10.0,
+      97.2,
+      0.4
+     ],
+     "scale": [
+      0.817,
+      0.869,
+      0.913
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m074",
+     "pos": [
+      -30.18,
+      -0.0,
+      -0.96
+     ],
+     "rot": [
+      -5.2,
+      122.9,
+      -6.4
+     ],
+     "scale": [
+      0.596,
+      0.595,
+      0.592
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m076",
+     "pos": [
+      -35.7,
+      -0.0,
+      28.7
+     ],
+     "rot": [
+      -5.6,
+      163.6,
+      -10.6
+     ],
+     "scale": [
+      0.742,
+      0.736,
+      0.727
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m077",
+     "pos": [
+      -33.71,
+      -0.0,
+      8.79
+     ],
+     "rot": [
+      -8.8,
+      58.8,
+      6.5
+     ],
+     "scale": [
+      0.696,
+      0.71,
+      0.686
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m080",
+     "pos": [
+      -35.85,
+      -0.0,
+      26.06
+     ],
+     "rot": [
+      -2.1,
+      181.7,
+      -10.7
+     ],
+     "scale": [
+      0.71,
+      0.743,
+      0.72
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m091",
+     "pos": [
+      -36.23,
+      -0.0,
+      34.84
+     ],
+     "rot": [
+      11.5,
+      278.9,
+      0.0
+     ],
+     "scale": [
+      1.207,
+      1.146,
+      1.177
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m092",
+     "pos": [
+      -34.39,
+      -0.0,
+      9.99
+     ],
+     "rot": [
+      -8.3,
+      73.0,
+      5.1
+     ],
+     "scale": [
+      0.789,
+      0.764,
+      0.734
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m093",
+     "pos": [
+      -34.26,
+      -0.0,
+      11.91
+     ],
+     "rot": [
+      0.7,
+      7.2,
+      11.3
+     ],
+     "scale": [
+      0.806,
+      0.791,
+      0.813
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m100",
+     "pos": [
+      -32.97,
+      -0.0,
+      6.71
+     ],
+     "rot": [
+      -2.0,
+      173.2,
+      -11.0
+     ],
+     "scale": [
+      1.221,
+      1.113,
+      1.141
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m106",
+     "pos": [
+      -29.55,
+      -0.0,
+      -0.54
+     ],
+     "rot": [
+      -11.1,
+      75.7,
+      -2.2
+     ],
+     "scale": [
+      0.569,
+      0.557,
+      0.639
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m107",
+     "pos": [
+      -36.04,
+      -0.0,
+      28.44
+     ],
+     "rot": [
+      10.5,
+      298.5,
+      3.5
+     ],
+     "scale": [
+      0.835,
+      0.856,
+      0.89
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m108",
+     "pos": [
+      -32.69,
+      -0.0,
+      5.43
+     ],
+     "rot": [
+      -4.9,
+      32.5,
+      9.8
+     ],
+     "scale": [
+      0.624,
+      0.599,
+      0.586
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m113",
+     "pos": [
+      -36.6,
+      -0.0,
+      34.55
+     ],
+     "rot": [
+      -3.4,
+      27.5,
+      10.6
+     ],
+     "scale": [
+      1.078,
+      0.985,
+      1.154
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m120",
+     "pos": [
+      -36.6,
+      -0.0,
+      37.16
+     ],
+     "rot": [
+      -7.6,
+      56.9,
+      6.7
+     ],
+     "scale": [
+      1.042,
+      0.983,
+      1.08
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m123",
+     "pos": [
+      -35.52,
+      -0.0,
+      25.31
+     ],
+     "rot": [
+      8.8,
+      240.8,
+      -7.5
+     ],
+     "scale": [
+      0.828,
+      0.729,
+      0.812
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m124",
+     "pos": [
+      -31.95,
+      -0.118,
+      3.08
+     ],
+     "rot": [
+      -11.1,
+      97.3,
+      0.1
+     ],
+     "scale": [
+      0.913,
+      0.969,
+      0.92
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m129",
+     "pos": [
+      -36.49,
+      -0.0,
+      34.14
+     ],
+     "rot": [
+      0.7,
+      189.8,
+      -11.1
+     ],
+     "scale": [
+      0.69,
+      0.617,
+      0.628
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m130",
+     "pos": [
+      -37.16,
+      -0.0,
+      38.35
+     ],
+     "rot": [
+      8.0,
+      240.9,
+      -6.4
+     ],
+     "scale": [
+      1.3,
+      1.273,
+      1.223
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m134",
+     "pos": [
+      -30.94,
+      -0.0,
+      0.25
+     ],
+     "rot": [
+      -2.0,
+      10.5,
+      10.5
+     ],
+     "scale": [
+      1.041,
+      1.089,
+      1.076
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m140",
+     "pos": [
+      -35.94,
+      -0.0,
+      27.41
+     ],
+     "rot": [
+      5.5,
+      219.8,
+      -9.6
+     ],
+     "scale": [
+      0.85,
+      0.823,
+      0.892
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m143",
+     "pos": [
+      -35.71,
+      -0.0,
+      26.73
+     ],
+     "rot": [
+      1.9,
+      198.9,
+      -11.3
+     ],
+     "scale": [
+      0.922,
+      0.903,
+      0.906
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m148",
+     "pos": [
+      -35.75,
+      -0.0,
+      24.65
+     ],
+     "rot": [
+      3.4,
+      354.4,
+      10.2
+     ],
+     "scale": [
+      0.71,
+      0.746,
+      0.748
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m149",
+     "pos": [
+      -37.23,
+      -0.0,
+      38.62
+     ],
+     "rot": [
+      -9.4,
+      79.8,
+      3.5
+     ],
+     "scale": [
+      0.615,
+      0.645,
+      0.7
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m150",
+     "pos": [
+      -29.98,
+      -0.002,
+      -0.45
+     ],
+     "rot": [
+      -5.5,
+      19.4,
+      9.0
+     ],
+     "scale": [
+      0.697,
+      0.701,
+      0.678
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m153",
+     "pos": [
+      -30.39,
+      -0.0,
+      -0.7
+     ],
+     "rot": [
+      5.9,
+      260.9,
+      0.3
+     ],
+     "scale": [
+      0.882,
+      0.83,
+      0.911
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m158",
+     "pos": [
+      -31.83,
+      -0.0,
+      2.85
+     ],
+     "rot": [
+      -7.3,
+      147.1,
+      -8.6
+     ],
+     "scale": [
+      0.901,
+      0.9,
+      0.833
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m164",
+     "pos": [
+      -34.35,
+      -0.0,
+      11.3
+     ],
+     "rot": [
+      -10.8,
+      111.8,
+      -1.1
+     ],
+     "scale": [
+      1.248,
+      1.299,
+      1.278
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m168",
+     "pos": [
+      -36.0,
+      -0.0,
+      29.14
+     ],
+     "rot": [
+      -5.7,
+      41.8,
+      10.0
+     ],
+     "scale": [
+      0.651,
+      0.618,
+      0.651
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m169",
+     "pos": [
+      -30.64,
+      -0.0,
+      0.49
+     ],
+     "rot": [
+      9.3,
+      306.9,
+      8.7
+     ],
+     "scale": [
+      0.739,
+      0.734,
+      0.768
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m172",
+     "pos": [
+      -30.4,
+      -0.0,
+      0.01
+     ],
+     "rot": [
+      -7.1,
+      30.1,
+      7.9
+     ],
+     "scale": [
+      0.929,
+      0.911,
+      0.944
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m176",
+     "pos": [
+      -34.37,
+      -0.0,
+      11.59
+     ],
+     "rot": [
+      8.0,
+      238.8,
+      -7.4
+     ],
+     "scale": [
+      0.746,
+      0.819,
+      0.752
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m179",
+     "pos": [
+      58.06,
+      -0.0,
+      -16.84
+     ],
+     "rot": [
+      -11.4,
+      151.7,
+      12.4
+     ],
+     "scale": [
+      0.881,
+      0.872,
+      0.907
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m180",
+     "pos": [
+      42.07,
+      -0.103,
+      0.49
+     ],
+     "rot": [
+      9.4,
+      117.3,
+      17.0
+     ],
+     "scale": [
+      0.641,
+      0.613,
+      0.571
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m181",
+     "pos": [
+      28.34,
+      -0.001,
+      25.99
+     ],
+     "rot": [
+      -14.6,
+      303.1,
+      -18.1
+     ],
+     "scale": [
+      0.577,
+      0.638,
+      0.636
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m182",
+     "pos": [
+      27.54,
+      -0.0,
+      28.78
+     ],
+     "rot": [
+      -5.0,
+      326.6,
+      -20.9
+     ],
+     "scale": [
+      0.58,
+      0.58,
+      0.592
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m184",
+     "pos": [
+      25.6,
+      -0.003,
+      39.92
+     ],
+     "rot": [
+      7.7,
+      358.3,
+      -15.8
+     ],
+     "scale": [
+      0.676,
+      0.675,
+      0.619
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m185",
+     "pos": [
+      30.31,
+      -0.018,
+      25.75
+     ],
+     "rot": [
+      5.3,
+      355.9,
+      -23.3
+     ],
+     "scale": [
+      0.902,
+      0.839,
+      0.908
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m186",
+     "pos": [
+      29.4,
+      -0.008,
+      25.5
+     ],
+     "rot": [
+      -21.3,
+      286.4,
+      -13.6
+     ],
+     "scale": [
+      0.595,
+      0.59,
+      0.636
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m187",
+     "pos": [
+      52.32,
+      -0.005,
+      -15.63
+     ],
+     "rot": [
+      -14.4,
+      151.5,
+      21.2
+     ],
+     "scale": [
+      0.917,
+      0.814,
+      0.835
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m188",
+     "pos": [
+      25.44,
+      -0.01,
+      40.35
+     ],
+     "rot": [
+      0.1,
+      153.6,
+      17.3
+     ],
+     "scale": [
+      0.714,
+      0.729,
+      0.695
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m189",
+     "pos": [
+      41.16,
+      -0.082,
+      0.58
+     ],
+     "rot": [
+      3.7,
+      337.5,
+      -18.4
+     ],
+     "scale": [
+      0.702,
+      0.658,
+      0.676
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m190",
+     "pos": [
+      -23.73,
+      -0.0,
+      44.19
+     ],
+     "rot": [
+      12.4,
+      36.6,
+      6.8
+     ],
+     "scale": [
+      0.755,
+      0.758,
+      0.81
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m192",
+     "pos": [
+      29.02,
+      -0.003,
+      27.96
+     ],
+     "rot": [
+      2.8,
+      349.1,
+      -24.2
+     ],
+     "scale": [
+      0.57,
+      0.566,
+      0.577
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m194",
+     "pos": [
+      21.57,
+      -0.0,
+      43.82
+     ],
+     "rot": [
+      14.9,
+      34.7,
+      -0.4
+     ],
+     "scale": [
+      0.575,
+      0.603,
+      0.582
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m196",
+     "pos": [
+      21.5,
+      -0.0,
+      43.38
+     ],
+     "rot": [
+      5.9,
+      331.7,
+      -13.5
+     ],
+     "scale": [
+      0.635,
+      0.589,
+      0.64
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m197",
+     "pos": [
+      32.76,
+      -0.009,
+      16.06
+     ],
+     "rot": [
+      23.1,
+      33.7,
+      -10.6
+     ],
+     "scale": [
+      0.653,
+      0.721,
+      0.671
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m198",
+     "pos": [
+      27.29,
+      -0.007,
+      25.56
+     ],
+     "rot": [
+      -10.0,
+      182.4,
+      21.7
+     ],
+     "scale": [
+      0.672,
+      0.661,
+      0.707
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m199",
+     "pos": [
+      28.63,
+      -0.036,
+      32.42
+     ],
+     "rot": [
+      -11.7,
+      309.7,
+      -17.4
+     ],
+     "scale": [
+      0.921,
+      0.849,
+      0.916
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m203",
+     "pos": [
+      -22.68,
+      -0.0,
+      43.87
+     ],
+     "rot": [
+      14.9,
+      15.5,
+      2.1
+     ],
+     "scale": [
+      0.641,
+      0.601,
+      0.644
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m204",
+     "pos": [
+      35.93,
+      -0.0,
+      -16.39
+     ],
+     "rot": [
+      -2.9,
+      2.2,
+      -3.8
+     ],
+     "scale": [
+      0.638,
+      0.64,
+      0.602
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m206",
+     "pos": [
+      36.06,
+      -0.108,
+      -16.0
+     ],
+     "rot": [
+      4.6,
+      130.4,
+      0.6
+     ],
+     "scale": [
+      0.627,
+      0.621,
+      0.618
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m207",
+     "pos": [
+      40.27,
+      -0.0,
+      4.68
+     ],
+     "rot": [
+      -14.0,
+      282.7,
+      -14.5
+     ],
+     "scale": [
+      1.185,
+      1.21,
+      1.296
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m209",
+     "pos": [
+      27.64,
+      -0.017,
+      28.28
+     ],
+     "rot": [
+      5.8,
+      354.3,
+      -21.0
+     ],
+     "scale": [
+      0.596,
+      0.553,
+      0.594
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m211",
+     "pos": [
+      35.96,
+      -0.0,
+      7.09
+     ],
+     "rot": [
+      -5.0,
+      162.1,
+      21.4
+     ],
+     "scale": [
+      0.687,
+      0.599,
+      0.69
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m212",
+     "pos": [
+      42.36,
+      -0.0,
+      1.08
+     ],
+     "rot": [
+      -16.6,
+      207.5,
+      8.2
+     ],
+     "scale": [
+      0.844,
+      0.833,
+      0.767
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m213",
+     "pos": [
+      -27.46,
+      -0.001,
+      42.98
+     ],
+     "rot": [
+      -6.8,
+      225.5,
+      -12.8
+     ],
+     "scale": [
+      0.757,
+      0.753,
+      0.778
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m214",
+     "pos": [
+      33.02,
+      -0.007,
+      15.05
+     ],
+     "rot": [
+      16.4,
+      9.9,
+      -18.2
+     ],
+     "scale": [
+      0.611,
+      0.597,
+      0.608
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m215",
+     "pos": [
+      26.7,
+      -0.0,
+      37.92
+     ],
+     "rot": [
+      16.7,
+      36.7,
+      -7.9
+     ],
+     "scale": [
+      0.872,
+      0.893,
+      0.919
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m216",
+     "pos": [
+      30.16,
+      -0.126,
+      23.01
+     ],
+     "rot": [
+      24.3,
+      48.4,
+      -10.7
+     ],
+     "scale": [
+      0.571,
+      0.646,
+      0.596
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m217",
+     "pos": [
+      34.92,
+      -0.001,
+      8.5
+     ],
+     "rot": [
+      -21.2,
+      262.0,
+      -8.2
+     ],
+     "scale": [
+      0.726,
+      0.729,
+      0.67
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m218",
+     "pos": [
+      23.02,
+      -0.0,
+      43.77
+     ],
+     "rot": [
+      -10.2,
+      283.1,
+      -16.3
+     ],
+     "scale": [
+      0.628,
+      0.617,
+      0.602
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m220",
+     "pos": [
+      47.36,
+      -0.0,
+      -16.74
+     ],
+     "rot": [
+      -13.1,
+      231.4,
+      -1.1
+     ],
+     "scale": [
+      0.642,
+      0.678,
+      0.624
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m222",
+     "pos": [
+      -28.31,
+      -0.0,
+      42.87
+     ],
+     "rot": [
+      -8.8,
+      213.0,
+      -10.6
+     ],
+     "scale": [
+      0.986,
+      1.001,
+      1.002
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m223",
+     "pos": [
+      28.03,
+      -0.027,
+      23.32
+     ],
+     "rot": [
+      -5.7,
+      326.8,
+      -24.2
+     ],
+     "scale": [
+      0.87,
+      0.89,
+      0.796
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m224",
+     "pos": [
+      25.8,
+      -0.0,
+      39.47
+     ],
+     "rot": [
+      2.4,
+      145.5,
+      17.6
+     ],
+     "scale": [
+      1.075,
+      0.976,
+      1.01
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m225",
+     "pos": [
+      24.85,
+      -0.003,
+      41.09
+     ],
+     "rot": [
+      -17.3,
+      232.6,
+      2.9
+     ],
+     "scale": [
+      0.663,
+      0.676,
+      0.711
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m227",
+     "pos": [
+      25.43,
+      -0.03,
+      34.19
+     ],
+     "rot": [
+      18.7,
+      67.6,
+      2.8
+     ],
+     "scale": [
+      0.6,
+      0.614,
+      0.594
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m228",
+     "pos": [
+      23.34,
+      -0.0,
+      42.67
+     ],
+     "rot": [
+      -15.0,
+      267.3,
+      -7.1
+     ],
+     "scale": [
+      0.623,
+      0.624,
+      0.641
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m229",
+     "pos": [
+      23.42,
+      -0.011,
+      44.11
+     ],
+     "rot": [
+      0.1,
+      134.8,
+      19.4
+     ],
+     "scale": [
+      0.693,
+      0.711,
+      0.705
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m230",
+     "pos": [
+      39.27,
+      -0.0,
+      -16.35
+     ],
+     "rot": [
+      -1.5,
+      21.2,
+      -10.8
+     ],
+     "scale": [
+      0.678,
+      0.7,
+      0.687
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m231",
+     "pos": [
+      41.79,
+      -0.0,
+      -0.56
+     ],
+     "rot": [
+      16.5,
+      83.5,
+      8.6
+     ],
+     "scale": [
+      0.77,
+      0.739,
+      0.712
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m232",
+     "pos": [
+      56.12,
+      -0.0,
+      -15.81
+     ],
+     "rot": [
+      9.7,
+      69.6,
+      16.9
+     ],
+     "scale": [
+      0.571,
+      0.644,
+      0.63
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m233",
+     "pos": [
+      26.36,
+      -0.017,
+      37.63
+     ],
+     "rot": [
+      19.4,
+      60.3,
+      -0.4
+     ],
+     "scale": [
+      0.766,
+      0.79,
+      0.762
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m234",
+     "pos": [
+      36.85,
+      -0.0,
+      7.67
+     ],
+     "rot": [
+      14.3,
+      10.0,
+      -15.5
+     ],
+     "scale": [
+      0.648,
+      0.571,
+      0.581
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m236",
+     "pos": [
+      41.07,
+      -0.056,
+      -2.56
+     ],
+     "rot": [
+      20.3,
+      66.8,
+      3.7
+     ],
+     "scale": [
+      0.619,
+      0.617,
+      0.624
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m237",
+     "pos": [
+      38.0,
+      -0.021,
+      -17.98
+     ],
+     "rot": [
+      2.7,
+      173.5,
+      5.8
+     ],
+     "scale": [
+      0.87,
+      0.875,
+      0.813
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m238",
+     "pos": [
+      57.29,
+      -0.0,
+      -14.38
+     ],
+     "rot": [
+      5.7,
+      68.6,
+      8.9
+     ],
+     "scale": [
+      1.114,
+      1.03,
+      1.179
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m239",
+     "pos": [
+      54.02,
+      -0.0,
+      -17.88
+     ],
+     "rot": [
+      19.0,
+      0.3,
+      -9.9
+     ],
+     "scale": [
+      0.727,
+      0.732,
+      0.674
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m240",
+     "pos": [
+      36.06,
+      -0.004,
+      6.24
+     ],
+     "rot": [
+      -13.2,
+      185.3,
+      17.8
+     ],
+     "scale": [
+      0.624,
+      0.552,
+      0.605
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m242",
+     "pos": [
+      42.08,
+      -0.098,
+      -16.71
+     ],
+     "rot": [
+      -12.1,
+      292.4,
+      2.4
+     ],
+     "scale": [
+      0.599,
+      0.606,
+      0.616
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m246",
+     "pos": [
+      29.44,
+      -0.004,
+      26.69
+     ],
+     "rot": [
+      -17.5,
+      300.4,
+      -18.1
+     ],
+     "scale": [
+      0.78,
+      0.727,
+      0.729
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m247",
+     "pos": [
+      30.01,
+      -0.007,
+      21.92
+     ],
+     "rot": [
+      -23.9,
+      278.5,
+      -11.1
+     ],
+     "scale": [
+      0.725,
+      0.654,
+      0.73
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m250",
+     "pos": [
+      28.1,
+      -0.005,
+      29.38
+     ],
+     "rot": [
+      5.0,
+      353.6,
+      -21.8
+     ],
+     "scale": [
+      0.66,
+      0.693,
+      0.665
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m251",
+     "pos": [
+      41.25,
+      -0.0,
+      -15.7
+     ],
+     "rot": [
+      9.7,
+      83.4,
+      -5.5
+     ],
+     "scale": [
+      0.587,
+      0.562,
+      0.622
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m253",
+     "pos": [
+      2.8,
+      -0.018,
+      43.62
+     ],
+     "rot": [
+      20.4,
+      338.4,
+      -2.8
+     ],
+     "scale": [
+      0.71,
+      0.728,
+      0.699
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m254",
+     "pos": [
+      30.16,
+      -0.01,
+      22.56
+     ],
+     "rot": [
+      25.1,
+      52.4,
+      -9.1
+     ],
+     "scale": [
+      0.583,
+      0.604,
+      0.643
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m257",
+     "pos": [
+      25.19,
+      -0.103,
+      38.74
+     ],
+     "rot": [
+      -16.1,
+      211.5,
+      9.2
+     ],
+     "scale": [
+      0.641,
+      0.693,
+      0.694
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m258",
+     "pos": [
+      42.26,
+      -0.0,
+      -0.55
+     ],
+     "rot": [
+      -7.7,
+      168.4,
+      17.2
+     ],
+     "scale": [
+      0.597,
+      0.633,
+      0.635
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m259",
+     "pos": [
+      24.86,
+      -0.0,
+      38.34
+     ],
+     "rot": [
+      17.2,
+      48.9,
+      -3.5
+     ],
+     "scale": [
+      0.616,
+      0.575,
+      0.584
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m261",
+     "pos": [
+      48.19,
+      -0.019,
+      -12.38
+     ],
+     "rot": [
+      -18.0,
+      274.0,
+      -20.2
+     ],
+     "scale": [
+      0.636,
+      0.556,
+      0.592
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m262",
+     "pos": [
+      38.39,
+      -0.062,
+      4.56
+     ],
+     "rot": [
+      -6.9,
+      168.0,
+      18.8
+     ],
+     "scale": [
+      0.647,
+      0.626,
+      0.572
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m263",
+     "pos": [
+      30.13,
+      -0.009,
+      24.06
+     ],
+     "rot": [
+      17.9,
+      121.5,
+      19.1
+     ],
+     "scale": [
+      0.894,
+      0.886,
+      0.963
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m264",
+     "pos": [
+      46.22,
+      -0.024,
+      -16.12
+     ],
+     "rot": [
+      3.2,
+      342.8,
+      -7.1
+     ],
+     "scale": [
+      0.912,
+      0.883,
+      0.917
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m265",
+     "pos": [
+      56.49,
+      -0.147,
+      -16.65
+     ],
+     "rot": [
+      -17.7,
+      166.2,
+      7.1
+     ],
+     "scale": [
+      0.691,
+      0.677,
+      0.678
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m266",
+     "pos": [
+      40.76,
+      -0.0,
+      -0.27
+     ],
+     "rot": [
+      7.1,
+      125.6,
+      18.1
+     ],
+     "scale": [
+      0.858,
+      0.784,
+      0.801
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m267",
+     "pos": [
+      59.07,
+      -0.0,
+      -15.33
+     ],
+     "rot": [
+      14.8,
+      37.0,
+      8.0
+     ],
+     "scale": [
+      0.969,
+      0.901,
+      0.913
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m268",
+     "pos": [
+      55.16,
+      -0.01,
+      -16.83
+     ],
+     "rot": [
+      13.4,
+      324.0,
+      -14.9
+     ],
+     "scale": [
+      0.62,
+      0.556,
+      0.616
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m269",
+     "pos": [
+      43.43,
+      -0.031,
+      -3.24
+     ],
+     "rot": [
+      -14.0,
+      195.2,
+      11.3
+     ],
+     "scale": [
+      0.629,
+      0.576,
+      0.644
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m270",
+     "pos": [
+      27.61,
+      -0.079,
+      27.86
+     ],
+     "rot": [
+      15.8,
+      115.0,
+      15.5
+     ],
+     "scale": [
+      0.652,
+      0.7,
+      0.628
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m272",
+     "pos": [
+      31.14,
+      -0.025,
+      21.44
+     ],
+     "rot": [
+      24.0,
+      97.0,
+      9.9
+     ],
+     "scale": [
+      0.941,
+      0.857,
+      0.98
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m275",
+     "pos": [
+      21.42,
+      -0.0,
+      42.91
+     ],
+     "rot": [
+      -3.3,
+      144.4,
+      14.6
+     ],
+     "scale": [
+      0.694,
+      0.758,
+      0.716
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m276",
+     "pos": [
+      -36.64,
+      -0.0,
+      39.72
+     ],
+     "rot": [
+      6.6,
+      303.7,
+      -9.2
+     ],
+     "scale": [
+      1.008,
+      1.012,
+      1.007
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m280",
+     "pos": [
+      -28.05,
+      -0.0,
+      43.13
+     ],
+     "rot": [
+      -5.4,
+      230.3,
+      -12.4
+     ],
+     "scale": [
+      0.909,
+      0.816,
+      0.934
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m281",
+     "pos": [
+      34.03,
+      -0.003,
+      8.61
+     ],
+     "rot": [
+      -12.9,
+      299.3,
+      -19.7
+     ],
+     "scale": [
+      0.742,
+      0.776,
+      0.757
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m282",
+     "pos": [
+      40.39,
+      -0.0,
+      3.33
+     ],
+     "rot": [
+      14.1,
+      10.4,
+      -14.7
+     ],
+     "scale": [
+      0.571,
+      0.552,
+      0.599
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m283",
+     "pos": [
+      41.78,
+      -0.0,
+      2.14
+     ],
+     "rot": [
+      -8.8,
+      297.9,
+      -16.7
+     ],
+     "scale": [
+      0.676,
+      0.643,
+      0.593
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m284",
+     "pos": [
+      31.21,
+      -0.004,
+      21.82
+     ],
+     "rot": [
+      -20.6,
+      292.1,
+      -15.4
+     ],
+     "scale": [
+      0.643,
+      0.629,
+      0.678
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m285",
+     "pos": [
+      26.92,
+      -0.005,
+      26.67
+     ],
+     "rot": [
+      13.7,
+      123.9,
+      19.0
+     ],
+     "scale": [
+      0.615,
+      0.621,
+      0.641
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m286",
+     "pos": [
+      45.37,
+      -0.046,
+      -4.77
+     ],
+     "rot": [
+      -14.1,
+      269.7,
+      -10.0
+     ],
+     "scale": [
+      0.976,
+      0.864,
+      0.934
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m287",
+     "pos": [
+      30.05,
+      -0.003,
+      26.67
+     ],
+     "rot": [
+      20.4,
+      42.7,
+      -11.8
+     ],
+     "scale": [
+      0.942,
+      0.941,
+      1.05
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m289",
+     "pos": [
+      32.47,
+      -0.019,
+      11.76
+     ],
+     "rot": [
+      13.4,
+      3.4,
+      -20.6
+     ],
+     "scale": [
+      0.981,
+      0.869,
+      0.962
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m290",
+     "pos": [
+      9.53,
+      -0.0,
+      45.28
+     ],
+     "rot": [
+      -11.4,
+      110.8,
+      15.1
+     ],
+     "scale": [
+      0.863,
+      0.818,
+      0.852
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m293",
+     "pos": [
+      28.09,
+      -0.006,
+      24.89
+     ],
+     "rot": [
+      -23.2,
+      238.1,
+      4.7
+     ],
+     "scale": [
+      0.611,
+      0.652,
+      0.634
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m294",
+     "pos": [
+      58.42,
+      -0.0,
+      -16.42
+     ],
+     "rot": [
+      -16.5,
+      221.5,
+      -8.9
+     ],
+     "scale": [
+      0.598,
+      0.629,
+      0.616
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m295",
+     "pos": [
+      36.48,
+      -0.003,
+      8.66
+     ],
+     "rot": [
+      18.8,
+      29.0,
+      -10.4
+     ],
+     "scale": [
+      0.641,
+      0.582,
+      0.651
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m297",
+     "pos": [
+      51.4,
+      -0.0,
+      -12.7
+     ],
+     "rot": [
+      -14.5,
+      182.0,
+      6.6
+     ],
+     "scale": [
+      0.624,
+      0.602,
+      0.627
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m298",
+     "pos": [
+      41.58,
+      -0.105,
+      0.45
+     ],
+     "rot": [
+      18.7,
+      46.1,
+      -3.2
+     ],
+     "scale": [
+      0.715,
+      0.697,
+      0.718
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m300",
+     "pos": [
+      29.97,
+      -0.006,
+      25.6
+     ],
+     "rot": [
+      -0.2,
+      163.3,
+      24.7
+     ],
+     "scale": [
+      0.82,
+      0.864,
+      0.872
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m301",
+     "pos": [
+      -18.06,
+      -0.0,
+      43.71
+     ],
+     "rot": [
+      15.7,
+      357.1,
+      -5.5
+     ],
+     "scale": [
+      0.879,
+      0.994,
+      0.93
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m302",
+     "pos": [
+      57.83,
+      -0.0,
+      -16.02
+     ],
+     "rot": [
+      14.3,
+      52.0,
+      14.8
+     ],
+     "scale": [
+      0.573,
+      0.625,
+      0.565
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m304",
+     "pos": [
+      23.84,
+      -0.032,
+      43.62
+     ],
+     "rot": [
+      -13.2,
+      207.2,
+      9.3
+     ],
+     "scale": [
+      0.913,
+      0.844,
+      0.841
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m306",
+     "pos": [
+      24.43,
+      -0.0,
+      40.45
+     ],
+     "rot": [
+      13.4,
+      103.0,
+      11.5
+     ],
+     "scale": [
+      0.595,
+      0.607,
+      0.647
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m307",
+     "pos": [
+      47.85,
+      -0.012,
+      -13.62
+     ],
+     "rot": [
+      -29.9,
+      212.6,
+      5.1
+     ],
+     "scale": [
+      0.662,
+      0.645,
+      0.622
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m308",
+     "pos": [
+      50.26,
+      -0.121,
+      -13.35
+     ],
+     "rot": [
+      17.1,
+      349.8,
+      -17.7
+     ],
+     "scale": [
+      0.591,
+      0.638,
+      0.625
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m309",
+     "pos": [
+      33.18,
+      -0.038,
+      16.1
+     ],
+     "rot": [
+      -20.7,
+      277.6,
+      -16.0
+     ],
+     "scale": [
+      0.602,
+      0.587,
+      0.606
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m310",
+     "pos": [
+      42.66,
+      -0.0,
+      -0.95
+     ],
+     "rot": [
+      12.9,
+      7.2,
+      -13.7
+     ],
+     "scale": [
+      0.6,
+      0.595,
+      0.644
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m312",
+     "pos": [
+      43.01,
+      -0.0,
+      -3.08
+     ],
+     "rot": [
+      17.5,
+      71.3,
+      5.0
+     ],
+     "scale": [
+      0.62,
+      0.632,
+      0.607
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m313",
+     "pos": [
+      23.25,
+      -0.029,
+      40.44
+     ],
+     "rot": [
+      -14.1,
+      268.7,
+      -7.7
+     ],
+     "scale": [
+      0.602,
+      0.612,
+      0.612
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m315",
+     "pos": [
+      51.84,
+      -0.002,
+      -14.49
+     ],
+     "rot": [
+      -23.5,
+      210.8,
+      -1.7
+     ],
+     "scale": [
+      0.805,
+      0.734,
+      0.789
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m317",
+     "pos": [
+      39.38,
+      -0.0,
+      4.62
+     ],
+     "rot": [
+      16.3,
+      95.8,
+      12.5
+     ],
+     "scale": [
+      0.818,
+      0.783,
+      0.836
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m318",
+     "pos": [
+      35.84,
+      -0.112,
+      9.63
+     ],
+     "rot": [
+      -20.7,
+      255.7,
+      -6.6
+     ],
+     "scale": [
+      0.73,
+      0.758,
+      0.696
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m321",
+     "pos": [
+      35.71,
+      -0.061,
+      7.87
+     ],
+     "rot": [
+      21.3,
+      44.0,
+      -5.8
+     ],
+     "scale": [
+      0.728,
+      0.625,
+      0.707
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m322",
+     "pos": [
+      34.13,
+      -0.069,
+      10.45
+     ],
+     "rot": [
+      -23.1,
+      239.3,
+      0.4
+     ],
+     "scale": [
+      0.62,
+      0.637,
+      0.619
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m323",
+     "pos": [
+      40.15,
+      -0.028,
+      4.14
+     ],
+     "rot": [
+      20.1,
+      42.4,
+      -5.1
+     ],
+     "scale": [
+      0.576,
+      0.57,
+      0.61
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m325",
+     "pos": [
+      30.22,
+      -0.01,
+      19.87
+     ],
+     "rot": [
+      -23.2,
+      210.3,
+      13.4
+     ],
+     "scale": [
+      0.576,
+      0.647,
+      0.633
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m327",
+     "pos": [
+      30.66,
+      -0.016,
+      21.99
+     ],
+     "rot": [
+      -22.2,
+      217.0,
+      15.5
+     ],
+     "scale": [
+      0.941,
+      0.921,
+      0.96
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m328",
+     "pos": [
+      41.26,
+      -0.0,
+      0.97
+     ],
+     "rot": [
+      -18.6,
+      222.6,
+      4.5
+     ],
+     "scale": [
+      0.606,
+      0.634,
+      0.61
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m329",
+     "pos": [
+      33.46,
+      -0.004,
+      13.29
+     ],
+     "rot": [
+      7.4,
+      347.1,
+      -22.3
+     ],
+     "scale": [
+      0.83,
+      0.83,
+      0.888
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m330",
+     "pos": [
+      52.37,
+      -0.01,
+      -16.18
+     ],
+     "rot": [
+      10.5,
+      98.4,
+      24.4
+     ],
+     "scale": [
+      0.617,
+      0.58,
+      0.578
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m332",
+     "pos": [
+      58.52,
+      -0.004,
+      -15.15
+     ],
+     "rot": [
+      -12.4,
+      224.9,
+      -8.1
+     ],
+     "scale": [
+      0.698,
+      0.722,
+      0.666
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m333",
+     "pos": [
+      55.78,
+      -0.06,
+      -15.59
+     ],
+     "rot": [
+      16.4,
+      338.8,
+      -9.5
+     ],
+     "scale": [
+      0.669,
+      0.624,
+      0.674
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m335",
+     "pos": [
+      29.97,
+      -0.18,
+      20.89
+     ],
+     "rot": [
+      0.5,
+      161.2,
+      26.5
+     ],
+     "scale": [
+      0.72,
+      0.724,
+      0.711
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m336",
+     "pos": [
+      23.11,
+      -0.0,
+      41.07
+     ],
+     "rot": [
+      14.5,
+      35.4,
+      -6.4
+     ],
+     "scale": [
+      0.631,
+      0.589,
+      0.636
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m337",
+     "pos": [
+      41.59,
+      -0.0,
+      -16.78
+     ],
+     "rot": [
+      -8.4,
+      351.7,
+      -9.3
+     ],
+     "scale": [
+      0.611,
+      0.553,
+      0.604
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m338",
+     "pos": [
+      56.42,
+      -0.029,
+      -15.14
+     ],
+     "rot": [
+      10.5,
+      63.7,
+      13.5
+     ],
+     "scale": [
+      0.645,
+      0.613,
+      0.649
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m341",
+     "pos": [
+      50.77,
+      -0.095,
+      -17.71
+     ],
+     "rot": [
+      1.8,
+      129.7,
+      19.7
+     ],
+     "scale": [
+      0.673,
+      0.602,
+      0.655
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m342",
+     "pos": [
+      22.45,
+      -0.021,
+      42.45
+     ],
+     "rot": [
+      -14.0,
+      252.1,
+      -4.2
+     ],
+     "scale": [
+      0.625,
+      0.599,
+      0.62
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m343",
+     "pos": [
+      42.59,
+      -0.114,
+      -2.41
+     ],
+     "rot": [
+      14.9,
+      92.0,
+      10.8
+     ],
+     "scale": [
+      0.731,
+      0.712,
+      0.674
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m344",
+     "pos": [
+      25.97,
+      -0.0,
+      37.18
+     ],
+     "rot": [
+      -10.2,
+      300.3,
+      -16.7
+     ],
+     "scale": [
+      0.69,
+      0.691,
+      0.781
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m345",
+     "pos": [
+      43.97,
+      -0.0,
+      -3.75
+     ],
+     "rot": [
+      -15.3,
+      203.0,
+      9.2
+     ],
+     "scale": [
+      0.593,
+      0.589,
+      0.596
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m346",
+     "pos": [
+      -21.83,
+      -0.0,
+      44.03
+     ],
+     "rot": [
+      4.9,
+      79.6,
+      14.0
+     ],
+     "scale": [
+      0.734,
+      0.813,
+      0.814
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m347",
+     "pos": [
+      41.74,
+      -0.0,
+      1.08
+     ],
+     "rot": [
+      -1.9,
+      151.4,
+      19.4
+     ],
+     "scale": [
+      0.568,
+      0.629,
+      0.575
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m348",
+     "pos": [
+      56.38,
+      -0.033,
+      -17.13
+     ],
+     "rot": [
+      18.5,
+      10.0,
+      0.0
+     ],
+     "scale": [
+      0.579,
+      0.619,
+      0.567
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m352",
+     "pos": [
+      23.81,
+      -0.002,
+      43.27
+     ],
+     "rot": [
+      -14.0,
+      208.1,
+      9.3
+     ],
+     "scale": [
+      0.754,
+      0.669,
+      0.676
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m353",
+     "pos": [
+      42.75,
+      -0.008,
+      0.94
+     ],
+     "rot": [
+      17.0,
+      70.3,
+      5.0
+     ],
+     "scale": [
+      0.783,
+      0.8,
+      0.716
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m354",
+     "pos": [
+      59.56,
+      -0.0,
+      -15.32
+     ],
+     "rot": [
+      -11.3,
+      141.5,
+      11.2
+     ],
+     "scale": [
+      0.96,
+      0.997,
+      0.977
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m355",
+     "pos": [
+      39.55,
+      -0.002,
+      0.06
+     ],
+     "rot": [
+      19.5,
+      37.1,
+      -7.2
+     ],
+     "scale": [
+      0.621,
+      0.6,
+      0.644
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m356",
+     "pos": [
+      41.66,
+      -0.036,
+      -2.96
+     ],
+     "rot": [
+      15.6,
+      15.7,
+      -12.9
+     ],
+     "scale": [
+      0.621,
+      0.583,
+      0.57
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m357",
+     "pos": [
+      48.21,
+      -0.006,
+      -8.62
+     ],
+     "rot": [
+      15.0,
+      27.4,
+      -4.0
+     ],
+     "scale": [
+      0.684,
+      0.725,
+      0.731
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m360",
+     "pos": [
+      38.11,
+      -0.0,
+      3.84
+     ],
+     "rot": [
+      -15.3,
+      282.2,
+      -13.9
+     ],
+     "scale": [
+      0.71,
+      0.78,
+      0.776
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m361",
+     "pos": [
+      21.64,
+      -0.0,
+      44.76
+     ],
+     "rot": [
+      12.1,
+      79.8,
+      10.6
+     ],
+     "scale": [
+      0.638,
+      0.578,
+      0.631
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m362",
+     "pos": [
+      37.43,
+      -0.019,
+      9.97
+     ],
+     "rot": [
+      -1.5,
+      153.0,
+      21.1
+     ],
+     "scale": [
+      0.993,
+      0.993,
+      0.953
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m364",
+     "pos": [
+      44.74,
+      -0.0,
+      -4.11
+     ],
+     "rot": [
+      -14.6,
+      198.7,
+      10.2
+     ],
+     "scale": [
+      0.604,
+      0.558,
+      0.597
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m365",
+     "pos": [
+      42.75,
+      -0.0,
+      0.59
+     ],
+     "rot": [
+      -5.6,
+      161.3,
+      17.0
+     ],
+     "scale": [
+      0.769,
+      0.759,
+      0.756
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m368",
+     "pos": [
+      55.83,
+      -0.082,
+      -16.69
+     ],
+     "rot": [
+      0.4,
+      99.1,
+      19.3
+     ],
+     "scale": [
+      0.61,
+      0.66,
+      0.665
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m369",
+     "pos": [
+      34.99,
+      -0.0,
+      -16.1
+     ],
+     "rot": [
+      3.5,
+      175.4,
+      4.1
+     ],
+     "scale": [
+      0.621,
+      0.609,
+      0.634
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m370",
+     "pos": [
+      41.69,
+      -0.033,
+      -1.83
+     ],
+     "rot": [
+      18.5,
+      70.4,
+      4.8
+     ],
+     "scale": [
+      0.607,
+      0.619,
+      0.612
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m372",
+     "pos": [
+      1.47,
+      -0.012,
+      43.25
+     ],
+     "rot": [
+      3.8,
+      66.8,
+      20.4
+     ],
+     "scale": [
+      0.604,
+      0.606,
+      0.645
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m373",
+     "pos": [
+      57.43,
+      -0.047,
+      -14.82
+     ],
+     "rot": [
+      -6.1,
+      256.2,
+      -12.2
+     ],
+     "scale": [
+      0.577,
+      0.643,
+      0.575
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m377",
+     "pos": [
+      23.77,
+      -0.006,
+      41.98
+     ],
+     "rot": [
+      -1.7,
+      157.8,
+      17.2
+     ],
+     "scale": [
+      0.599,
+      0.571,
+      0.572
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m380",
+     "pos": [
+      25.39,
+      -0.067,
+      32.91
+     ],
+     "rot": [
+      19.2,
+      78.1,
+      5.1
+     ],
+     "scale": [
+      0.61,
+      0.635,
+      0.625
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m381",
+     "pos": [
+      28.47,
+      -0.049,
+      28.85
+     ],
+     "rot": [
+      7.8,
+      0.7,
+      -21.9
+     ],
+     "scale": [
+      0.572,
+      0.648,
+      0.589
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m382",
+     "pos": [
+      51.15,
+      -0.169,
+      -13.76
+     ],
+     "rot": [
+      -20.6,
+      234.9,
+      -10.1
+     ],
+     "scale": [
+      0.634,
+      0.708,
+      0.66
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m383",
+     "pos": [
+      37.14,
+      -0.046,
+      -16.79
+     ],
+     "rot": [
+      -4.2,
+      312.6,
+      -0.3
+     ],
+     "scale": [
+      0.569,
+      0.599,
+      0.569
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m384",
+     "pos": [
+      47.98,
+      -0.0,
+      -17.6
+     ],
+     "rot": [
+      1.7,
+      152.0,
+      12.3
+     ],
+     "scale": [
+      0.62,
+      0.598,
+      0.612
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m386",
+     "pos": [
+      30.46,
+      -0.006,
+      21.19
+     ],
+     "rot": [
+      17.2,
+      126.3,
+      21.4
+     ],
+     "scale": [
+      0.625,
+      0.645,
+      0.579
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m387",
+     "pos": [
+      35.2,
+      -0.002,
+      7.06
+     ],
+     "rot": [
+      -12.6,
+      298.0,
+      -18.9
+     ],
+     "scale": [
+      0.647,
+      0.602,
+      0.607
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m389",
+     "pos": [
+      38.77,
+      -0.0,
+      5.58
+     ],
+     "rot": [
+      -8.8,
+      303.7,
+      -18.9
+     ],
+     "scale": [
+      0.916,
+      0.894,
+      0.982
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m390",
+     "pos": [
+      57.4,
+      -0.0,
+      -16.45
+     ],
+     "rot": [
+      -6.0,
+      113.5,
+      18.4
+     ],
+     "scale": [
+      0.619,
+      0.615,
+      0.677
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m391",
+     "pos": [
+      22.92,
+      -0.0,
+      43.32
+     ],
+     "rot": [
+      14.7,
+      39.4,
+      -5.3
+     ],
+     "scale": [
+      0.693,
+      0.691,
+      0.724
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m392",
+     "pos": [
+      36.91,
+      -0.0,
+      11.07
+     ],
+     "rot": [
+      17.9,
+      93.5,
+      13.0
+     ],
+     "scale": [
+      1.032,
+      0.969,
+      1.04
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m393",
+     "pos": [
+      37.43,
+      -0.006,
+      9.23
+     ],
+     "rot": [
+      -22.6,
+      232.9,
+      1.6
+     ],
+     "scale": [
+      0.759,
+      0.748,
+      0.735
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m395",
+     "pos": [
+      34.47,
+      -0.008,
+      14.29
+     ],
+     "rot": [
+      23.4,
+      34.7,
+      -9.7
+     ],
+     "scale": [
+      0.935,
+      0.928,
+      0.972
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m396",
+     "pos": [
+      27.24,
+      -0.008,
+      23.94
+     ],
+     "rot": [
+      21.6,
+      100.2,
+      12.8
+     ],
+     "scale": [
+      0.589,
+      0.632,
+      0.628
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m398",
+     "pos": [
+      42.06,
+      -0.0,
+      -2.52
+     ],
+     "rot": [
+      -18.9,
+      228.3,
+      2.4
+     ],
+     "scale": [
+      0.59,
+      0.559,
+      0.576
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m399",
+     "pos": [
+      34.26,
+      -0.003,
+      13.57
+     ],
+     "rot": [
+      -23.6,
+      253.0,
+      -5.8
+     ],
+     "scale": [
+      0.784,
+      0.776,
+      0.87
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m400",
+     "pos": [
+      30.03,
+      -0.022,
+      20.49
+     ],
+     "rot": [
+      22.5,
+      37.1,
+      -14.6
+     ],
+     "scale": [
+      0.613,
+      0.594,
+      0.635
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m401",
+     "pos": [
+      24.31,
+      -0.116,
+      37.32
+     ],
+     "rot": [
+      17.2,
+      66.5,
+      2.5
+     ],
+     "scale": [
+      0.59,
+      0.631,
+      0.643
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m402",
+     "pos": [
+      24.08,
+      -0.072,
+      38.77
+     ],
+     "rot": [
+      -16.7,
+      238.9,
+      0.2
+     ],
+     "scale": [
+      0.944,
+      1.005,
+      0.958
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m403",
+     "pos": [
+      36.74,
+      -0.006,
+      -17.25
+     ],
+     "rot": [
+      -4.2,
+      338.9,
+      -1.4
+     ],
+     "scale": [
+      0.677,
+      0.708,
+      0.636
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m404",
+     "pos": [
+      19.88,
+      -0.0,
+      43.59
+     ],
+     "rot": [
+      -7.9,
+      149.2,
+      13.2
+     ],
+     "scale": [
+      0.585,
+      0.613,
+      0.623
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m406",
+     "pos": [
+      26.07,
+      -0.078,
+      38.68
+     ],
+     "rot": [
+      11.2,
+      115.3,
+      14.5
+     ],
+     "scale": [
+      0.965,
+      0.91,
+      0.953
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m408",
+     "pos": [
+      26.51,
+      -0.01,
+      32.15
+     ],
+     "rot": [
+      -10.4,
+      188.3,
+      16.8
+     ],
+     "scale": [
+      0.596,
+      0.577,
+      0.59
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m409",
+     "pos": [
+      40.62,
+      -0.0,
+      -16.63
+     ],
+     "rot": [
+      2.1,
+      202.5,
+      12.1
+     ],
+     "scale": [
+      0.614,
+      0.615,
+      0.575
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m410",
+     "pos": [
+      34.83,
+      -0.022,
+      13.79
+     ],
+     "rot": [
+      -24.3,
+      223.5,
+      5.9
+     ],
+     "scale": [
+      0.934,
+      0.886,
+      0.969
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m412",
+     "pos": [
+      24.71,
+      -0.0,
+      40.74
+     ],
+     "rot": [
+      -10.1,
+      299.6,
+      -15.2
+     ],
+     "scale": [
+      0.648,
+      0.729,
+      0.705
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m413",
+     "pos": [
+      22.06,
+      -0.068,
+      43.75
+     ],
+     "rot": [
+      15.0,
+      29.9,
+      -1.8
+     ],
+     "scale": [
+      0.566,
+      0.637,
+      0.582
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m414",
+     "pos": [
+      53.92,
+      -0.004,
+      -16.59
+     ],
+     "rot": [
+      -8.6,
+      268.8,
+      -20.8
+     ],
+     "scale": [
+      0.578,
+      0.558,
+      0.575
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m415",
+     "pos": [
+      -13.57,
+      -0.0,
+      43.35
+     ],
+     "rot": [
+      6.8,
+      84.9,
+      16.7
+     ],
+     "scale": [
+      0.876,
+      0.916,
+      0.879
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m416",
+     "pos": [
+      38.61,
+      -0.001,
+      6.87
+     ],
+     "rot": [
+      -14.7,
+      187.8,
+      16.4
+     ],
+     "scale": [
+      0.921,
+      0.812,
+      0.83
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m417",
+     "pos": [
+      39.72,
+      -0.062,
+      -17.59
+     ],
+     "rot": [
+      -13.8,
+      244.8,
+      6.5
+     ],
+     "scale": [
+      0.641,
+      0.553,
+      0.602
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m418",
+     "pos": [
+      58.03,
+      -0.0,
+      -14.7
+     ],
+     "rot": [
+      5.8,
+      69.1,
+      9.2
+     ],
+     "scale": [
+      0.82,
+      0.759,
+      0.763
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m419",
+     "pos": [
+      50.54,
+      -0.001,
+      -17.27
+     ],
+     "rot": [
+      -22.3,
+      208.6,
+      4.8
+     ],
+     "scale": [
+      0.726,
+      0.725,
+      0.68
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m421",
+     "pos": [
+      29.0,
+      -0.01,
+      19.15
+     ],
+     "rot": [
+      -26.7,
+      238.8,
+      2.0
+     ],
+     "scale": [
+      0.633,
+      0.566,
+      0.571
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m425",
+     "pos": [
+      0.22,
+      -0.006,
+      42.46
+     ],
+     "rot": [
+      -16.1,
+      121.6,
+      15.4
+     ],
+     "scale": [
+      0.875,
+      0.86,
+      0.871
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m427",
+     "pos": [
+      27.93,
+      -0.01,
+      20.37
+     ],
+     "rot": [
+      -14.7,
+      188.5,
+      22.7
+     ],
+     "scale": [
+      0.574,
+      0.56,
+      0.597
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m428",
+     "pos": [
+      54.8,
+      -0.0,
+      -17.56
+     ],
+     "rot": [
+      -18.7,
+      179.8,
+      6.6
+     ],
+     "scale": [
+      0.637,
+      0.563,
+      0.612
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m429",
+     "pos": [
+      41.3,
+      -0.007,
+      2.75
+     ],
+     "rot": [
+      -8.3,
+      302.1,
+      -17.8
+     ],
+     "scale": [
+      0.691,
+      0.699,
+      0.67
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m430",
+     "pos": [
+      47.52,
+      -0.076,
+      -14.27
+     ],
+     "rot": [
+      -8.7,
+      296.4,
+      -28.5
+     ],
+     "scale": [
+      0.658,
+      0.694,
+      0.726
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m431",
+     "pos": [
+      37.87,
+      -0.0,
+      9.22
+     ],
+     "rot": [
+      -8.1,
+      167.5,
+      19.8
+     ],
+     "scale": [
+      1.092,
+      1.031,
+      1.063
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m433",
+     "pos": [
+      32.35,
+      -0.007,
+      15.71
+     ],
+     "rot": [
+      -20.5,
+      274.7,
+      -13.7
+     ],
+     "scale": [
+      0.675,
+      0.663,
+      0.672
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m435",
+     "pos": [
+      21.43,
+      -0.057,
+      44.39
+     ],
+     "rot": [
+      10.0,
+      85.8,
+      11.2
+     ],
+     "scale": [
+      0.585,
+      0.618,
+      0.607
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m436",
+     "pos": [
+      51.2,
+      -0.011,
+      -15.01
+     ],
+     "rot": [
+      18.3,
+      79.6,
+      20.0
+     ],
+     "scale": [
+      0.599,
+      0.622,
+      0.648
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m437",
+     "pos": [
+      36.83,
+      -0.001,
+      10.25
+     ],
+     "rot": [
+      12.0,
+      114.9,
+      19.9
+     ],
+     "scale": [
+      0.767,
+      0.771,
+      0.734
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m440",
+     "pos": [
+      44.73,
+      -0.0,
+      -2.46
+     ],
+     "rot": [
+      16.1,
+      64.2,
+      3.3
+     ],
+     "scale": [
+      0.768,
+      0.67,
+      0.771
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m442",
+     "pos": [
+      25.13,
+      -0.0,
+      34.37
+     ],
+     "rot": [
+      4.4,
+      341.2,
+      -18.6
+     ],
+     "scale": [
+      0.623,
+      0.637,
+      0.569
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m443",
+     "pos": [
+      -32.8,
+      -0.0,
+      40.89
+     ],
+     "rot": [
+      14.2,
+      342.3,
+      -6.1
+     ],
+     "scale": [
+      0.612,
+      0.64,
+      0.622
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m444",
+     "pos": [
+      -0.11,
+      -0.019,
+      42.67
+     ],
+     "rot": [
+      -20.3,
+      186.3,
+      -7.0
+     ],
+     "scale": [
+      0.853,
+      0.912,
+      0.888
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m445",
+     "pos": [
+      57.63,
+      -0.0,
+      -15.59
+     ],
+     "rot": [
+      -11.1,
+      131.2,
+      16.4
+     ],
+     "scale": [
+      0.616,
+      0.559,
+      0.613
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m446",
+     "pos": [
+      35.64,
+      -0.008,
+      12.29
+     ],
+     "rot": [
+      -19.4,
+      276.3,
+      -14.8
+     ],
+     "scale": [
+      0.674,
+      0.664,
+      0.731
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m447",
+     "pos": [
+      30.5,
+      -0.008,
+      19.62
+     ],
+     "rot": [
+      25.6,
+      44.8,
+      -6.8
+     ],
+     "scale": [
+      0.692,
+      0.693,
+      0.695
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m450",
+     "pos": [
+      47.24,
+      -0.063,
+      -13.11
+     ],
+     "rot": [
+      -28.4,
+      243.3,
+      -10.3
+     ],
+     "scale": [
+      0.581,
+      0.628,
+      0.605
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m451",
+     "pos": [
+      4.66,
+      -0.0,
+      44.14
+     ],
+     "rot": [
+      9.5,
+      283.4,
+      -17.5
+     ],
+     "scale": [
+      0.915,
+      0.9,
+      0.891
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m452",
+     "pos": [
+      -4.06,
+      -0.006,
+      41.6
+     ],
+     "rot": [
+      -16.2,
+      234.1,
+      -15.3
+     ],
+     "scale": [
+      0.918,
+      0.843,
+      0.857
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m454",
+     "pos": [
+      38.9,
+      -0.054,
+      5.21
+     ],
+     "rot": [
+      16.6,
+      20.8,
+      -12.2
+     ],
+     "scale": [
+      0.641,
+      0.614,
+      0.573
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m455",
+     "pos": [
+      51.95,
+      -0.065,
+      -15.65
+     ],
+     "rot": [
+      26.0,
+      16.5,
+      -6.0
+     ],
+     "scale": [
+      0.637,
+      0.558,
+      0.613
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m456",
+     "pos": [
+      39.09,
+      -0.061,
+      4.88
+     ],
+     "rot": [
+      2.8,
+      140.4,
+      20.2
+     ],
+     "scale": [
+      0.603,
+      0.624,
+      0.609
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m457",
+     "pos": [
+      34.94,
+      -0.007,
+      12.81
+     ],
+     "rot": [
+      -20.3,
+      203.8,
+      13.5
+     ],
+     "scale": [
+      0.57,
+      0.555,
+      0.583
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m458",
+     "pos": [
+      39.61,
+      -0.008,
+      6.58
+     ],
+     "rot": [
+      12.1,
+      109.6,
+      16.0
+     ],
+     "scale": [
+      0.731,
+      0.798,
+      0.796
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m460",
+     "pos": [
+      0.83,
+      -0.0,
+      42.88
+     ],
+     "rot": [
+      12.6,
+      291.4,
+      -17.3
+     ],
+     "scale": [
+      1.001,
+      0.991,
+      0.958
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m463",
+     "pos": [
+      -20.42,
+      -0.0,
+      44.12
+     ],
+     "rot": [
+      11.7,
+      329.2,
+      -9.5
+     ],
+     "scale": [
+      0.705,
+      0.718,
+      0.704
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m464",
+     "pos": [
+      48.98,
+      -0.0,
+      -17.62
+     ],
+     "rot": [
+      8.8,
+      112.2,
+      11.7
+     ],
+     "scale": [
+      0.589,
+      0.589,
+      0.581
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m466",
+     "pos": [
+      47.52,
+      -0.003,
+      -11.17
+     ],
+     "rot": [
+      -24.7,
+      220.6,
+      1.4
+     ],
+     "scale": [
+      0.593,
+      0.603,
+      0.634
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m467",
+     "pos": [
+      36.55,
+      -0.0,
+      8.11
+     ],
+     "rot": [
+      -20.9,
+      248.4,
+      -3.5
+     ],
+     "scale": [
+      0.638,
+      0.595,
+      0.594
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m468",
+     "pos": [
+      42.82,
+      -0.0,
+      0.05
+     ],
+     "rot": [
+      9.0,
+      351.8,
+      -16.3
+     ],
+     "scale": [
+      0.714,
+      0.674,
+      0.684
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m469",
+     "pos": [
+      28.74,
+      -0.006,
+      18.29
+     ],
+     "rot": [
+      -10.0,
+      171.7,
+      25.5
+     ],
+     "scale": [
+      0.641,
+      0.633,
+      0.569
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m470",
+     "pos": [
+      24.0,
+      -0.13,
+      40.42
+     ],
+     "rot": [
+      15.4,
+      37.1,
+      -6.8
+     ],
+     "scale": [
+      0.679,
+      0.738,
+      0.695
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m471",
+     "pos": [
+      -19.04,
+      -0.0,
+      44.3
+     ],
+     "rot": [
+      -7.7,
+      259.9,
+      -10.1
+     ],
+     "scale": [
+      0.683,
+      0.751,
+      0.72
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m472",
+     "pos": [
+      26.85,
+      -0.042,
+      31.51
+     ],
+     "rot": [
+      18.5,
+      45.3,
+      -7.7
+     ],
+     "scale": [
+      0.642,
+      0.594,
+      0.63
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m473",
+     "pos": [
+      39.6,
+      -0.032,
+      4.1
+     ],
+     "rot": [
+      20.1,
+      58.2,
+      0.2
+     ],
+     "scale": [
+      0.644,
+      0.577,
+      0.584
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m474",
+     "pos": [
+      58.95,
+      -0.0,
+      -14.8
+     ],
+     "rot": [
+      -5.5,
+      243.7,
+      -7.9
+     ],
+     "scale": [
+      0.827,
+      0.759,
+      0.736
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m476",
+     "pos": [
+      53.38,
+      -0.005,
+      -17.57
+     ],
+     "rot": [
+      -14.1,
+      155.9,
+      19.1
+     ],
+     "scale": [
+      0.886,
+      0.891,
+      0.882
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m478",
+     "pos": [
+      36.91,
+      -0.0,
+      -15.96
+     ],
+     "rot": [
+      4.1,
+      135.0,
+      1.6
+     ],
+     "scale": [
+      0.626,
+      0.59,
+      0.582
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m479",
+     "pos": [
+      39.0,
+      -0.001,
+      4.51
+     ],
+     "rot": [
+      17.2,
+      89.2,
+      10.2
+     ],
+     "scale": [
+      0.597,
+      0.61,
+      0.625
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m480",
+     "pos": [
+      22.91,
+      -0.0,
+      42.53
+     ],
+     "rot": [
+      14.3,
+      37.2,
+      -5.7
+     ],
+     "scale": [
+      0.679,
+      0.632,
+      0.695
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m481",
+     "pos": [
+      29.54,
+      -0.02,
+      22.27
+     ],
+     "rot": [
+      17.9,
+      118.5,
+      18.2
+     ],
+     "scale": [
+      0.594,
+      0.572,
+      0.622
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m482",
+     "pos": [
+      23.74,
+      -0.0,
+      44.41
+     ],
+     "rot": [
+      -11.7,
+      260.7,
+      -10.5
+     ],
+     "scale": [
+      0.953,
+      0.935,
+      0.894
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m483",
+     "pos": [
+      49.04,
+      -0.039,
+      -10.01
+     ],
+     "rot": [
+      -13.7,
+      193.4,
+      7.7
+     ],
+     "scale": [
+      0.611,
+      0.588,
+      0.639
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m484",
+     "pos": [
+      2.01,
+      -0.003,
+      43.34
+     ],
+     "rot": [
+      -19.8,
+      148.3,
+      6.5
+     ],
+     "scale": [
+      0.714,
+      0.808,
+      0.717
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m486",
+     "pos": [
+      40.9,
+      -0.0,
+      -3.37
+     ],
+     "rot": [
+      12.6,
+      0.1,
+      -17.9
+     ],
+     "scale": [
+      0.696,
+      0.688,
+      0.707
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m487",
+     "pos": [
+      33.41,
+      -0.006,
+      11.17
+     ],
+     "rot": [
+      4.7,
+      140.0,
+      23.3
+     ],
+     "scale": [
+      0.633,
+      0.57,
+      0.615
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m488",
+     "pos": [
+      29.33,
+      -0.09,
+      21.29
+     ],
+     "rot": [
+      25.4,
+      64.3,
+      -2.6
+     ],
+     "scale": [
+      0.607,
+      0.594,
+      0.636
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m489",
+     "pos": [
+      58.69,
+      -0.0,
+      -16.66
+     ],
+     "rot": [
+      -4.5,
+      288.5,
+      -15.0
+     ],
+     "scale": [
+      0.776,
+      0.82,
+      0.815
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m491",
+     "pos": [
+      22.22,
+      -0.0,
+      43.41
+     ],
+     "rot": [
+      -3.5,
+      294.3,
+      -13.9
+     ],
+     "scale": [
+      0.572,
+      0.633,
+      0.623
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m492",
+     "pos": [
+      35.54,
+      -0.072,
+      9.43
+     ],
+     "rot": [
+      -20.7,
+      257.5,
+      -6.9
+     ],
+     "scale": [
+      0.623,
+      0.568,
+      0.601
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m495",
+     "pos": [
+      -24.46,
+      -0.0,
+      44.19
+     ],
+     "rot": [
+      -2.6,
+      267.7,
+      -13.7
+     ],
+     "scale": [
+      0.647,
+      0.673,
+      0.635
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m496",
+     "pos": [
+      26.16,
+      -0.0,
+      39.09
+     ],
+     "rot": [
+      -5.3,
+      316.6,
+      -17.2
+     ],
+     "scale": [
+      0.924,
+      0.874,
+      1.0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m497",
+     "pos": [
+      21.84,
+      -0.0,
+      43.14
+     ],
+     "rot": [
+      14.2,
+      33.5,
+      -1.8
+     ],
+     "scale": [
+      0.72,
+      0.621,
+      0.692
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m499",
+     "pos": [
+      41.81,
+      -0.008,
+      0.08
+     ],
+     "rot": [
+      -18.5,
+      223.5,
+      3.9
+     ],
+     "scale": [
+      0.639,
+      0.554,
+      0.58
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m501",
+     "pos": [
+      39.3,
+      -0.119,
+      5.82
+     ],
+     "rot": [
+      5.3,
+      133.3,
+      20.8
+     ],
+     "scale": [
+      0.62,
+      0.636,
+      0.643
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m502",
+     "pos": [
+      27.72,
+      -0.003,
+      29.27
+     ],
+     "rot": [
+      -1.8,
+      164.6,
+      21.4
+     ],
+     "scale": [
+      0.661,
+      0.672,
+      0.715
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m503",
+     "pos": [
+      34.11,
+      -0.003,
+      13.9
+     ],
+     "rot": [
+      -11.6,
+      175.7,
+      21.7
+     ],
+     "scale": [
+      0.629,
+      0.586,
+      0.616
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill.fbx",
+     "name": "trees_grass_hill_m505",
+     "pos": [
+      24.8,
+      -0.093,
+      39.4
+     ],
+     "rot": [
+      -8.5,
+      304.5,
+      -15.9
+     ],
+     "scale": [
+      0.718,
+      0.725,
+      0.681
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m506",
+     "pos": [
+      -35.33,
+      -0.0,
+      40.35
+     ],
+     "rot": [
+      -11.1,
+      158.7,
+      3.1
+     ],
+     "scale": [
+      1.135,
+      1.126,
+      1.153
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_b.fbx",
+     "name": "trees_grass_tuft_b_m507",
+     "pos": [
+      22.01,
+      -0.0,
+      41.73
+     ],
+     "rot": [
+      -11.4,
+      190.0,
+      10.7
+     ],
+     "scale": [
+      0.661,
+      0.618,
+      0.692
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m509",
+     "pos": [
+      40.21,
+      -0.137,
+      -15.97
+     ],
+     "rot": [
+      -4.5,
+      2.2,
+      -10.2
+     ],
+     "scale": [
+      0.743,
+      0.662,
+      0.662
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_b.fbx",
+     "name": "trees_weeds_b_m512",
+     "pos": [
+      29.38,
+      -0.02,
+      23.9
+     ],
+     "rot": [
+      20.9,
+      37.2,
+      -13.9
+     ],
+     "scale": [
+      0.668,
+      0.74,
+      0.691
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m514",
+     "pos": [
+      42.78,
+      -0.0,
+      -15.29
+     ],
+     "rot": [
+      -3.4,
+      0.5,
+      -8.0
+     ],
+     "scale": [
+      0.631,
+      0.563,
+      0.649
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_c.fbx",
+     "name": "trees_grass_hill_c_m518",
+     "pos": [
+      28.36,
+      -0.112,
+      27.42
+     ],
+     "rot": [
+      -13.4,
+      195.8,
+      18.7
+     ],
+     "scale": [
+      0.625,
+      0.627,
+      0.571
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_hill_b.fbx",
+     "name": "trees_grass_hill_b_m521",
+     "pos": [
+      30.8,
+      -0.009,
+      22.46
+     ],
+     "rot": [
+      -25.2,
+      241.3,
+      5.2
+     ],
+     "scale": [
+      0.645,
+      0.707,
+      0.627
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m522",
+     "pos": [
+      35.05,
+      -0.002,
+      9.74
+     ],
+     "rot": [
+      -17.3,
+      279.9,
+      -14.2
+     ],
+     "scale": [
+      0.685,
+      0.669,
+      0.738
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m523",
+     "pos": [
+      55.52,
+      -0.0,
+      -17.96
+     ],
+     "rot": [
+      17.2,
+      26.5,
+      2.5
+     ],
+     "scale": [
+      0.565,
+      0.646,
+      0.624
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_weeds_a.fbx",
+     "name": "trees_weeds_a_m524",
+     "pos": [
+      -13.15,
+      -0.006,
+      43.19
+     ],
+     "rot": [
+      -17.5,
+      179.2,
+      5.2
+     ],
+     "scale": [
+      0.922,
+      0.875,
+      0.868
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_grass_tuft_a.fbx",
+     "name": "trees_grass_tuft_a_m525",
+     "pos": [
+      30.13,
+      -0.007,
+      21.3
+     ],
+     "rot": [
+      -7.4,
+      177.7,
+      25.6
+     ],
+     "scale": [
+      0.629,
+      0.616,
+      0.601
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mound_Meadow",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_meadow_00.fbx",
+     "name": "trees_meadow_00",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_01.fbx",
+     "name": "trees_meadow_01",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_02.fbx",
+     "name": "trees_meadow_02",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_03.fbx",
+     "name": "trees_meadow_03",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_04.fbx",
+     "name": "trees_meadow_04",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_05.fbx",
+     "name": "trees_meadow_05",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_06.fbx",
+     "name": "trees_meadow_06",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_07.fbx",
+     "name": "trees_meadow_07",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_08.fbx",
+     "name": "trees_meadow_08",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_09.fbx",
+     "name": "trees_meadow_09",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_10.fbx",
+     "name": "trees_meadow_10",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_11.fbx",
+     "name": "trees_meadow_11",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_12.fbx",
+     "name": "trees_meadow_12",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_13.fbx",
+     "name": "trees_meadow_13",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_14.fbx",
+     "name": "trees_meadow_14",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Clutter_Small_MoundMown",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_meadow_15.fbx",
+     "name": "trees_meadow_15",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_16.fbx",
+     "name": "trees_meadow_16",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_17.fbx",
+     "name": "trees_meadow_17",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_18.fbx",
+     "name": "trees_meadow_18",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_19.fbx",
+     "name": "trees_meadow_19",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_20.fbx",
+     "name": "trees_meadow_20",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_21.fbx",
+     "name": "trees_meadow_21",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "trees_GrassWeeds_MoundBank",
+   "static": false,
+   "collider": "none",
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Vegetation/trees_meadow_22.fbx",
+     "name": "trees_meadow_22",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_23.fbx",
+     "name": "trees_meadow_23",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_24.fbx",
+     "name": "trees_meadow_24",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_25.fbx",
+     "name": "trees_meadow_25",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_26.fbx",
+     "name": "trees_meadow_26",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "asset": "Models/Vegetation/trees_meadow_27.fbx",
+     "name": "trees_meadow_27",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

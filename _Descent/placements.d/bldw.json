@@ -1,0 +1,104 @@
+{
+ "groups": [
+  {
+   "name": "Bld_W38",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 2.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldw38.fbx",
+     "name": "bldw38",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_WRedShop",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 2.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldw_redshop.fbx",
+     "name": "bldw_redshop",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_W36",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 2.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldw36.fbx",
+     "name": "bldw36",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "W36_Festoon",
+   "static": true,
+   "collider": "none",
+   "lightmap_scale": 1.0,
+   "lightmapped": false,
+   "cast_shadows": false,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/bldw36_festoon.fbx",
+     "name": "bldw36_festoon",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

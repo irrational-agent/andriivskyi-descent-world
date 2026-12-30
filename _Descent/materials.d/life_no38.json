@@ -1,0 +1,5 @@
+{"materials": [
+ {"name": "M_LifeNo38_Print", "shader": "cutout", "cutoff": 0.45, "color": "#FFFFFF", "albedo": "bldw/life_no38_sheet_albedo_a.png", "smoothness": 0.2, "metallic": 0, "tile_m": 0},
+ {"name": "M_LifeNo38_Slab", "shader": "standard", "color": "#3A3B3C", "albedo": "Lib/granite_grey/granite_grey_albedo.png", "normal": "Lib/granite_grey/granite_grey_normal.png", "normal_scale": 0.5, "smoothness": 0.6, "metallic": 0, "tile_m": 1.5},
+ {"name": "M_LifeNo38_Bulb", "cloth": 1.0, "shader": "standard", "color": "#F2E2C6", "smoothness": 0.8, "metallic": 0, "emission": "#FFCB94", "emission_intensity": 1.0}
+]}

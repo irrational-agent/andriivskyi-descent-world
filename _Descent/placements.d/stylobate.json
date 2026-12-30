@@ -1,0 +1,204 @@
+{
+ "groups": [
+  {
+   "name": "Ground_Terrace",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/stylobate_terrace.fbx",
+     "name": "stylobate_terrace",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_Gallery",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/stylobate_gallery.fbx",
+     "name": "stylobate_gallery",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ground_StylobateAnnexLot",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Ground/stylobate_annexlot.fbx",
+     "name": "stylobate_annexlot",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_StylobateWalls",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/stylobate_walls.fbx",
+     "name": "stylobate_walls",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_StylobateParapet",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/stylobate_parapet.fbx",
+     "name": "stylobate_parapet",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bld_StylobateAnnex",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/stylobate_annex.fbx",
+     "name": "stylobate_annex",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lm_StylobateRailings",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/stylobate_railings.fbx",
+     "name": "stylobate_railings",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lm_StylobatePalisade",
+   "static": true,
+   "collider": "keep",
+   "lightmap_scale": 1.0,
+   "lightmapped": true,
+   "cast_shadows": true,
+   "snap_to_ground": false,
+   "items": [
+    {
+     "asset": "Models/Buildings/stylobate_palisade.fbx",
+     "name": "stylobate_palisade",
+     "pos": [
+      1.3,
+      0,
+      1.04
+     ],
+     "rot": [
+      0,
+      49.5,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

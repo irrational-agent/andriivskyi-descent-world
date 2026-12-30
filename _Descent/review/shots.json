@@ -1,0 +1,4831 @@
+{
+ "width": 1600,
+ "height": 900,
+ "thumbnail": "T01_thumbnail",
+ "shots": [
+  {
+   "name": "P01_spawn",
+   "pos": [
+    18.3,
+    1.6,
+    -57.5
+   ],
+   "look_at": [
+    1.3,
+    18,
+    1.04
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "P02_stairs_gate",
+   "pos": [
+    15.41,
+    1.6,
+    -50.58
+   ],
+   "look_at": [
+    2.97,
+    4,
+    -20.55
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "P03_stairs_mid_up",
+   "pos": [
+    9.48,
+    1.6,
+    -36.26
+   ],
+   "look_at": [
+    1.3,
+    22,
+    1.04
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "P04_stairs_mid_down",
+   "pos": [
+    7.94,
+    1.6,
+    -32.56
+   ],
+   "look_at": [
+    21.34,
+    -9,
+    -64.9
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "P05_stairs_top",
+   "pos": [
+    4.12,
+    1.6,
+    -23.32
+   ],
+   "look_at": [
+    1.3,
+    14,
+    1.04
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "P06_stairs_closeup",
+   "pos": [
+    10.12,
+    1.6,
+    -43.57
+   ],
+   "look_at": [
+    12.93,
+    -4.5,
+    -38.07
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "T01_west_front",
+   "pos": [
+    -16.57,
+    1.6,
+    -14.22
+   ],
+   "look_at": [
+    -4.78,
+    11,
+    -4.16
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "T02_south_side",
+   "pos": [
+    9.84,
+    1.6,
+    -12.04
+   ],
+   "look_at": [
+    1.3,
+    13,
+    1.04
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "T03_north_side",
+   "pos": [
+    -10.29,
+    1.6,
+    11.53
+   ],
+   "look_at": [
+    1.3,
+    13,
+    1.04
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "T04_apse",
+   "pos": [
+    18.55,
+    1.6,
+    3.94
+   ],
+   "look_at": [
+    5.86,
+    12,
+    4.94
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "T05_south_west_diag",
+   "pos": [
+    -6.83,
+    1.6,
+    -25.63
+   ],
+   "look_at": [
+    -0.22,
+    14,
+    -0.26
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "T06_north_west_diag",
+   "pos": [
+    -26.31,
+    1.6,
+    -2.81
+   ],
+   "look_at": [
+    -0.22,
+    14,
+    -0.26
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "T07_parapet_close",
+   "pos": [
+    12.69,
+    1.6,
+    -9.22
+   ],
+   "look_at": [
+    17.61,
+    0.9,
+    -8.05
+   ],
+   "fov": 45,
+   "above_ground": true
+  },
+  {
+   "name": "T08_portal_close",
+   "pos": [
+    -14.29,
+    1.6,
+    -12.27
+   ],
+   "look_at": [
+    -7.06,
+    3.2,
+    -6.1
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "T09_up_dome",
+   "pos": [
+    -6.83,
+    1.6,
+    -25.63
+   ],
+   "look_at": [
+    1.3,
+    34,
+    1.04
+   ],
+   "fov": 75,
+   "above_ground": true
+  },
+  {
+   "name": "V01_vista_north_west",
+   "pos": [
+    -7.5,
+    1.6,
+    14.1
+   ],
+   "look_at": [
+    -212.84,
+    -70,
+    344.16
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "V02_vista_north_east",
+   "pos": [
+    12.77,
+    1.6,
+    16.1
+   ],
+   "look_at": [
+    284.09,
+    -75,
+    439.8
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "V03_vista_east",
+   "pos": [
+    17.96,
+    1.6,
+    10.01
+   ],
+   "look_at": [
+    478.91,
+    -75,
+    211.68
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "V04_vista_south_east",
+   "pos": [
+    16.45,
+    1.6,
+    -7.46
+   ],
+   "look_at": [
+    321.89,
+    -50,
+    -251.17
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "V05_street_from_parapet",
+   "pos": [
+    -22.91,
+    1.6,
+    -9.11
+   ],
+   "look_at": [
+    -48.19,
+    -10,
+    -14.92
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "V06_stairs_from_terrace",
+   "pos": [
+    2.0,
+    1.6,
+    -19.41
+   ],
+   "look_at": [
+    14.45,
+    -7.5,
+    -48.27
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "G01_gallery_along",
+   "pos": [
+    -11.59,
+    1.6,
+    -25.75
+   ],
+   "look_at": [
+    -30.57,
+    -6.3,
+    -3.83
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "D01_ch10_to_church",
+   "pos": [
+    13.55,
+    1.6,
+    -66.1
+   ],
+   "look_at": [
+    1.3,
+    14,
+    1.04
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "D02_ch40_to_church",
+   "pos": [
+    -7.08,
+    1.6,
+    -44.32
+   ],
+   "look_at": [
+    1.3,
+    16,
+    1.04
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "D03_ch70_up_stylobate",
+   "pos": [
+    -24.74,
+    1.6,
+    -20.07
+   ],
+   "look_at": [
+    -21.72,
+    -1,
+    -12.04
+   ],
+   "fov": 75,
+   "above_ground": true
+  },
+  {
+   "name": "D05_ch100_back_up",
+   "pos": [
+    -38.12,
+    1.6,
+    6.13
+   ],
+   "look_at": [
+    1.3,
+    14,
+    1.04
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "D06_ch130_classic",
+   "pos": [
+    -41.43,
+    1.6,
+    35.94
+   ],
+   "look_at": [
+    1.3,
+    16,
+    1.04
+   ],
+   "fov": 55,
+   "above_ground": true
+  },
+  {
+   "name": "D04_ch60_down_street",
+   "pos": [
+    -18.85,
+    1.6,
+    -28.15
+   ],
+   "look_at": [
+    -39.22,
+    -12.5,
+    16.06
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "D07_ch128_down_beyond",
+   "pos": [
+    -41.21,
+    1.6,
+    33.95
+   ],
+   "look_at": [
+    -70.02,
+    -21,
+    70.0
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "D08_ch85_up_street",
+   "pos": [
+    -33.2,
+    1.6,
+    -7.73
+   ],
+   "look_at": [
+    -0.24,
+    -6.5,
+    -51.62
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "Q01_square_east",
+   "pos": [
+    31.0,
+    1.6,
+    -36.0
+   ],
+   "look_at": [
+    2.97,
+    -1,
+    -20.55
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "Q02_square_to_d14",
+   "pos": [
+    14.0,
+    1.6,
+    -62.0
+   ],
+   "look_at": [
+    36.0,
+    -2.0,
+    -50.0
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "Q03_junction_north",
+   "pos": [
+    18.0,
+    1.6,
+    -75.5
+   ],
+   "look_at": [
+    1.3,
+    14,
+    1.04
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "Q04_junction_south",
+   "pos": [
+    18.0,
+    1.6,
+    -76.0
+   ],
+   "look_at": [
+    20.0,
+    -4.0,
+    -140.0
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "O1_top",
+   "pos": [
+    0,
+    170,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "O2_aerial_south_west",
+   "pos": [
+    -85,
+    32,
+    -105
+   ],
+   "look_at": [
+    0,
+    6,
+    0
+   ],
+   "fov": 50
+  },
+  {
+   "name": "O3_aerial_north_east",
+   "pos": [
+    95,
+    28,
+    95
+   ],
+   "look_at": [
+    0,
+    8,
+    0
+   ],
+   "fov": 50
+  },
+  {
+   "name": "O4_aerial_north_west",
+   "pos": [
+    -115,
+    10,
+    70
+   ],
+   "look_at": [
+    0,
+    10,
+    0
+   ],
+   "fov": 50
+  },
+  {
+   "name": "O5_aerial_south_east",
+   "pos": [
+    84,
+    46,
+    -108
+   ],
+   "look_at": [
+    0,
+    8,
+    0
+   ],
+   "fov": 50
+  },
+  {
+   "name": "T01_thumbnail",
+   "pos": [
+    -41.43,
+    1.7,
+    35.94
+   ],
+   "look_at": [
+    1.3,
+    15,
+    1.04
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "H01_no38_front",
+   "pos": [
+    -2.2,
+    1.6,
+    -49.2
+   ],
+   "look_at": [
+    -13,
+    -4,
+    -57
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "H02_no38_from_square",
+   "pos": [
+    0.0,
+    1.6,
+    -72.0
+   ],
+   "look_at": [
+    -20,
+    -4,
+    -50
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "H03_redshop_front",
+   "pos": [
+    -16.8,
+    1.6,
+    -31.3
+   ],
+   "look_at": [
+    -27,
+    -6,
+    -38.5
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "H04_no36_front",
+   "pos": [
+    -27.0,
+    1.6,
+    -14.7
+   ],
+   "look_at": [
+    -38,
+    -5,
+    -22.5
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "H05_cafe_front",
+   "pos": [
+    -39.5,
+    1.6,
+    2.7
+   ],
+   "look_at": [
+    -50,
+    -8,
+    -4
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "H06_no34_front",
+   "pos": [
+    -37.5,
+    1.6,
+    20.0
+   ],
+   "look_at": [
+    -55,
+    -7,
+    22
+   ],
+   "fov": 80,
+   "above_ground": true
+  },
+  {
+   "name": "H07_no34_from_below",
+   "pos": [
+    -40.0,
+    1.6,
+    38.0
+   ],
+   "look_at": [
+    -56,
+    -6,
+    14
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "H08_no34_from_above",
+   "pos": [
+    -36.0,
+    1.6,
+    0.0
+   ],
+   "look_at": [
+    -56,
+    -8,
+    30
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "H09_well_and_bend",
+   "pos": [
+    -45.0,
+    1.6,
+    37.0
+   ],
+   "look_at": [
+    -62,
+    -16,
+    52
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "H10_d14_front",
+   "pos": [
+    24.0,
+    1.6,
+    -72.0
+   ],
+   "look_at": [
+    36,
+    2,
+    -61
+   ],
+   "fov": 75,
+   "above_ground": true
+  },
+  {
+   "name": "H11_d12_corner",
+   "pos": [
+    33.0,
+    1.6,
+    -80.0
+   ],
+   "look_at": [
+    55,
+    0,
+    -84
+   ],
+   "fov": 70,
+   "above_ground": true
+  },
+  {
+   "name": "H12_museum_far",
+   "pos": [
+    2.0,
+    1.6,
+    -75.0
+   ],
+   "look_at": [
+    -100,
+    8,
+    -75
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "U01_urn_close",
+   "pos": [
+    9.69,
+    1.6,
+    -12.25
+   ],
+   "look_at": [
+    10.18,
+    1.86,
+    -13.67
+   ],
+   "fov": 50
+  },
+  {
+   "name": "U02_post_plinth",
+   "pos": [
+    13.25,
+    1.6,
+    -8.94
+   ],
+   "look_at": [
+    15.2,
+    0.45,
+    -9.38
+   ],
+   "fov": 50
+  },
+  {
+   "name": "U03_rail_rosette",
+   "pos": [
+    8.07,
+    1.25,
+    -14.28
+   ],
+   "look_at": [
+    7.97,
+    0.62,
+    -15.55
+   ],
+   "fov": 50
+  },
+  {
+   "name": "U04_newel_close",
+   "pos": [
+    11.72,
+    1.6,
+    -11.23
+   ],
+   "look_at": [
+    12.69,
+    1.12,
+    -11.52
+   ],
+   "fov": 50
+  },
+  {
+   "name": "S01_monument_front_3m",
+   "pos": [
+    31.14,
+    -5.0,
+    -68.92
+   ],
+   "look_at": [
+    33.6,
+    -5.5,
+    -67.2
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S02_monument_from_square_8m",
+   "pos": [
+    28.0,
+    -5.25,
+    -61.0
+   ],
+   "look_at": [
+    33.6,
+    -5.5,
+    -67.2
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S03_sign_pole_and_signal",
+   "pos": [
+    12.0,
+    -6.1,
+    -53.0
+   ],
+   "look_at": [
+    7.0,
+    -5.6,
+    -46.0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S04_mannequins",
+   "pos": [
+    -10.627,
+    -6.1,
+    -28.338
+   ],
+   "look_at": [
+    -10.238,
+    -6.55,
+    -26.098
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S05_view_panel",
+   "pos": [
+    10.6,
+    1.6,
+    14.9
+   ],
+   "look_at": [
+    11.24,
+    1.1,
+    16.85
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK01_square_aisle_from_south",
+   "pos": [
+    5.5,
+    1.6,
+    -78.0
+   ],
+   "above_ground": true,
+   "rot": [
+    3,
+    97,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK02_square_aisle_from_north",
+   "pos": [
+    20.6,
+    1.6,
+    -62.5
+   ],
+   "above_ground": true,
+   "rot": [
+    3,
+    137,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK03_square_stall_close",
+   "pos": [
+    29.0,
+    1.6,
+    -75.0
+   ],
+   "above_ground": true,
+   "rot": [
+    10,
+    52,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK04_no38_row_along",
+   "pos": [
+    2.0,
+    1.6,
+    -60.0
+   ],
+   "above_ground": true,
+   "rot": [
+    1.3,
+    305.5,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK05_no38_tent_close",
+   "pos": [
+    -2.9,
+    1.6,
+    -56.9
+   ],
+   "above_ground": true,
+   "rot": [
+    5.9,
+    229.2,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK06_head_row",
+   "pos": [
+    0.0,
+    1.6,
+    -56.0
+   ],
+   "above_ground": true,
+   "rot": [
+    3.9,
+    39.4,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK07_gallery_stalls",
+   "pos": [
+    -19.0,
+    1.6,
+    -27.0
+   ],
+   "above_ground": true,
+   "rot": [
+    5.6,
+    36.0,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK08_no34_row_along",
+   "pos": [
+    -44.0,
+    1.6,
+    6.0
+   ],
+   "above_ground": true,
+   "rot": [
+    1.2,
+    343.0,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK09_no34_stall_close",
+   "pos": [
+    -45.5,
+    1.6,
+    17.1
+   ],
+   "above_ground": true,
+   "rot": [
+    7.6,
+    264.3,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK10_fence_canvases",
+   "pos": [
+    -40.0,
+    1.6,
+    22.0
+   ],
+   "above_ground": true,
+   "rot": [
+    3.1,
+    105.9,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK11_bend_cafe",
+   "pos": [
+    -46.0,
+    1.6,
+    56.0
+   ],
+   "above_ground": true,
+   "rot": [
+    2.6,
+    42.7,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK12_square_tent_back",
+   "pos": [
+    13.0,
+    1.6,
+    -56.5
+   ],
+   "above_ground": true,
+   "rot": [
+    3,
+    150,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S06_west_sidewalk",
+   "pos": [
+    -25.2,
+    1.6,
+    -36.5
+   ],
+   "above_ground": true,
+   "look_at": [
+    -35.0,
+    -8.0,
+    -22.0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "B01_bend_to_no21",
+   "pos": [
+    -65,
+    -17.5,
+    66
+   ],
+   "look_at": [
+    -90,
+    -19,
+    80
+   ],
+   "fov": 60
+  },
+  {
+   "name": "B02_34b_front",
+   "pos": [
+    -55,
+    -14.4,
+    52
+   ],
+   "look_at": [
+    -68,
+    -14,
+    42
+   ],
+   "fov": 60
+  },
+  {
+   "name": "B03_34a_and_no32",
+   "pos": [
+    -63.4,
+    -17.2,
+    64.7
+   ],
+   "look_at": [
+    -83,
+    -18,
+    69
+   ],
+   "fov": 60
+  },
+  {
+   "name": "B04_no34_ground_floor",
+   "pos": [
+    -45,
+    -11.7,
+    14
+   ],
+   "look_at": [
+    -52,
+    -11,
+    20
+   ],
+   "fov": 60
+  },
+  {
+   "name": "B05_carriage_arch",
+   "pos": [
+    -59.45,
+    1.6,
+    46.7
+   ],
+   "look_at": [
+    -66.3,
+    -15.2,
+    40.6
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "B06_no34_towers",
+   "pos": [
+    -30,
+    1.6,
+    8
+   ],
+   "look_at": [
+    -52,
+    -3,
+    4
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "B07_no34_south_tele",
+   "pos": [
+    -18.85,
+    1.6,
+    -28.15
+   ],
+   "look_at": [
+    -56,
+    -2,
+    -6
+   ],
+   "fov": 30,
+   "above_ground": true
+  },
+  {
+   "name": "B08_no34_face_d",
+   "pos": [
+    -49.9,
+    1.6,
+    55.3
+   ],
+   "look_at": [
+    -60.3,
+    -12,
+    45.9
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "W01_down_street_three_fronts",
+   "pos": [
+    -5,
+    1.6,
+    -48
+   ],
+   "look_at": [
+    -40,
+    -8,
+    -10
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "W02_no38_roof_from_terrace",
+   "pos": [
+    2,
+    1.6,
+    -19
+   ],
+   "look_at": [
+    -15,
+    -6,
+    -55
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "W03_redshop_close",
+   "pos": [
+    -22,
+    1.6,
+    -33
+   ],
+   "look_at": [
+    -27,
+    -7.0,
+    -38
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "W04_no36_door",
+   "pos": [
+    -25,
+    1.6,
+    -22
+   ],
+   "look_at": [
+    -29,
+    -7.6,
+    -25.5
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "W05_no38_se_end_from_square",
+   "pos": [
+    18,
+    1.6,
+    -66
+   ],
+   "look_at": [
+    -10,
+    -2,
+    -50
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "W06_museum",
+   "pos": [
+    -90,
+    1.6,
+    -40
+   ],
+   "look_at": [
+    -130,
+    5,
+    -75
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "W07_lawn_behind_no38",
+   "pos": [
+    -35,
+    1.6,
+    -70
+   ],
+   "look_at": [
+    -20,
+    -3,
+    -55
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "F01_school_north_face",
+   "pos": [
+    35,
+    1.6,
+    -72
+   ],
+   "look_at": [
+    45,
+    8,
+    -140
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "F02_d12_and_tower_base",
+   "pos": [
+    25,
+    1.6,
+    -82
+   ],
+   "look_at": [
+    75,
+    3,
+    -95
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "F03_d14_main_door",
+   "pos": [
+    38.36,
+    1.6,
+    -71.75
+   ],
+   "look_at": [
+    40.3,
+    -4.4,
+    -67.17
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "F04_tele_from_terrace",
+   "pos": [
+    19,
+    1.6,
+    -4
+   ],
+   "look_at": [
+    40,
+    8,
+    -66
+   ],
+   "fov": 25,
+   "above_ground": true
+  },
+  {
+   "name": "F05_d14_corner_a",
+   "pos": [
+    17,
+    1.6,
+    -44
+   ],
+   "look_at": [
+    23.3,
+    -5.5,
+    -48.3
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "F06_d14_se_end",
+   "pos": [
+    48,
+    1.6,
+    -80
+   ],
+   "look_at": [
+    57.3,
+    -4.5,
+    -86.1
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "F07_d14_sw_facade_grazing",
+   "pos": [
+    30,
+    1.6,
+    -62
+   ],
+   "look_at": [
+    50,
+    4,
+    -80
+   ],
+   "fov": 45,
+   "above_ground": true
+  },
+  {
+   "name": "F08_d14_nw_face",
+   "pos": [
+    21.7,
+    1.6,
+    -33.6
+   ],
+   "look_at": [
+    29.7,
+    3,
+    -42.5
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "U05_stairs_urn",
+   "pos": [
+    6.51,
+    -0.73,
+    -32.5
+   ],
+   "look_at": [
+    3.84,
+    -0.58,
+    -32.25
+   ],
+   "fov": 32
+  },
+  {
+   "name": "U06_stairs_coping_sun",
+   "pos": [
+    10.57,
+    -1.55,
+    -34.72
+   ],
+   "look_at": [
+    11.47,
+    -2.02,
+    -32.18
+   ],
+   "fov": 40
+  },
+  {
+   "name": "U07_stairs_balustrade",
+   "pos": [
+    4.3,
+    0.21,
+    -28.98
+   ],
+   "look_at": [
+    3.53,
+    -1.03,
+    -30.71
+   ],
+   "fov": 40
+  },
+  {
+   "name": "U08_stairs_bench",
+   "pos": [
+    12.64,
+    -3.17,
+    -41.55
+   ],
+   "look_at": [
+    13.5,
+    -4.17,
+    -39.57
+   ],
+   "fov": 42
+  },
+  {
+   "name": "F09_d14_ticket_canopy",
+   "pos": [
+    23.33,
+    1.6,
+    -55.01
+   ],
+   "look_at": [
+    25.7,
+    -5.3,
+    -50.91
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "F10_d14_balcony",
+   "pos": [
+    29.56,
+    1.6,
+    -64.19
+   ],
+   "look_at": [
+    32.62,
+    0.5,
+    -58.61
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "F11_d12_tower",
+   "pos": [
+    40,
+    1.6,
+    -92
+   ],
+   "look_at": [
+    66.5,
+    8,
+    -100
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "F12_school_attic",
+   "pos": [
+    40,
+    1.6,
+    -100
+   ],
+   "look_at": [
+    45,
+    13,
+    -129
+   ],
+   "fov": 30,
+   "above_ground": true
+  },
+  {
+   "name": "X01_church_west_door",
+   "pos": [
+    -16.0,
+    1.6,
+    -8.7
+   ],
+   "look_at": [
+    -11.09,
+    2.6,
+    -9.55
+   ],
+   "fov": 45
+  },
+  {
+   "name": "X02_church_south_tele",
+   "pos": [
+    4.12,
+    1.6,
+    -23.32
+   ],
+   "look_at": [
+    1.3,
+    15.5,
+    1.04
+   ],
+   "fov": 20
+  },
+  {
+   "name": "X03_church_south_up",
+   "pos": [
+    0.67,
+    1.6,
+    -15.93
+   ],
+   "look_at": [
+    0.71,
+    11,
+    -13.66
+   ],
+   "fov": 60
+  },
+  {
+   "name": "X04_church_capital_below",
+   "pos": [
+    0.56,
+    1.6,
+    -17.35
+   ],
+   "look_at": [
+    0.71,
+    10.9,
+    -13.66
+   ],
+   "fov": 14
+  },
+  {
+   "name": "X05_church_south_side_5cm",
+   "pos": [
+    9.88,
+    1.6,
+    -11.99
+   ],
+   "look_at": [
+    1.3,
+    13,
+    1.04
+   ],
+   "fov": 70
+  },
+  {
+   "name": "K01_stairs_notice_board",
+   "pos": [
+    15.64,
+    -6.11,
+    -54.27
+   ],
+   "look_at": [
+    11.99,
+    -5.9,
+    -48.59
+   ],
+   "fov": 30
+  },
+  {
+   "name": "K02_stairs_flight_balustrade",
+   "pos": [
+    8.14,
+    -1.72,
+    -36.16
+   ],
+   "look_at": [
+    6.59,
+    -3.17,
+    -38.1
+   ],
+   "fov": 40
+  },
+  {
+   "name": "K03_stairs_landing_balustrade",
+   "pos": [
+    6.75,
+    -0.73,
+    -32.3
+   ],
+   "look_at": [
+    4.56,
+    -1.68,
+    -33.21
+   ],
+   "fov": 45
+  },
+  {
+   "name": "M01_bollard_south_sun_behind",
+   "pos": [
+    38.42,
+    -3.9,
+    -79.25
+   ],
+   "look_at": [
+    41.422,
+    -4.88,
+    -79.251
+   ],
+   "fov": 40
+  },
+  {
+   "name": "M02_bollard_south_facing_sun",
+   "pos": [
+    44.42,
+    -3.77,
+    -79.25
+   ],
+   "look_at": [
+    41.422,
+    -4.88,
+    -79.251
+   ],
+   "fov": 40
+  },
+  {
+   "name": "M03_bollard_ch135_shade",
+   "pos": [
+    -41.13,
+    -13.78,
+    36.57
+   ],
+   "look_at": [
+    -41.128,
+    -15.02,
+    39.566
+   ],
+   "fov": 40
+  },
+  {
+   "name": "F13_gallery_market",
+   "pos": [
+    -17.44,
+    -6.63,
+    -27.98
+   ],
+   "look_at": [
+    -16.76,
+    -7.29,
+    -22.93
+   ],
+   "fov": 55
+  },
+  {
+   "name": "F14_sculpture_garden_figure",
+   "pos": [
+    -51.5,
+    -15.63,
+    58.5
+   ],
+   "look_at": [
+    -53.5,
+    -15.6,
+    64.0
+   ],
+   "fov": 50
+  },
+  {
+   "name": "Z01_tele_arch_water_chimney",
+   "pos": [
+    12.77,
+    1.6,
+    16.1
+   ],
+   "look_at": [
+    654.4,
+    -59.4,
+    780.7
+   ],
+   "fov": 5.6
+  },
+  {
+   "name": "Z02_tele_tower_bereg",
+   "pos": [
+    12.77,
+    1.6,
+    16.1
+   ],
+   "look_at": [
+    285.0,
+    -8.9,
+    978.4
+   ],
+   "fov": 3.9
+  },
+  {
+   "name": "Z03_tele_tower_frame",
+   "pos": [
+    12.77,
+    1.6,
+    16.1
+   ],
+   "look_at": [
+    502.2,
+    -8.9,
+    888.2
+   ],
+   "fov": 3.9
+  },
+  {
+   "name": "Z04_tele_podil_rows",
+   "pos": [
+    12.77,
+    1.6,
+    16.1
+   ],
+   "look_at": [
+    432.2,
+    -120.3,
+    915.6
+   ],
+   "fov": 7.9
+  },
+  {
+   "name": "Z05_square_se_corner_to_nw",
+   "pos": [
+    40.0,
+    -3.58,
+    -82.0
+   ],
+   "look_at": [
+    -170,
+    10,
+    130
+   ],
+   "fov": 60
+  },
+  {
+   "name": "N01_annex_roof_flashing",
+   "pos": [
+    2.94,
+    1.6,
+    -25.83
+   ],
+   "look_at": [
+    -3.63,
+    -3.9,
+    -26.45
+   ],
+   "fov": 46,
+   "above_ground": true
+  },
+  {
+   "name": "N01b_annex_roof_close",
+   "pos": [
+    -1.13,
+    -2.6,
+    -26.29
+   ],
+   "look_at": [
+    -3.91,
+    -3.75,
+    -26.43
+   ],
+   "fov": 34
+  },
+  {
+   "name": "N02_gallery_end_paving",
+   "pos": [
+    -17.5,
+    6.1,
+    -35.5
+   ],
+   "look_at": [
+    -9.5,
+    -7.6,
+    -31.5
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "N02b_gallery_end_from_street",
+   "pos": [
+    -15.5,
+    1.6,
+    -38.5
+   ],
+   "look_at": [
+    -10.5,
+    -7.6,
+    -32.0
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "N02c_gallery_end_from_gallery",
+   "pos": [
+    -12.2,
+    1.6,
+    -31.1
+   ],
+   "look_at": [
+    -7.8,
+    -7.6,
+    -36.6
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "L01_nw_white_wall_cable",
+   "pos": [
+    -16.57,
+    -1.6,
+    17.34
+   ],
+   "look_at": [
+    -18.43,
+    -1.9,
+    7.2
+   ],
+   "fov": 59
+  },
+  {
+   "name": "H13_coffee_shops_close",
+   "pos": [
+    -16.7,
+    1.6,
+    -40.0
+   ],
+   "look_at": [
+    -20.45,
+    -5.0,
+    -45.13
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "H14_no38_chamfer_window",
+   "pos": [
+    -0.84,
+    1.6,
+    -68.34
+   ],
+   "look_at": [
+    -4.755,
+    -6.6,
+    -69.17
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "SF01_stair_foot_bollard_row",
+   "pos": [
+    2.6,
+    1.6,
+    -61.2
+   ],
+   "above_ground": true,
+   "rot": [
+    3,
+    58,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "SF02_sand_pavement_from_square",
+   "pos": [
+    12.0,
+    1.6,
+    -66.0
+   ],
+   "above_ground": true,
+   "rot": [
+    3,
+    320,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "SF03_kerb_along_from_street",
+   "pos": [
+    -7.85,
+    -6.08,
+    -44.96
+   ],
+   "rot": [
+    6,
+    129,
+    0
+   ],
+   "fov": 50
+  },
+  {
+   "name": "SF04_kerb_from_square_north",
+   "pos": [
+    8.0,
+    -5.03,
+    -72.0
+   ],
+   "rot": [
+    12,
+    0,
+    0
+   ],
+   "fov": 55
+  },
+  {
+   "name": "SF05_kerb_to_tent_corner",
+   "pos": [
+    -3.0,
+    1.6,
+    -49.5
+   ],
+   "above_ground": true,
+   "rot": [
+    8,
+    128,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "PW01_bend_wall_paintings",
+   "pos": [
+    -56.83,
+    -17.0,
+    65.33
+   ],
+   "rot": [
+    10,
+    320,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "LT01_far_trees_from_stair_head",
+   "pos": [
+    2.0,
+    1.65,
+    -17.5
+   ],
+   "above_ground": true,
+   "rot": [
+    0,
+    190,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "LT02_far_trees_from_terrace_south",
+   "pos": [
+    6.0,
+    1.65,
+    -14.0
+   ],
+   "above_ground": true,
+   "rot": [
+    2,
+    170,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK13_gallery_row_from_across",
+   "pos": [
+    -30.3,
+    1.6,
+    -13.5
+   ],
+   "above_ground": true,
+   "look_at": [
+    -30.2,
+    -9.1,
+    -7.2
+   ],
+   "fov": 60
+  },
+  {
+   "name": "MK14_fence_paintings_lean",
+   "pos": [
+    -38.6,
+    1.6,
+    6.5
+   ],
+   "above_ground": true,
+   "rot": [
+    10,
+    12,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BV01_bend_look_back_to_church",
+   "pos": [
+    -59.0,
+    1.6,
+    60.0
+   ],
+   "above_ground": true,
+   "look_at": [
+    1.3,
+    14,
+    1.04
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BV02_below_bend_look_back",
+   "pos": [
+    -74.0,
+    1.6,
+    73.0
+   ],
+   "above_ground": true,
+   "look_at": [
+    1.3,
+    14,
+    1.04
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BV03_no21_corner_look_back",
+   "pos": [
+    -92.0,
+    1.6,
+    81.0
+   ],
+   "above_ground": true,
+   "look_at": [
+    1.3,
+    14,
+    1.04
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BV04_bend_plaza_walk_down",
+   "pos": [
+    -48.0,
+    1.6,
+    50.0
+   ],
+   "above_ground": true,
+   "rot": [
+    4,
+    300,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "BV05_bend_plaza_cafe",
+   "pos": [
+    -52.0,
+    1.6,
+    60.0
+   ],
+   "above_ground": true,
+   "rot": [
+    4,
+    60,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "BE01_street_end",
+   "pos": [
+    -85.0,
+    1.6,
+    77.6
+   ],
+   "above_ground": true,
+   "rot": [
+    2,
+    302,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BE02_alley_gate",
+   "pos": [
+    -39.5,
+    1.6,
+    46.5
+   ],
+   "above_ground": true,
+   "rot": [
+    2,
+    98,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BE03_plaza_from_street",
+   "pos": [
+    -55.0,
+    1.6,
+    52.0
+   ],
+   "above_ground": true,
+   "rot": [
+    2,
+    55,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "BE04_bend_down_street",
+   "pos": [
+    -60.0,
+    1.6,
+    62.0
+   ],
+   "above_ground": true,
+   "rot": [
+    4,
+    300,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BE05_end_look_back",
+   "pos": [
+    -86.0,
+    1.6,
+    80.0
+   ],
+   "above_ground": true,
+   "rot": [
+    0,
+    118,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BE06_cafe_tables",
+   "pos": [
+    -41.0,
+    1.6,
+    52.0
+   ],
+   "above_ground": true,
+   "rot": [
+    8,
+    20,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "BE07_terrace_view_bench",
+   "pos": [
+    7.5,
+    1.25,
+    14.5
+   ],
+   "above_ground": true,
+   "rot": [
+    4,
+    18,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "BE08_bend_south_fronts_a",
+   "pos": [
+    -61.0,
+    1.6,
+    59.5
+   ],
+   "above_ground": true,
+   "rot": [
+    -6,
+    218,
+    0
+   ],
+   "fov": 70
+  },
+  {
+   "name": "BE09_bend_south_fronts_b",
+   "pos": [
+    -77.0,
+    1.6,
+    73.0
+   ],
+   "above_ground": true,
+   "rot": [
+    -6,
+    218,
+    0
+   ],
+   "fov": 70
+  },
+  {
+   "name": "BE10_bend_north_fronts_a",
+   "pos": [
+    -66.0,
+    1.6,
+    61.0
+   ],
+   "above_ground": true,
+   "rot": [
+    -6,
+    38,
+    0
+   ],
+   "fov": 70
+  },
+  {
+   "name": "BE11_bend_north_fronts_b",
+   "pos": [
+    -82.0,
+    1.6,
+    74.0
+   ],
+   "above_ground": true,
+   "rot": [
+    -6,
+    38,
+    0
+   ],
+   "fov": 70
+  },
+  {
+   "name": "BE12_bend_down_mid",
+   "pos": [
+    -70.0,
+    1.6,
+    66.0
+   ],
+   "above_ground": true,
+   "rot": [
+    2,
+    308,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BE13_bend_up_mid",
+   "pos": [
+    -78.0,
+    1.6,
+    72.0
+   ],
+   "above_ground": true,
+   "rot": [
+    -4,
+    128,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BE14_bend_paving_close",
+   "pos": [
+    -68.0,
+    1.6,
+    63.0
+   ],
+   "above_ground": true,
+   "rot": [
+    32,
+    308,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BE15_bend_garden_steps",
+   "pos": [
+    -57.0,
+    1.6,
+    60.0
+   ],
+   "above_ground": true,
+   "rot": [
+    0,
+    20,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "Q10_annex_fence_front",
+   "pos": [
+    -7.22,
+    1.6,
+    -39.64
+   ],
+   "above_ground": true,
+   "rot": [
+    4,
+    49.5,
+    0
+   ],
+   "fov": 50
+  },
+  {
+   "name": "Q11_annex_fence_2025",
+   "pos": [
+    0.73,
+    1.6,
+    -43.02
+   ],
+   "above_ground": true,
+   "rot": [
+    -6.4,
+    325.3,
+    0
+   ],
+   "fov": 36
+  },
+  {
+   "name": "AL03_alley_top_down",
+   "pos": [
+    -15,
+    25,
+    42
+   ],
+   "rot": [
+    89.9,
+    0,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "AL05_alley_inside_east",
+   "pos": [
+    -27,
+    -7.5,
+    47.5
+   ],
+   "rot": [
+    16,
+    93,
+    0
+   ],
+   "fov": 50
+  },
+  {
+   "name": "AL06_alley_east_part",
+   "pos": [
+    -13,
+    -6,
+    46.5
+   ],
+   "rot": [
+    24,
+    92,
+    0
+   ],
+   "fov": 55
+  },
+  {
+   "name": "SQ01_square_top_down",
+   "pos": [
+    22,
+    75,
+    -58
+   ],
+   "rot": [
+    89.9,
+    0,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "BE16_no19_veranda_pavement",
+   "pos": [
+    -100.6,
+    1.6,
+    86.6
+   ],
+   "above_ground": true,
+   "fov": 55,
+   "rot": [
+    -5,
+    319.6,
+    0
+   ]
+  },
+  {
+   "name": "SQ02_square_view",
+   "pos": [
+    16.6,
+    1.6,
+    -73.5
+   ],
+   "look_at": [
+    20.5,
+    -5.2,
+    -46.0
+   ],
+   "fov": 52,
+   "above_ground": true
+  },
+  {
+   "name": "SQ03_lane_from_mouth",
+   "pos": [
+    21.5,
+    1.6,
+    -44.5
+   ],
+   "look_at": [
+    38.5,
+    -6.0,
+    -28.5
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "SQ04_lane_end_railing",
+   "pos": [
+    33.0,
+    1.6,
+    -29.5
+   ],
+   "look_at": [
+    41.5,
+    -7.4,
+    -23.0
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "SQ05_view_from_lane_end",
+   "pos": [
+    40.5,
+    1.6,
+    -25.5
+   ],
+   "look_at": [
+    60.0,
+    -5.5,
+    -6.0
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "SQ06_path_beside_stairs",
+   "pos": [
+    19.5,
+    1.6,
+    -49.5
+   ],
+   "look_at": [
+    15.0,
+    -5.0,
+    -39.0
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "SQ07_cars_row_from_pavement",
+   "pos": [
+    29.5,
+    1.6,
+    -62.5
+   ],
+   "look_at": [
+    27.5,
+    -5.8,
+    -70.0
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "SQ08_cars_row_from_square",
+   "pos": [
+    22.5,
+    1.6,
+    -73.0
+   ],
+   "look_at": [
+    31.5,
+    -5.6,
+    -69.0
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "SQ09_house_joint_14_12",
+   "pos": [
+    54.5,
+    1.6,
+    -88.5
+   ],
+   "look_at": [
+    59.0,
+    1.5,
+    -84.5
+   ],
+   "fov": 50,
+   "above_ground": true
+  },
+  {
+   "name": "SQ10_ramp_and_steps",
+   "pos": [
+    3.0,
+    1.6,
+    -54.5
+   ],
+   "look_at": [
+    13.5,
+    -7.0,
+    -47.5
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "K04_flight2_from_flight3",
+   "pos": [
+    12.43,
+    -5.35,
+    -45.75
+   ],
+   "look_at": [
+    10.98,
+    -3.1,
+    -37.8
+   ],
+   "fov": 60
+  },
+  {
+   "name": "K05_gate_landing_from_above",
+   "pos": [
+    11.89,
+    -3.76,
+    -39.48
+   ],
+   "look_at": [
+    16.26,
+    -6.0,
+    -44.27
+   ],
+   "fov": 60
+  },
+  {
+   "name": "K06_east_wall_and_path",
+   "pos": [
+    19.91,
+    -4.3,
+    -38.97
+   ],
+   "look_at": [
+    13.26,
+    -5.0,
+    -35.99
+   ],
+   "fov": 60
+  },
+  {
+   "name": "SQ11_monument_d14",
+   "pos": [
+    29.8,
+    -5.33,
+    -66.0
+   ],
+   "look_at": [
+    35.2,
+    -6.0,
+    -64.4
+   ],
+   "fov": 60
+  },
+  {
+   "name": "K07_stair_head_lamp",
+   "pos": [
+    8.9,
+    -1.15,
+    -36.0
+   ],
+   "look_at": [
+    5.0,
+    2.6,
+    -20.5
+   ],
+   "fov": 60
+  },
+  {
+   "name": "SQ12_south_row_wall_end",
+   "pos": [
+    38.5,
+    -3.94,
+    -79.0
+   ],
+   "look_at": [
+    45.8,
+    -6.2,
+    -71.5
+   ],
+   "fov": 60
+  },
+  {
+   "name": "SQ13_tents_no38",
+   "pos": [
+    2.2,
+    1.6,
+    -49.5
+   ],
+   "look_at": [
+    -7.5,
+    -6.6,
+    -54.0
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "V12_terrace_to_lane_end",
+   "pos": [
+    19.0,
+    1.6,
+    -7.5
+   ],
+   "above_ground": true,
+   "rot": [
+    12,
+    118,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3W01_down_98",
+   "pos": [
+    -97.5,
+    -22.3,
+    85
+   ],
+   "rot": [
+    3,
+    278,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W02_up_98",
+   "pos": [
+    -97.5,
+    -22.3,
+    85
+   ],
+   "rot": [
+    -3,
+    121,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W03_down_115",
+   "pos": [
+    -114.7,
+    -24.6,
+    89.9
+   ],
+   "rot": [
+    3,
+    272,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W04_up_115",
+   "pos": [
+    -114.7,
+    -24.6,
+    89.9
+   ],
+   "rot": [
+    -3,
+    113,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W05_down_135",
+   "pos": [
+    -134.9,
+    -26.9,
+    92.8
+   ],
+   "rot": [
+    3,
+    266,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W06_up_135",
+   "pos": [
+    -134.9,
+    -26.9,
+    92.8
+   ],
+   "rot": [
+    -3,
+    105,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W07_down_155",
+   "pos": [
+    -154.9,
+    -28.8,
+    94.3
+   ],
+   "rot": [
+    3,
+    267,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W08_up_155",
+   "pos": [
+    -155.5,
+    -28.79,
+    90.6
+   ],
+   "rot": [
+    -3,
+    102,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W09_down_178",
+   "pos": [
+    -177.9,
+    -31.4,
+    96.4
+   ],
+   "rot": [
+    3,
+    271,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W10_up_178",
+   "pos": [
+    -177.9,
+    -31.4,
+    96.4
+   ],
+   "rot": [
+    -4,
+    103,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W11_seam_185",
+   "pos": [
+    -72,
+    -18.7,
+    72.7
+   ],
+   "rot": [
+    14,
+    288,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3W12_junction",
+   "pos": [
+    -174.7,
+    -30.9,
+    96.2
+   ],
+   "rot": [
+    0,
+    251,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3W13_junction_up",
+   "pos": [
+    -187,
+    -32.5,
+    95
+   ],
+   "rot": [
+    -8,
+    80,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3C01_front",
+   "pos": [
+    -149,
+    -28.2,
+    88
+   ],
+   "rot": [
+    -25,
+    20,
+    0
+   ],
+   "fov": 70
+  },
+  {
+   "name": "S3C02_as_c041",
+   "pos": [
+    -128.7,
+    -25.6,
+    83.5
+   ],
+   "rot": [
+    -29,
+    327,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3C03_from_below",
+   "pos": [
+    -170.1,
+    -30.1,
+    87.1
+   ],
+   "rot": [
+    -25,
+    45,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3C04_up_street",
+   "pos": [
+    -114.5,
+    -23.9,
+    93.5
+   ],
+   "rot": [
+    -15,
+    297,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3C05_portal",
+   "pos": [
+    -148.6,
+    -28.2,
+    97
+   ],
+   "rot": [
+    -5,
+    3,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3C06_cellar_windows",
+   "pos": [
+    -137.1,
+    -27.1,
+    96.4
+   ],
+   "rot": [
+    -5,
+    3,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3C07_wall_pier",
+   "pos": [
+    -161.5,
+    -29.3,
+    94.5
+   ],
+   "rot": [
+    -3,
+    2,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3C08_pier_close",
+   "pos": [
+    -164.2,
+    -29.6,
+    97.6
+   ],
+   "rot": [
+    -5,
+    354,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3C09_nook",
+   "pos": [
+    -155,
+    -28.7,
+    95.5
+   ],
+   "rot": [
+    -1,
+    343,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3C10_from_junction",
+   "pos": [
+    -190,
+    -32.8,
+    90
+   ],
+   "rot": [
+    -22,
+    73,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3C11_from_terrace",
+   "pos": [
+    -165,
+    -14.6,
+    130
+   ],
+   "rot": [
+    -14,
+    136,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3C12_from_walkway",
+   "pos": [
+    -171,
+    -14.9,
+    117.5
+   ],
+   "rot": [
+    -14,
+    111,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3N01_gate19",
+   "pos": [
+    -100.15,
+    -21.72,
+    85.15
+   ],
+   "rot": [
+    -10,
+    20,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3N02_no19_front",
+   "pos": [
+    -98.51,
+    -22,
+    81.62
+   ],
+   "rot": [
+    -12,
+    351,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3N03_cream_p18",
+   "pos": [
+    -110,
+    -23.03,
+    85.7
+   ],
+   "rot": [
+    -10,
+    346,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3N04_fence_cream",
+   "pos": [
+    -117.6,
+    -25.42,
+    87.06
+   ],
+   "rot": [
+    -6,
+    343,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3N05_cream_v119",
+   "pos": [
+    -122.55,
+    -24.86,
+    89.41
+   ],
+   "rot": [
+    -6,
+    13,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3N06_unit_gate",
+   "pos": [
+    -84,
+    -20.3,
+    77
+   ],
+   "rot": [
+    0,
+    316,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3N07_into_yard19",
+   "pos": [
+    -97,
+    -21.95,
+    87.2
+   ],
+   "rot": [
+    0,
+    20,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S01_gate_no30",
+   "pos": [
+    -90.5,
+    -21.4,
+    85.8
+   ],
+   "rot": [
+    -6,
+    247,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3S02_gate_near",
+   "pos": [
+    -96,
+    -21.6,
+    77.3
+   ],
+   "rot": [
+    -4,
+    264,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S03_gate_owl",
+   "pos": [
+    -99.3,
+    -22.2,
+    79.3
+   ],
+   "rot": [
+    -6,
+    191,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S04_gate_from_yard",
+   "pos": [
+    -101.2,
+    -22.1,
+    66.9
+   ],
+   "rot": [
+    0,
+    15,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S05_no30_front",
+   "pos": [
+    -113.5,
+    -24.4,
+    95
+   ],
+   "rot": [
+    -22,
+    186,
+    0
+   ],
+   "fov": 70
+  },
+  {
+   "name": "S3S06_takeaway",
+   "pos": [
+    -105.8,
+    -23.2,
+    82.3
+   ],
+   "rot": [
+    -2,
+    210,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S07_no30_door",
+   "pos": [
+    -114,
+    -24.4,
+    86
+   ],
+   "rot": [
+    -3,
+    191,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S08_passage_gates",
+   "pos": [
+    -120.2,
+    -25.2,
+    90.6
+   ],
+   "rot": [
+    -6,
+    206,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S09_passage_near",
+   "pos": [
+    -123.6,
+    -25.5,
+    85.2
+   ],
+   "rot": [
+    -2,
+    185,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S10_passage_out",
+   "pos": [
+    -126.6,
+    -25.5,
+    74
+   ],
+   "rot": [
+    -2,
+    17,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S11_no28_down_a",
+   "pos": [
+    -120.8,
+    -25.7,
+    91.5
+   ],
+   "rot": [
+    -4,
+    252,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S12_no28_down_b",
+   "pos": [
+    -124.8,
+    -26.2,
+    93.2
+   ],
+   "rot": [
+    -4,
+    251,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S13_arch",
+   "pos": [
+    -132.1,
+    -26.5,
+    88.1
+   ],
+   "rot": [
+    1,
+    176,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S14_in_arch",
+   "pos": [
+    -131.5,
+    -26.4,
+    84.8
+   ],
+   "rot": [
+    1,
+    182,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S15_no28_door",
+   "pos": [
+    -145.4,
+    -27.8,
+    87.5
+   ],
+   "rot": [
+    -10,
+    187,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S16_no28_brick",
+   "pos": [
+    -137.9,
+    -27,
+    85.2
+   ],
+   "rot": [
+    -12,
+    256,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S17_no28_roofline",
+   "pos": [
+    -138.9,
+    -27.2,
+    97.3
+   ],
+   "rot": [
+    -20,
+    203,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S18_kiosk",
+   "pos": [
+    -126.5,
+    -25.9,
+    87.6
+   ],
+   "rot": [
+    1,
+    201,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S19_kiosk_side",
+   "pos": [
+    -122.1,
+    -25.3,
+    86
+   ],
+   "rot": [
+    3,
+    228,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S20_no26_front",
+   "pos": [
+    -157,
+    -28.82,
+    96.5
+   ],
+   "rot": [
+    -14,
+    180,
+    0
+   ],
+   "fov": 75
+  },
+  {
+   "name": "S3S21_no26_gate",
+   "pos": [
+    -150.2,
+    -28.29,
+    88.6
+   ],
+   "rot": [
+    -6,
+    181,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S22_no26_up_street",
+   "pos": [
+    -144,
+    -27.83,
+    91.5
+   ],
+   "rot": [
+    -6,
+    235,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S23_no26_below",
+   "pos": [
+    -172,
+    -30.55,
+    92.5
+   ],
+   "rot": [
+    -6,
+    126,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S24_no26_wall",
+   "pos": [
+    -152.9,
+    -28.41,
+    85.4
+   ],
+   "rot": [
+    -6,
+    213,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S25_no24_junction",
+   "pos": [
+    -187,
+    -32.52,
+    97.5
+   ],
+   "rot": [
+    -10,
+    145,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3S26_no24_from22",
+   "pos": [
+    -196,
+    -33.15,
+    88.5
+   ],
+   "rot": [
+    -10,
+    119,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S27_no24_up_street",
+   "pos": [
+    -160,
+    -29.14,
+    92.5
+   ],
+   "rot": [
+    -6,
+    231,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S28_no24_door",
+   "pos": [
+    -174,
+    -30.67,
+    88
+   ],
+   "rot": [
+    -6,
+    173,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3S29_no24_corner",
+   "pos": [
+    -184.6,
+    -32.07,
+    87.6
+   ],
+   "rot": [
+    -14,
+    144,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3B01_no22",
+   "pos": [
+    -187,
+    -32.5,
+    95
+   ],
+   "rot": [
+    -2,
+    235,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3B02_down_beyond",
+   "pos": [
+    -187,
+    -32.5,
+    95
+   ],
+   "rot": [
+    -4,
+    293,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3B03_voz",
+   "pos": [
+    -187,
+    -32.5,
+    95
+   ],
+   "rot": [
+    -4,
+    200,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3B04_down_p187",
+   "pos": [
+    -182.1,
+    -31.7,
+    97.1
+   ],
+   "rot": [
+    -4,
+    296,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3B05_voz_near",
+   "pos": [
+    -187,
+    -32.4,
+    86
+   ],
+   "rot": [
+    -6,
+    197,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3H01_steps_foot",
+   "pos": [
+    -164.6,
+    -29.6,
+    85.6
+   ],
+   "rot": [
+    -14,
+    346,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3H02_climbing",
+   "pos": [
+    -167.75,
+    -28.55,
+    102.6
+   ],
+   "rot": [
+    -15,
+    302,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3H03_look_down",
+   "pos": [
+    -170.9,
+    -25.1,
+    104.95
+   ],
+   "rot": [
+    50,
+    123,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3H04_walkway",
+   "pos": [
+    -176.6,
+    -14.5,
+    129.3
+   ],
+   "rot": [
+    0,
+    150,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3H05_church",
+   "pos": [
+    -190,
+    -14.8,
+    141
+   ],
+   "rot": [
+    -8,
+    127,
+    0
+   ],
+   "fov": 50
+  },
+  {
+   "name": "S3H06_terrace_east",
+   "pos": [
+    -184,
+    -14.6,
+    134
+   ],
+   "rot": [
+    0,
+    100,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3H07_view_voz",
+   "pos": [
+    -172,
+    -14.6,
+    127.5
+   ],
+   "rot": [
+    6,
+    222,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3H08_view_west",
+   "pos": [
+    -190,
+    -14.6,
+    138
+   ],
+   "rot": [
+    4,
+    262,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3H09_view_north",
+   "pos": [
+    -175,
+    -14.6,
+    138
+   ],
+   "rot": [
+    2,
+    345,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3H10_slope_wall",
+   "pos": [
+    -181,
+    -31.6,
+    88.2
+   ],
+   "rot": [
+    -14,
+    0,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S3H11_wall_end",
+   "pos": [
+    -200.7,
+    -34.4,
+    105
+   ],
+   "rot": [
+    -4,
+    310,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S3H12_bench_n1",
+   "pos": [
+    -169.2,
+    -15.0,
+    137.2
+   ],
+   "rot": [
+    -6,
+    155,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S18_01_square",
+   "pos": [
+    20,
+    -4.78,
+    -72
+   ],
+   "rot": [
+    4,
+    185,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_02_gate",
+   "pos": [
+    6.5,
+    -4.8,
+    -76.5
+   ],
+   "rot": [
+    4,
+    222,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_03_head",
+   "pos": [
+    13,
+    -4.5,
+    -79
+   ],
+   "rot": [
+    8,
+    215,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_04_wall",
+   "pos": [
+    10.2,
+    -4.47,
+    -82.5
+   ],
+   "rot": [
+    4,
+    250,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_05_stalls",
+   "pos": [
+    9.6,
+    -3.18,
+    -97
+   ],
+   "rot": [
+    4,
+    200,
+    0
+   ],
+   "fov": 70
+  },
+  {
+   "name": "S18_06_westback",
+   "pos": [
+    14,
+    -3.37,
+    -96
+   ],
+   "rot": [
+    2,
+    325,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "S18_07_island",
+   "pos": [
+    31,
+    -3.63,
+    -89
+   ],
+   "rot": [
+    6,
+    190,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_08_east",
+   "pos": [
+    40,
+    -3.27,
+    -91
+   ],
+   "rot": [
+    2,
+    125,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_09_school",
+   "pos": [
+    30,
+    -1.85,
+    -110
+   ],
+   "rot": [
+    4,
+    190,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_10_north",
+   "pos": [
+    28,
+    -1.44,
+    -117
+   ],
+   "rot": [
+    -2,
+    2,
+    0
+   ],
+   "fov": 55
+  },
+  {
+   "name": "S18_11_platform",
+   "pos": [
+    42,
+    -1.69,
+    -108
+   ],
+   "rot": [
+    6,
+    265,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_12_crossing",
+   "pos": [
+    27,
+    -1.29,
+    -119
+   ],
+   "rot": [
+    2,
+    235,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_13_d14",
+   "pos": [
+    50,
+    -1.82,
+    -106
+   ],
+   "rot": [
+    2,
+    320,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_14_rowback",
+   "pos": [
+    16,
+    -1.86,
+    -112
+   ],
+   "rot": [
+    3,
+    75,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_15_lawn",
+   "pos": [
+    37,
+    -1.87,
+    -101
+   ],
+   "rot": [
+    8,
+    30,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_16_church",
+   "pos": [
+    34,
+    -3.24,
+    -96
+   ],
+   "rot": [
+    2,
+    330,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "PS34_01_street",
+   "pos": [
+    -56.5,
+    -15.2,
+    48.5
+   ],
+   "rot": [
+    -2,
+    232,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "PS34_02_mouth",
+   "pos": [
+    -59.8,
+    -15.2,
+    46.2
+   ],
+   "rot": [
+    0,
+    232,
+    0
+   ],
+   "fov": 75
+  },
+  {
+   "name": "PS34_03_wall",
+   "pos": [
+    -63.2,
+    -15.2,
+    43.6
+   ],
+   "rot": [
+    0,
+    300,
+    0
+   ],
+   "fov": 80
+  },
+  {
+   "name": "PS34_04_back",
+   "pos": [
+    -67.5,
+    -15,
+    39.6
+   ],
+   "rot": [
+    0,
+    48,
+    0
+   ],
+   "fov": 75
+  },
+  {
+   "name": "PS34_05_middle",
+   "pos": [
+    -64.6,
+    -15.1,
+    41.4
+   ],
+   "rot": [
+    -4,
+    322,
+    0
+   ],
+   "fov": 70
+  },
+  {
+   "name": "PS34_06_yard",
+   "pos": [
+    -66.6,
+    -15,
+    40.6
+   ],
+   "rot": [
+    6,
+    232,
+    0
+   ],
+   "fov": 65
+  },
+  {
+   "name": "S18_17_northedge",
+   "pos": [
+    28,
+    -1.5,
+    -113.6
+   ],
+   "rot": [
+    0,
+    2,
+    0
+   ],
+   "fov": 60
+  },
+  {
+   "name": "H00_terrace_to_hill",
+   "pos": [
+    2,
+    1.6,
+    -19
+   ],
+   "look_at": [
+    -60,
+    3,
+    -100
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "H00_pavement_to_hill",
+   "pos": [
+    5,
+    1.6,
+    -112
+   ],
+   "look_at": [
+    -40,
+    4,
+    -135
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "HILL01_stair_from_street",
+   "pos": [
+    0.4,
+    1.6,
+    -139.4
+   ],
+   "look_at": [
+    -4.9,
+    1.2,
+    -134.6
+   ],
+   "fov": 72,
+   "above_ground": true
+  },
+  {
+   "name": "HILL02_stair_head_down",
+   "pos": [
+    -12.6,
+    1.6,
+    -134.6
+   ],
+   "look_at": [
+    3.6,
+    -1.2,
+    -139.4
+   ],
+   "fov": 66,
+   "above_ground": true
+  },
+  {
+   "name": "HILL03_head_to_apses",
+   "pos": [
+    -9.9,
+    1.6,
+    -132.6
+   ],
+   "look_at": [
+    -24.0,
+    3.9,
+    -124.0
+   ],
+   "fov": 62,
+   "above_ground": true
+  },
+  {
+   "name": "HILL04_foundation_north_corner",
+   "pos": [
+    -25.3,
+    5.18,
+    -111.8
+   ],
+   "look_at": [
+    -14.0,
+    9.6,
+    -186.2
+   ],
+   "fov": 63,
+   "above_ground": false
+  },
+  {
+   "name": "HILL05_foundation_to_no4",
+   "pos": [
+    -43.1,
+    1.6,
+    -122.5
+   ],
+   "look_at": [
+    -30.0,
+    9.0,
+    -180.6
+   ],
+   "fov": 63,
+   "above_ground": true
+  },
+  {
+   "name": "HILL06_balustrade_limes",
+   "pos": [
+    -7.0,
+    1.6,
+    -121.6
+   ],
+   "look_at": [
+    -3.0,
+    4.6,
+    -103.0
+   ],
+   "fov": 62,
+   "above_ground": true
+  },
+  {
+   "name": "HILL07_north_path",
+   "pos": [
+    -38.4,
+    1.6,
+    -96.6
+   ],
+   "look_at": [
+    -60.4,
+    3.0,
+    -71.6
+   ],
+   "fov": 62,
+   "above_ground": true
+  },
+  {
+   "name": "HILL08_plot_path_church",
+   "pos": [
+    -76.5,
+    1.6,
+    -111.2
+   ],
+   "look_at": [
+    -33.0,
+    12.0,
+    -41.4
+   ],
+   "fov": 63,
+   "above_ground": true
+  },
+  {
+   "name": "HILL09_fork",
+   "pos": [
+    -85.7,
+    1.6,
+    -105.5
+   ],
+   "look_at": [
+    -52.2,
+    6.4,
+    -170.6
+   ],
+   "fov": 63,
+   "above_ground": true
+  },
+  {
+   "name": "HILL10_museum_front",
+   "pos": [
+    -98.0,
+    1.6,
+    -121.4
+   ],
+   "look_at": [
+    -120.0,
+    10.0,
+    -88.0
+   ],
+   "fov": 68,
+   "above_ground": true
+  },
+  {
+   "name": "HILL11_behind_museum",
+   "pos": [
+    -104.6,
+    1.6,
+    -50.6
+   ],
+   "look_at": [
+    -134.0,
+    3.4,
+    -45.0
+   ],
+   "fov": 62,
+   "above_ground": true
+  },
+  {
+   "name": "HILL12_viewpoint",
+   "pos": [
+    -199.0,
+    1.6,
+    -101.6
+   ],
+   "look_at": [
+    -240.0,
+    0.5,
+    -92.0
+   ],
+   "fov": 66,
+   "above_ground": true
+  },
+  {
+   "name": "HILL13_path_from_lane",
+   "pos": [
+    -121.7,
+    1.6,
+    -189.0
+   ],
+   "look_at": [
+    -105.6,
+    4.0,
+    -163.8
+   ],
+   "fov": 63,
+   "above_ground": true
+  },
+  {
+   "name": "HILL14_outer_steps_close",
+   "pos": [
+    -0.16,
+    0.41,
+    -133.25
+   ],
+   "look_at": [
+    -1.42,
+    -0.43,
+    -131.85
+   ],
+   "fov": 60,
+   "above_ground": false
+  },
+  {
+   "name": "HILL15_stair_arm_close",
+   "pos": [
+    -1.62,
+    1.69,
+    -127.43
+   ],
+   "look_at": [
+    -2.85,
+    1.0,
+    -126.66
+   ],
+   "fov": 62,
+   "above_ground": false
+  },
+  {
+   "name": "HILL16_paving_close",
+   "pos": [
+    -90.6,
+    1.6,
+    -109.4
+   ],
+   "look_at": [
+    -89.4,
+    3.02,
+    -110.6
+   ],
+   "fov": 58,
+   "above_ground": true
+  },
+  {
+   "name": "HILL17_apse_wall_close",
+   "pos": [
+    -12.7,
+    1.6,
+    -127.0
+   ],
+   "look_at": [
+    -14.6,
+    3.45,
+    -126.2
+   ],
+   "fov": 58,
+   "above_ground": true
+  },
+  {
+   "name": "HILL18_stones_close",
+   "pos": [
+    -31.6,
+    1.6,
+    -124.9
+   ],
+   "look_at": [
+    -30.6,
+    3.6,
+    -126.2
+   ],
+   "fov": 58,
+   "above_ground": true
+  },
+  {
+   "name": "HILL19_boulder_close",
+   "pos": [
+    -13.35,
+    1.6,
+    -138.4
+   ],
+   "look_at": [
+    -14.9,
+    4.0,
+    -137.5
+   ],
+   "fov": 52,
+   "above_ground": true
+  },
+  {
+   "name": "HILL20_balustrade_close",
+   "pos": [
+    -2.0,
+    1.6,
+    -109.2
+   ],
+   "look_at": [
+    -0.05,
+    3.45,
+    -109.7
+   ],
+   "fov": 58,
+   "above_ground": true
+  },
+  {
+   "name": "HILL21_rubble_wall_close",
+   "pos": [
+    -53.6,
+    1.6,
+    -79.6
+   ],
+   "look_at": [
+    -52.4,
+    2.2,
+    -77.4
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "HILL22_benches_close",
+   "pos": [
+    -90.85,
+    1.6,
+    -59.19
+   ],
+   "look_at": [
+    -87.87,
+    3.25,
+    -57.93
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "HILL23_platform_close",
+   "pos": [
+    -95.0,
+    1.6,
+    -95.2
+   ],
+   "look_at": [
+    -96.9,
+    3.4,
+    -94.6
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "HILL24_museum_steps_close",
+   "pos": [
+    -110.5,
+    1.6,
+    -85.6
+   ],
+   "look_at": [
+    -109.0,
+    3.9,
+    -83.4
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "HILL25_ring_stones_close",
+   "pos": [
+    -141.0,
+    1.6,
+    -123.0
+   ],
+   "look_at": [
+    -141.3,
+    2.0,
+    -124.7
+   ],
+   "fov": 58,
+   "above_ground": true
+  },
+  {
+   "name": "HILL26_chain_post_close",
+   "pos": [
+    -211.6,
+    1.6,
+    -99.2
+   ],
+   "look_at": [
+    -213.6,
+    2.9,
+    -99.0
+   ],
+   "fov": 58,
+   "above_ground": true
+  },
+  {
+   "name": "HILL27_lime_close",
+   "pos": [
+    -84.3,
+    1.6,
+    -166.6
+   ],
+   "look_at": [
+    -81.8,
+    3.8,
+    -165.5
+   ],
+   "fov": 64,
+   "above_ground": true
+  },
+  {
+   "name": "HILL28_lane_wall_close",
+   "pos": [
+    -134.6,
+    1.6,
+    -190.3
+   ],
+   "look_at": [
+    -134.3,
+    2.5,
+    -188.7
+   ],
+   "fov": 60,
+   "above_ground": true
+  },
+  {
+   "name": "LINK01_yard_back",
+   "pos": [
+    -123.5,
+    2.0,
+    5.6
+   ],
+   "rot": [
+    0.5,
+    62.0,
+    0
+   ],
+   "fov": 78,
+   "above_ground": true
+  },
+  {
+   "name": "LINK02_drive",
+   "pos": [
+    -149.4,
+    2.1,
+    -2.4
+   ],
+   "rot": [
+    0.3,
+    247.0,
+    0
+   ],
+   "fov": 78,
+   "above_ground": true
+  },
+  {
+   "name": "LINK03_place",
+   "pos": [
+    -166.4,
+    2.1,
+    -9.6
+   ],
+   "rot": [
+    -0.5,
+    235.0,
+    0
+   ],
+   "fov": 78,
+   "above_ground": true
+  },
+  {
+   "name": "LINK04_gabion_wall",
+   "pos": [
+    -213.5,
+    2.1,
+    -50.0
+   ],
+   "rot": [
+    -0.5,
+    250.0,
+    0
+   ],
+   "fov": 78,
+   "above_ground": true
+  },
+  {
+   "name": "LINK05_junction_terrace",
+   "pos": [
+    -250.5,
+    1.6,
+    -66.8
+   ],
+   "rot": [
+    3.6,
+    82.0,
+    0
+   ],
+   "fov": 40,
+   "above_ground": true
+  },
+  {
+   "name": "LINK06_crest_south",
+   "pos": [
+    -239.5,
+    1.5,
+    -101.4
+   ],
+   "rot": [
+    4.4,
+    185.0,
+    0
+   ],
+   "fov": 63.3,
+   "above_ground": true
+  },
+  {
+   "name": "LINK07_descent",
+   "pos": [
+    -240.6,
+    1.5,
+    -107.0
+   ],
+   "rot": [
+    7.8,
+    200.5,
+    0
+   ],
+   "fov": 63.3,
+   "above_ground": true
+  },
+  {
+   "name": "LINK08_side_place",
+   "pos": [
+    -224.8,
+    1.5,
+    -152.33
+   ],
+   "rot": [
+    -2.0,
+    151.0,
+    0
+   ],
+   "fov": 63.3,
+   "above_ground": true
+  },
+  {
+   "name": "LINK09_square",
+   "pos": [
+    -222.1,
+    1.5,
+    -157.0
+   ],
+   "rot": [
+    -1.7,
+    151.4,
+    0
+   ],
+   "fov": 63.3,
+   "above_ground": true
+  },
+  {
+   "name": "LINK10_look_back",
+   "pos": [
+    -212.0,
+    1.5,
+    -174.7
+   ],
+   "rot": [
+    10.9,
+    326.0,
+    0
+   ],
+   "fov": 42,
+   "above_ground": true
+  },
+  {
+   "name": "LINK11_arch_mouth",
+   "pos": [
+    -71.6,
+    1.65,
+    37.2
+   ],
+   "look_at": [
+    -100,
+    -15.6,
+    16
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "LINK12_round_railing",
+   "pos": [
+    -256.3,
+    1.65,
+    -64.2
+   ],
+   "look_at": [
+    -290,
+    -15.2,
+    -61
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "LINK13_canopy_bench",
+   "pos": [
+    -224.14,
+    1.65,
+    -76.87
+   ],
+   "look_at": [
+    -245,
+    -13.5,
+    -56
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "LINK14_stairs_foot",
+   "pos": [
+    -204.4,
+    1.65,
+    -178.4
+   ],
+   "look_at": [
+    -198.5,
+    -8.0,
+    -201.0
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "LINK15_landing_2",
+   "pos": [
+    -189.0,
+    -3.24,
+    -181.3
+   ],
+   "look_at": [
+    -213,
+    -11.5,
+    -172
+   ],
+   "fov": 65,
+   "above_ground": false
+  },
+  {
+   "name": "LINK16_exit",
+   "pos": [
+    -168.6,
+    1.65,
+    -185.6
+   ],
+   "look_at": [
+    -186,
+    -1.5,
+    -187
+   ],
+   "fov": 65,
+   "above_ground": true
+  }
+ ]
+}

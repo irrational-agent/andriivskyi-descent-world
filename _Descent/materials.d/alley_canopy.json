@@ -1,0 +1,6 @@
+{"materials": [
+ {"name": "M_AlleyCanopy_Iron", "shader": "standard", "color": "#FFFFFF", "albedo": "alley/canopy_iron_albedo.png", "normal": "alley/canopy_iron_normal.png", "ms": "alley/canopy_iron_ms.png", "smoothness": 1.0, "metallic": 0, "tile_m": 1.0, "macro_m": 5.0, "macro_strength": 0.12},
+ {"name": "M_AlleyCanopy_Sheet", "shader": "standard", "color": "#FFFFFF", "albedo": "alley/canopy_sheet_albedo.png", "normal": "alley/canopy_sheet_normal.png", "ms": "alley/canopy_sheet_ms.png", "smoothness": 1.0, "metallic": 0, "tile_m": 0, "emission": "#363C42", "emission_intensity": 0.0, "emission_map": "alley/canopy_sheet_glow_albedo.png"},
+ {"name": "M_AlleyCanopy_SheetBrown", "shader": "standard", "color": "#FFFFFF", "albedo": "alley/canopy_sheetbrown_albedo.png", "normal": "alley/canopy_sheet_normal.png", "ms": "alley/canopy_sheet_ms.png", "smoothness": 0.85, "metallic": 0, "tile_m": 0, "emission": "#605A53", "emission_intensity": 0.0, "emission_map": "alley/canopy_sheetbrown_glow_albedo.png"},
+ {"name": "M_AlleyCanopy_Mesh", "shader": "decal", "render_queue": 2990, "grazing_alpha": 1.0, "color": "#FFFFFF", "albedo": "alley/canopy_mesh_albedo.png", "normal": "alley/canopy_mesh_normal.png", "smoothness": 0.3, "metallic": 0, "tile_m": 0}
+]}

@@ -1,0 +1,43 @@
+{
+ "lights": [
+  {
+   "name": "S3_Yard19_Lamp0",
+   "type": "point",
+   "pos": [
+    -93.93,
+    -21.7,
+    95.47
+   ],
+   "color": "#FFE0BC",
+   "intensity": 0.5,
+   "range": 5.0,
+   "shadow_radius": 0.1
+  },
+  {
+   "name": "S3_Yard19_Lamp1",
+   "type": "point",
+   "pos": [
+    -92.64,
+    -21.74,
+    94.7
+   ],
+   "color": "#FFE0BC",
+   "intensity": 0.5,
+   "range": 5.0,
+   "shadow_radius": 0.1
+  },
+  {
+   "name": "S3_Yard19_Lamp2",
+   "type": "point",
+   "pos": [
+    -91.4,
+    -21.7,
+    93.96
+   ],
+   "color": "#FFE0BC",
+   "intensity": 0.5,
+   "range": 5.0,
+   "shadow_radius": 0.1
+  }
+ ]
+}

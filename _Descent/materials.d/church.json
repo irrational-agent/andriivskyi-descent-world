@@ -1,0 +1,310 @@
+{
+ "materials": [
+  {
+   "name": "M_Church_PipeWhite",
+   "shader": "standard",
+   "color": "#DEDDD8",
+   "albedo": "Lib/sheet_plain/sheet_plain_albedo.png",
+   "normal": "Lib/sheet_plain/sheet_plain_normal.png",
+   "ms": "Lib/sheet_plain/sheet_plain_ms.png",
+   "smoothness": 0.45,
+   "metallic": 0,
+   "tile_m": 1.0
+  },
+  {
+   "name": "M_Church_Gold",
+   "shader": "standard",
+   "color": "#DCB17A",
+   "albedo": "Lib/gold_leaf/gold_leaf_albedo.png",
+   "normal": "Lib/gold_leaf/gold_leaf_normal.png",
+   "ms": "church/gilt_matt_ms.png",
+   "smoothness": 0.55,
+   "metallic": 0.8
+  },
+  {
+   "name": "M_Church_DomeSheet",
+   "shader": "standard",
+   "color": "#1F5E63",
+   "albedo": "Lib/sheet_dome/sheet_dome_albedo.png",
+   "normal": "Lib/sheet_dome/sheet_dome_normal.png",
+   "ms": "Lib/sheet_dome/sheet_dome_ms.png",
+   "smoothness": 0.616,
+   "metallic": 0,
+   "tile_m": 1.0,
+   "macro_m": 9.0,
+   "macro_strength": 0.08
+  },
+  {
+   "name": "M_Church_Glass",
+   "shader": "standard",
+   "color": "#858C92",
+   "albedo": "church/glass_pane_albedo.png",
+   "normal": "church/glass_pane_normal.png",
+   "smoothness": 0.93,
+   "metallic": 0.75
+  },
+  {
+   "name": "M_Church_GlassSun",
+   "shader": "standard",
+   "color": "#B4BEBE",
+   "albedo": "church/glass_pane_albedo.png",
+   "normal": "church/glass_pane_normal.png",
+   "smoothness": 0.93,
+   "metallic": 0.75
+  },
+  {
+   "name": "M_Church_DoorWood",
+   "shader": "standard",
+   "color": "#FFE6B8",
+   "albedo": "church/door_wood_albedo.png",
+   "normal": "church/door_wood_normal.png",
+   "ms": "church/door_wood_ms.png",
+   "smoothness": 0.85,
+   "metallic": 0,
+   "tile_m": 0.4,
+   "macro_strength": 0.05
+  },
+  {
+   "name": "M_Church_PlasterWhite",
+   "shader": "standard",
+   "color": "#E4E3DF",
+   "albedo": "Lib/plaster_paint/plaster_paint_albedo.png",
+   "normal": "Lib/plaster_paint/plaster_paint_normal.png",
+   "ms": "Lib/plaster_paint/plaster_paint_ms.png",
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 2.0,
+   "grime": 0.25,
+   "grime_height_m": 1.2,
+   "streaks": 0
+  },
+  {
+   "name": "M_Church_PlasterTurquoise",
+   "shader": "standard",
+   "color": "#86CCCA",
+   "albedo": "Lib/plaster_paint/plaster_paint_albedo.png",
+   "normal": "Lib/plaster_paint/plaster_paint_normal.png",
+   "ms": "Lib/plaster_paint/plaster_paint_ms.png",
+   "smoothness": 0.125,
+   "metallic": 0,
+   "tile_m": 2.0,
+   "grime": 0.25,
+   "grime_height_m": 1.2,
+   "streaks": 0
+  },
+  {
+   "name": "M_Church_PlinthGranite",
+   "shader": "standard",
+   "color": "#76736E",
+   "albedo": "church/plinth_granite_albedo.png",
+   "normal": "church/plinth_granite_normal.png",
+   "ms": "church/plinth_granite_ms.png",
+   "smoothness": 0.522,
+   "metallic": 0,
+   "tile_m": 3.0,
+   "grime": 0.15,
+   "grime_height_m": 0.3,
+   "streaks": 0
+  },
+  {
+   "name": "M_Church_PorchStone",
+   "shader": "standard",
+   "color": "#3A2119",
+   "albedo": "Lib/stone_darkred/stone_darkred_albedo.png",
+   "normal": "Lib/stone_darkred/stone_darkred_normal.png",
+   "ms": "Lib/stone_darkred/stone_darkred_ms.png",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 1.0
+  },
+  {
+   "name": "M_Church_PorchTread",
+   "shader": "standard",
+   "color": "#3A2119",
+   "albedo": "Lib/stone_darkred/stone_darkred_albedo.png",
+   "normal": "Lib/stone_darkred/stone_darkred_normal.png",
+   "ms": "Lib/stone_darkred/stone_darkred_ms.png",
+   "smoothness": 0.15,
+   "metallic": 0,
+   "tile_m": 1.0
+  },
+  {
+   "name": "M_Church_PorchNosing",
+   "shader": "standard",
+   "color": "#2A1812",
+   "albedo": "Lib/stone_darkred/stone_darkred_albedo.png",
+   "normal": "Lib/stone_darkred/stone_darkred_normal.png",
+   "ms": "Lib/stone_darkred/stone_darkred_ms.png",
+   "smoothness": 0.4,
+   "metallic": 0,
+   "tile_m": 1.0
+  },
+  {
+   "name": "M_Church_RoofGreen",
+   "shader": "standard",
+   "color": "#3F6E5C",
+   "albedo": "Lib/sheet_seam/sheet_seam_albedo.png",
+   "normal": "Lib/sheet_seam/sheet_seam_normal.png",
+   "ms": "Lib/sheet_seam/sheet_seam_ms.png",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "tile_m": 2.0
+  },
+  {
+   "name": "M_Church_FlashingGreen",
+   "shader": "standard",
+   "color": "#33594A",
+   "albedo": "Lib/sheet_plain/sheet_plain_albedo.png",
+   "normal": "Lib/sheet_plain/sheet_plain_normal.png",
+   "ms": "Lib/sheet_plain/sheet_plain_ms.png",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "tile_m": 1.0
+  },
+  {
+   "name": "M_Church_DoorMetal",
+   "shader": "standard",
+   "color": "#3B474F",
+   "albedo": "Lib/sheet_plain/sheet_plain_albedo.png",
+   "normal": "Lib/sheet_plain/sheet_plain_normal.png",
+   "smoothness": 0.25,
+   "metallic": 0.3
+  },
+  {
+   "name": "M_Church_DoorGrille",
+   "shader": "standard",
+   "color": "#FFFFFF",
+   "albedo": "church/door_grille_albedo.png",
+   "normal": "church/door_grille_normal.png",
+   "smoothness": 0.3,
+   "metallic": 0.3,
+   "tile_m": 0.5
+  },
+  {
+   "name": "M_Church_GrilleIron",
+   "shader": "standard",
+   "color": "#353E47",
+   "albedo": "Lib/castiron_paint/castiron_paint_albedo.png",
+   "normal": "Lib/castiron_paint/castiron_paint_normal.png",
+   "ms": "Lib/castiron_paint/castiron_paint_ms.png",
+   "smoothness": 0.373,
+   "metallic": 0
+  },
+  {
+   "name": "M_Church_LanternIron",
+   "shader": "standard",
+   "color": "#2B2B2B",
+   "albedo": "Lib/castiron_paint/castiron_paint_albedo.png",
+   "normal": "Lib/castiron_paint/castiron_paint_normal.png",
+   "smoothness": 0.35,
+   "metallic": 0.2
+  },
+  {
+   "name": "M_Church_GoldHollow",
+   "shader": "standard",
+   "color": "#4A3A24",
+   "smoothness": 0.4,
+   "metallic": 0.8
+  },
+  {
+   "name": "M_Church_SoffitShade",
+   "shader": "standard",
+   "color": "#8C8A85",
+   "smoothness": 0.1,
+   "metallic": 0.0
+  },
+  {
+   "name": "M_Church_CapitalCarved",
+   "shader": "standard",
+   "color": "#DCB17A",
+   "albedo": "church/capital_carved_albedo.png",
+   "normal": "church/capital_carved_normal.png",
+   "ms": "church/capital_carved_ms.png",
+   "ao": "church/capital_carved_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.55,
+   "metallic": 0.8
+  },
+  {
+   "name": "M_Church_GiltCapital",
+   "shader": "standard",
+   "color": "#DCB17A",
+   "normal": "church/gilt_capital_normal.png",
+   "ao": "church/gilt_capital_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.5,
+   "metallic": 0.8,
+   "albedo": "church/gilt_capital_albedo.png"
+  },
+  {
+   "name": "M_Church_GiltLucarne",
+   "shader": "standard",
+   "color": "#DCB17A",
+   "normal": "church/gilt_lucarne_normal.png",
+   "ao": "church/gilt_lucarne_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.5,
+   "metallic": 0.8,
+   "albedo": "church/gilt_lucarne_albedo.png"
+  },
+  {
+   "name": "M_Church_GiltOculus",
+   "shader": "standard",
+   "color": "#DCB17A",
+   "albedo": "church/gilt_oculus_albedo.png",
+   "normal": "church/gilt_oculus_normal.png",
+   "ms": "church/gilt_oculus_ms.png",
+   "ao": "church/gilt_oculus_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.55,
+   "metallic": 0.8
+  },
+  {
+   "name": "M_Church_GiltPediment",
+   "shader": "standard",
+   "color": "#DCB17A",
+   "albedo": "church/gilt_pediment_albedo.png",
+   "normal": "church/gilt_pediment_normal.png",
+   "ms": "church/gilt_pediment_ms.png",
+   "ao": "church/gilt_pediment_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.55,
+   "metallic": 0.8
+  },
+  {
+   "name": "M_Church_GiltPortal",
+   "shader": "standard",
+   "color": "#DCB17A",
+   "albedo": "church/gilt_portal_albedo.png",
+   "normal": "church/gilt_portal_normal.png",
+   "ms": "church/gilt_portal_ms.png",
+   "ao": "church/gilt_portal_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.55,
+   "metallic": 0.8
+  },
+  {
+   "name": "M_Church_GiltRib",
+   "shader": "standard",
+   "color": "#DCB17A",
+   "normal": "church/gilt_rib_normal.png",
+   "ao": "church/gilt_rib_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.5,
+   "metallic": 0.8,
+   "albedo": "church/gilt_rib_albedo.png"
+  },
+  {
+   "name": "M_Church_GiltShield",
+   "shader": "standard",
+   "color": "#DCB17A",
+   "albedo": "church/gilt_shield_albedo.png",
+   "normal": "church/gilt_shield_normal.png",
+   "ms": "church/gilt_shield_ms.png",
+   "ao": "church/gilt_shield_ao.png",
+   "ao_strength": 1.0,
+   "smoothness": 0.55,
+   "metallic": 0.8
+  }
+ ]
+}

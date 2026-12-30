@@ -1,0 +1,520 @@
+{
+    "sizes": [
+        {
+            "path": "Assets/Descent/Textures/alley/art_a_albedo.png",
+            "max": 2048
+        },
+        {
+            "path": "Assets/Descent/Textures/alley/art_b_albedo.png",
+            "max": 2048
+        },
+        {
+            "path": "Assets/Descent/Textures/alley/canopy_mesh_albedo.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/alley/wall_stone_albedo.png",
+            "max": 2048
+        },
+        {
+            "path": "Assets/Descent/Textures/alley/wall_stone_normal.png",
+            "max": 2048
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_awning_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_awning_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_boards_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_boards19_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_boards19_height.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_boards19_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_brick_height.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_brick21_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_brick21_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_brickp_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_brickp_height.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_brickp_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_front34b_albedo.png",
+            "max": 2048
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_front34b_normal.png",
+            "max": 2048
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_slate_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_slate_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_slatediamond_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bld34/bld34_slatediamond_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bldsq/roof_diamond_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bldsq/roof_seam_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bldw/bldw_boarding_height.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/bldw/bldw_paintbrick_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/bldw/bldw_roofseam_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/church/capital_carved_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/church/capital_carved_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/church/door_wood_albedo.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/church/door_wood_ms.png",
+            "max": 256
+        },
+        {
+            "path": "Assets/Descent/Textures/church/door_wood_normal.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/church/gilt_matt_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_paverapron_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_paverapron_height.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_paverapron_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_paverepair_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_paverepair_height.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_paverepair_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_rubble/ground_rubble_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_rubble/ground_rubble_height.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_rubble/ground_rubble_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_rubblewall_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_rubblewall_height.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_rubblewall_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_southgrey_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_southgrey_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_southrose_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_southrose_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_southrosehb_albedo.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_southrosehb_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_southrosehb_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_southrosehb_normal.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_terracebrick_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_terracebrick_height.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_terracebrick_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/ground/ground_terracebrick_stone_blend_mask.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/bldsq_plaster/bldsq_plaster_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/bldw_painted_brick/bldw_painted_brick_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/bldw_painted_brick/bldw_painted_brick_height.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/bldw_painted_brick/bldw_painted_brick_normal.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/castiron_plate/castiron_plate_albedo.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/castiron_plate/castiron_plate_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/castiron_plate/castiron_plate_height.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/castiron_plate/castiron_plate_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/castiron_plate/castiron_plate_normal.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/clinker_herringbone/clinker_herringbone_albedo.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/clinker_herringbone/clinker_herringbone_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/clinker_herringbone/clinker_herringbone_height.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/clinker_herringbone/clinker_herringbone_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/clinker_herringbone/clinker_herringbone_normal.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/gold_leaf/gold_leaf_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/paver_sand/paver_sand_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/paver_sand/paver_sand_height.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/paver_sand/paver_sand_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/plaster_paint/plaster_paint_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/plaster_weathered/plaster_weathered_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/render_grey/render_grey_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/sheet_dome/sheet_dome_albedo.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/sheet_dome/sheet_dome_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/sheet_dome/sheet_dome_normal.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/sheet_plain/sheet_plain_m20_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/sheet_plain/sheet_plain_m50_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/sheet_plain/sheet_plain_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/sheet_seam/sheet_seam_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/stone_darkred/stone_darkred_albedo.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/stone_darkred/stone_darkred_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/stone_darkred/stone_darkred_normal.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/wood_bench/wood_bench_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/Lib/wood_varnish/wood_varnish_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/link/pavilion_panel_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/link/pavilion_slats_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/props/props_pebbles_ao.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/s3hill/s3hill_deck_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/s3hill/s3hill_plate_albedo.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/s3hill/s3hill_plate_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/s3hill/s3hill_plate_normal.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/s3n28/s3n28_brick_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/s3n28/s3n28_brick_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/s3n30/s3n30_brick_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/s3n30/s3n30_brick_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/s3north/s3n_planks_ao.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/s3north/s3n_planks_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/setts/setts_street_albedo.png",
+            "max": 2048
+        },
+        {
+            "path": "Assets/Descent/Textures/setts/setts_street_normal.png",
+            "max": 2048
+        },
+        {
+            "path": "Assets/Descent/Textures/southmuseum/granite_dressed_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_baseplate_albedo.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_baseriser_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_basetread_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_plate_albedo.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_plate_height.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_plate_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_plate_normal.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_riser_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_tread_height.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stairs/stairs_tread_ms.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/cap_sheet_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/clinker_soldier_albedo.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/clinker_soldier_normal.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/iron_lace_albedo_a.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/iron_lace_normal.png",
+            "max": 1024
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/plaque_relief_ms.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/urn_lid_albedo.png",
+            "max": 128
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/urn_lid_height.png",
+            "max": 128
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/urn_lid_ms.png",
+            "max": 128
+        },
+        {
+            "path": "Assets/Descent/Textures/stylobate/urn_lid_normal.png",
+            "max": 128
+        },
+        {
+            "path": "Assets/Descent/Textures/trees/bark_ridged_albedo.png",
+            "max": 512
+        },
+        {
+            "path": "Assets/Descent/Textures/trees/bark_ridged_ms.png",
+            "max": 512
+        }
+    ]
+}

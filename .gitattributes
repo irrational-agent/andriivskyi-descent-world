@@ -1,0 +1,13 @@
+* text=auto
+*.sh text eol=lf
+*.unity text -diff linguist-generated
+*.png binary
+*.fbx binary
+*.exr binary
+*.hdr binary
+*.ogg binary
+*.bytes binary
+*.bin binary
+*.dll binary
+_Descent/cloth/weights/* binary
+Assets/SerializedUdonPrograms/** linguist-generated
