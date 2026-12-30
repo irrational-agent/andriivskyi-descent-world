@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Alley_SettsStrip
+  m_Shader: {fileID: 4800000, guid: 95d0143fec9fb0141b5beb4d29d57747, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _METALLICGLOSSMAP
+  - _NORMALMAP
+  - _PARALLAXMAP
+  - _SETTS
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 63a92596b414dfe4c9a47889c5e5ef78, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassMaskTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GroundHeightTex:
+        m_Texture: {fileID: 2800000, guid: 4569321c1cabc1b4a85dba74660511c0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MacroTex:
+        m_Texture: {fileID: 2800000, guid: 96f6f848d0b6b774a83a31b3268b40c0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 830d5e35db49bb7498fe96f25ad542fd, type: 3}
+        m_Scale: {x: 0.45454544, y: 0.45454544}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 2800000, guid: a448268d6ed0e9946a2b8f536b7b5a28, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 2800000, guid: 906499a842326054a86164a12b5288f1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 2800000, guid: b3c7c6c6dbe127146bb721e7de093f8b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _StoneMap:
+        m_Texture: {fileID: 2800000, guid: 5a852460ac765e34bab17002e55c2c6b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BareStrength: 0.35
+    - _BumpScale: 1
+    - _CrownShade: 0
+    - _Desaturate: 0.3
+    - _DryStrength: 0.6
+    - _GlossMapScale: 0.7
+    - _Glossiness: 0.7
+    - _GrimeHeight: 0.9
+    - _GrimeStrength: 0
+    - _HasMS: 1
+    - _HeightOcclusion: 0.3
+    - _MacroHue: 0.25
+    - _MacroScale: 9
+    - _MacroStrength: 0.22
+    - _Metallic: 0
+    - _OcclusionStrength: 0.35
+    - _Parallax: 0.0013636363
+    - _ParallaxSteps: 18
+    - _StreakStrength: 0
+    - _UseGrassMask: 0
+    - _UseParallax: 1
+    - _UseSetts: 1
+    m_Colors:
+    - _BareColor: {r: 0.54999995, g: 0.47999996, b: 0.37999994, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _DryColor: {r: 0.75, g: 0.68, b: 0.47999996, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _GrassRect: {r: -72, g: -104, b: 172, a: 160}
+    - _GrimeColor: {r: 0.31999996, g: 0.28999996, b: 0.23999995, a: 1}
+    - _GroundRect: {r: -300, g: -235, b: 460, a: 495}
+    - _JointColor: {r: 0.5568628, g: 0.52156866, b: 0.49411765, a: 1}
+    - _Mortar: {r: 0.6, g: 0.12, b: 7, a: 0.07}
+    - _MortarColor: {r: 0.5921569, g: 0.5568628, b: 0.5294118, a: 1}
+    - _MossColor: {r: 0.36099997, g: 0.38399997, b: 0.19599995, a: 1}
+    - _ParallaxFade: {r: 5, g: 18, b: 0, a: 0}
+    - _StoneDark: {r: 0.5882353, g: 0.5529412, b: 0.5294118, a: 1}
+    - _StoneLight: {r: 0.6156863, g: 0.5803922, b: 0.5568628, a: 1}
+    - _StonePale: {r: 0.627451, g: 0.5921569, b: 0.56078434, a: 1}
+    - _StoneShare: {r: 0.06, g: 0.05, b: 2.2, a: 80}
+    - _StoneWarm: {r: 0.60784316, g: 0.5686275, b: 0.5372549, a: 1}
+  m_BuildTextureStacks: []

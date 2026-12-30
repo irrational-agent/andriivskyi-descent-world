@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Link_Lawn
+  m_Shader: {fileID: 4800000, guid: fd1617b7870f5c749b212d9f52697746, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _SWARD
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Albedo1:
+        m_Texture: {fileID: 2800000, guid: e6bb417e0be5a63409a5748ce4851522, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Albedo2:
+        m_Texture: {fileID: 2800000, guid: c53c39eaa0629bd4ebdd4457df9bf849, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Albedo3:
+        m_Texture: {fileID: 2800000, guid: d325db19a0f07e9429f624856a0ac404, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlendMask:
+        m_Texture: {fileID: 2800000, guid: 2939b8f911abc114ba81ef26a2029a3d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Height1:
+        m_Texture: {fileID: 2800000, guid: 548c5deea1f59774d88b475404f5c6b0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Height2:
+        m_Texture: {fileID: 2800000, guid: 6e8f4c9acfead774f9d25d6f563416d0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Height3:
+        m_Texture: {fileID: 2800000, guid: 2fc1246a9ed3c6744afe9cc023901262, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MacroTex:
+        m_Texture: {fileID: 2800000, guid: 96f6f848d0b6b774a83a31b3268b40c0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal1:
+        m_Texture: {fileID: 2800000, guid: f4a07e75768894941aa8a7f2fef8dac4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal2:
+        m_Texture: {fileID: 2800000, guid: 770da9ebc52929e478fc29de12df9216, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal3:
+        m_Texture: {fileID: 2800000, guid: a69c43a6a50e0cb4e93cfa09f2a96f09, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SwardMask:
+        m_Texture: {fileID: 2800000, guid: aaf1933f325c25c4598bc901ff56fc06, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SwardNormal:
+        m_Texture: {fileID: 2800000, guid: d8b15a43075c6e6469b109755902c8f6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BlendSoft: 0.16
+    - _MacroHue: 0.7
+    - _MacroScale: 17
+    - _MacroStrength: 0.12
+    - _SpecularF0: 0.012
+    - _Sward: 1
+    - _SwardAxis: 409.5
+    - _SwardTile: 6
+    - _Tile1: 1.9
+    - _Tile2: 2.4
+    - _Tile3: 1.6
+    m_Colors:
+    - _AOStrength: {r: 0.25, g: 0.8, b: 0.25, a: 0}
+    - _BlendRect: {r: -262, g: -214, b: 176, a: 196}
+    - _Color: {r: 0.9430488, g: 1.0604373, b: 0.9072776, a: 1}
+    - _HeightScale: {r: 0.55, g: 0.7, b: 0.8, a: 0}
+    - _IndirectTint: {r: 1.3, g: 1.03, b: 0.87, a: 0}
+    - _NormalScale: {r: 1, g: 1, b: 1, a: 0}
+    - _Smoothness: {r: 0.01, g: 0.01, b: 0.01, a: 0}
+    - _SwardParams: {r: 0.38, g: 0.34, b: 0.3, a: 0.4}
+  m_BuildTextureStacks: []

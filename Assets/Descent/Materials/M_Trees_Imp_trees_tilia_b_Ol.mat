@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Trees_Imp_trees_tilia_b_Ol
+  m_Shader: {fileID: 4800000, guid: f90fd23fa19e1754c83f7ed6de780487, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LeafMap:
+        m_Texture: {fileID: 2800000, guid: 850af9ca19260444db1395b6fc36dd2a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 026b9980e305dd44fbc3bc8d916958a0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShadeVol:
+        m_Texture: {fileID: 11700000, guid: 9fcc6f1b85ba10648a2708924253e808, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Against: 1.6
+    - _BackFlip: 0
+    - _ClusterVariation: 0.05
+    - _CrownRadius: 4.5
+    - _Cutoff: 0.5
+    - _FarOpen: 0.1
+    - _FarSun: 1
+    - _FleckReach: 0.3
+    - _Flecks: 0.7
+    - _Gain: 1.4
+    - _Glossiness: 0.1
+    - _GrazingCos: 0.5
+    - _GrazingFade: 1
+    - _HueVariation: 0.14
+    - _InnerOcclusion: 0.45
+    - _LeafSpread: 2.2
+    - _LeafTurn: 0.8
+    - _Neighbours: 0.65
+    - _OpenFloor: 0.05
+    - _OpenPower: 0.55
+    - _Saturation: 0.66
+    - _Scatter: 0.8
+    - _ShadeThrough: 0.48
+    - _Sheen: 0.2
+    - _SkySheen: 0.014
+    - _Translucency: 0.35
+    - _Wind: 0.1
+    - _WindSpeed: 1.2
+    - _Wrap: 0.15
+    m_Colors:
+    - _Color: {r: 0.9038236, g: 0.9221708, b: 0.9323729, a: 1}
+    - _MapCentre: {r: -50.328003, g: -5.0279255, b: -34.861774, a: 1}
+    - _MapRange: {r: 600, g: 359.17188, b: 997.48706, a: 0}
+    - _MapRight: {r: -0.10452855, g: -0.000000029802322, b: -0.99452186, a: 422.9815}
+    - _MapUp: {r: 0.48021033, g: 0.87570006, b: -0.050472215, a: 278.40775}
+    - _SkyTint: {r: 1.2, g: 1, b: 0.9, a: 0}
+    - _SunDir: {r: -0.8709029, g: 0.48285556, b: 0.09153578, a: 0}
+    - _Through: {r: 0.7, g: 0.81, b: 0.1, a: 0}
+    - _VolMin: {r: -300, g: -46, b: -230, a: 1}
+    - _VolSize: {r: 460, g: 80, b: 400, a: 0.873}
+  m_BuildTextureStacks: []
