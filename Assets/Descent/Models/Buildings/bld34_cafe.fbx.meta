@@ -1,0 +1,292 @@
+fileFormatVersion: 2
+guid: 435deba14c689884d928be58b348ba06
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_Awning
+    second: {fileID: 2100000, guid: 4699aff9ec5b1fc47a99e69246c43688, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_Boards
+    second: {fileID: 2100000, guid: 85bce62dc73d2c647960f3f8f868ce88, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_BoardsDark
+    second: {fileID: 2100000, guid: a1ded72a8c3028c4180faf6eb3c06f66, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_BrickWhite
+    second: {fileID: 2100000, guid: 5c75368d25b215d47895da38fd091823, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_CafeCeiling
+    second: {fileID: 2100000, guid: c757727d6cd3855499771f71b3a70dd4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_CafeFloor
+    second: {fileID: 2100000, guid: c0e7c65fbafd2644f93847f9716c79c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_CafeLamp
+    second: {fileID: 2100000, guid: 7712f4ceaf6a25149bfc0d998eaf161e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_CafeTop
+    second: {fileID: 2100000, guid: 743e9be0490137246b66139ebb053e7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_CafeWall
+    second: {fileID: 2100000, guid: 8c0583013a316a640aee778f87683e5f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_CafeWood
+    second: {fileID: 2100000, guid: 71fe0b92e016b434da571bafda3e30f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_FlowerBox
+    second: {fileID: 2100000, guid: 3604f06469f7ca04e916316c82b43804, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_FlowersPink
+    second: {fileID: 2100000, guid: 7e70e8805b2b4e94d9b7c78e469f0f9e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_FlowersRed
+    second: {fileID: 2100000, guid: cd594fd0bf676004b932a758172dc112, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_FlowersWhite
+    second: {fileID: 2100000, guid: e6d56de552981304694dda88f424f0c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_Foliage
+    second: {fileID: 2100000, guid: 59d8819c587746b4e8ba3b322bd2e770, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_GlassPavilion
+    second: {fileID: 2100000, guid: 0b25faec908bb984d80593f6dae4c49d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_GlassPavilionClear
+    second: {fileID: 2100000, guid: 2a9e932e1b7142244be34e85699549a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_PaintBurgundy
+    second: {fileID: 2100000, guid: e42c9837b7d8e41449819ab2189a7637, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_RailingCast
+    second: {fileID: 2100000, guid: 74f7d1c2a19dc724986469fe815bbf92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_RoofFelt
+    second: {fileID: 2100000, guid: 5dc4addd48937e9479c377b130eb1296, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_RoofZinc
+    second: {fileID: 2100000, guid: a3bd3b0290045fa479e36634115e1f4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bld34_Signs
+    second: {fileID: 2100000, guid: 057edebfce892d547968bf20602a0bc3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LifeCafe_Glass
+    second: {fileID: 2100000, guid: fc9c7c153b32bdc4a9ea047894d90026, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LifeCafe_Sheet
+    second: {fileID: 2100000, guid: 06c7fcc333d70f64d986bb0bbc6207ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_LifeCafe_WallWarm
+    second: {fileID: 2100000, guid: 421a7b1e76883bc418490a7d8912ae48, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Neutral_Grey
+    second: {fileID: 2100000, guid: c2997074cbda24441808f0ed40a0c836, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Neutral_White
+    second: {fileID: 2100000, guid: 02e3bf661dc5648498fc8081f472a7da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Site_CastIronBlack
+    second: {fileID: 2100000, guid: e4fc73266007f26469b2c9bea4b31c48, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Site_DoorWood
+    second: {fileID: 2100000, guid: 27ca754c11289014586c52bc24e549cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Site_GlassDark
+    second: {fileID: 2100000, guid: bd05eeeafeb660947944ad7702cd8660, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Site_GraniteGrey
+    second: {fileID: 2100000, guid: 094308ec4dc55da458133f78d6b49271, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Site_LampGlass
+    second: {fileID: 2100000, guid: 5e55ead1b859b4a44bffdbe2c47b1080, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Site_PlasterWhite
+    second: {fileID: 2100000, guid: a7674c6c85fe8014aabf0a99aaf83343, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Site_RenderGrey
+    second: {fileID: 2100000, guid: 22b8ed48e21260c42b6e29649b89d3d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Site_SheetMetalGrey
+    second: {fileID: 2100000, guid: 6aba94355817ad9488a7b4dbe29bb19f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Site_Soil
+    second: {fileID: 2100000, guid: a3f1b9ae9a9426449b5ab44b95545f32, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages:
+    - 0.25
+    - 0.125
+    - 0.01
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 0
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 1
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
