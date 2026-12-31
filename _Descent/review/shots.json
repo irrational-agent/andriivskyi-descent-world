@@ -4826,6 +4826,36 @@
    ],
    "fov": 65,
    "above_ground": true
+  },
+  {
+   "name": "RD01_road_to_stair",
+   "pos": [
+    13.0,
+    1.65,
+    -116.0
+   ],
+   "look_at": [
+    -6.0,
+    1.5,
+    -139.0
+   ],
+   "fov": 65,
+   "above_ground": true
+  },
+  {
+   "name": "RD02_crossing_back",
+   "pos": [
+    8.0,
+    1.65,
+    -131.0
+   ],
+   "look_at": [
+    17.0,
+    1.0,
+    -90.0
+   ],
+   "fov": 65,
+   "above_ground": true
   }
  ]
 }
